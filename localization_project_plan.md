@@ -18,7 +18,7 @@ The event segment has 13,955 dialogue, 180 choice, 128 pop-up, and 95 other scri
 
 ## Milestones
 
-- [x] Freeze the original JSON and catalog unique IDs, source grouping, and coverage. Import terminology from the first game at the pinned revision.
+- [x] Freeze the original JSON and catalog unique IDs, source grouping, and coverage. Import the mk2 glossary and candidate index at the pinned revision. Adopt its series-wide terminology and editorial requirements, and index matching V source positions.
 - [ ] Confirm the target binary set and how the base game and 01.02 update are layered. Obtain extract/reinsert tooling and document how each source ID resolves to a binary destination, including one-to-many mappings. Review whether the omitted ASCII scope includes player-facing English.
 - [ ] Run the pilot `EV-001`, scene `0003`, positions 12,563–12,644. It contains 82 dialogue entries, including 60 with newline controls. Review the full scene and compare character names to the glossary. Reinsert into a copy, re-extract by stable ID, compare all 82 positions and untouched neighboring values, then observe the scene in the target build. Check speaker order, line breaks, font coverage, overlap, and text advance. Attach a build identifier and review evidence. Resolve failures before accepting bulk output.
 - [ ] Translate and review the UI, database, remaining event, and chapter-title batches. For forwarded chapter-title text, locate all affected assets and verify each mapped destination. Flag apparent test text or internal labels by stable ID for technical review before deciding retention.
@@ -46,4 +46,4 @@ print(json.dumps(entries[int(batch["start"]) - 1:int(batch["end"])], ensure_asci
 PY
 ```
 
-Write accepted translations in a batch-specific file such as `tsv/EV-001.tsv`. Follow the [data contract](localization_standards.md#data-contract). Submit review evidence using the format in the [modification index](localization_modification_index.md). Passing structural validation is one acceptance check. Editorial review and binary/runtime results are recorded separately as they become available.
+Write accepted translations in a batch-specific file such as `tsv/EV-001.tsv`. Follow the [data contract](localization_standards.md#数据契约) and submit the batch term review prescribed by the [standards](localization_standards.md#术语证据索引). Submit review evidence using the format in the [modification index](localization_modification_index.md). Passing structural validation is one acceptance check. Editorial review and binary/runtime results are recorded separately as they become available.

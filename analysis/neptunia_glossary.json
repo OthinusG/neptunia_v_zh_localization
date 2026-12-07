@@ -1,135 +1,45 @@
 {
-  "entries": [
-    {
-      "jp": "ネプテューヌ",
-      "zh": "涅普迪努",
-      "category": "character",
-      "evidence": "analysis/neptunia_glossary.json",
-      "status": "upstream_provisional",
-      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000001#0"
-    },
-    {
-      "jp": "ノワール",
-      "zh": "诺瓦露",
-      "category": "character",
-      "evidence": "analysis/neptunia_glossary.json",
-      "status": "upstream_provisional",
-      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000003#2"
-    },
-    {
-      "jp": "ブラン",
-      "zh": "布兰",
-      "category": "character",
-      "evidence": "analysis/neptunia_glossary.json",
-      "status": "upstream_provisional",
-      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000004#3"
-    },
-    {
-      "jp": "ベール",
-      "zh": "贝露",
-      "category": "character",
-      "evidence": "analysis/neptunia_glossary.json",
-      "status": "upstream_provisional",
-      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000002#1"
-    },
-    {
-      "jp": "コンパ",
-      "zh": "空帕",
-      "category": "character",
-      "evidence": "analysis/neptunia_glossary.json",
-      "status": "upstream_provisional",
-      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000005#4"
-    },
-    {
-      "jp": "アイエフ",
-      "zh": "艾伊芙",
-      "category": "character",
-      "evidence": "analysis/neptunia_glossary.json",
-      "status": "upstream_provisional",
-      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000006#5"
-    },
-    {
-      "jp": "パープルハート",
-      "zh": "紫色之心",
-      "category": "transformed persona",
-      "evidence": "analysis/neptunia_glossary.json",
-      "status": "upstream_provisional",
-      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000021#20"
-    },
-    {
-      "jp": "ブラックハート",
-      "zh": "黑色之心",
-      "category": "transformed persona",
-      "evidence": "analysis/neptunia_glossary.json",
-      "status": "upstream_provisional",
-      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000053#52"
-    },
-    {
-      "jp": "ホワイトハート",
-      "zh": "白色之心",
-      "category": "transformed persona",
-      "evidence": "analysis/neptunia_glossary.json",
-      "status": "upstream_provisional",
-      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000054#53"
-    },
-    {
-      "jp": "グリーンハート",
-      "zh": "绿色之心",
-      "category": "transformed persona",
-      "evidence": "analysis/neptunia_glossary.json",
-      "status": "upstream_provisional",
-      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000052#51"
-    },
-    {
-      "jp": "ゲイムギョウ界",
-      "zh": "游戏业界",
-      "category": "setting",
-      "evidence": "analysis/neptunia_glossary.json",
-      "status": "upstream_provisional",
-      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_ITEM/00000161#161",
-      "reference_match": "term within translated item name"
-    },
-    {
-      "jp": "女神化",
-      "zh": "女神化",
-      "category": "mechanic",
-      "evidence": "analysis/neptunia_glossary.json",
-      "status": "upstream_provisional",
-      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_SKILL/00000041#41"
-    },
-    {
-      "jp": "プラネテューヌ",
-      "zh": "紫曜之都",
-      "category": "nation",
-      "status": "upstream_committed_usage",
-      "evidence": "tsv/translations.tsv",
-      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000001#1"
-    },
-    {
-      "jp": "ラステイション",
-      "zh": "黑土边域",
-      "category": "nation",
-      "status": "upstream_committed_usage",
-      "evidence": "tsv/translations.tsv",
-      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000003#3"
-    },
-    {
-      "jp": "ルウィー",
-      "zh": "白露之滨",
-      "category": "nation",
-      "status": "upstream_committed_usage",
-      "evidence": "tsv/translations.tsv",
-      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000004#4"
-    },
-    {
-      "jp": "リーンボックス",
-      "zh": "绿荫箱庭",
-      "category": "nation",
-      "status": "upstream_committed_usage",
-      "evidence": "tsv/translations.tsv",
-      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000002#2"
-    }
-  ],
   "reference_commit": "c54ddae1cab888b58fc8791243ea9c7b44120cb3",
-  "reference_repository": "https://github.com/OthinusG/neptunia_zh_localization"
+  "sources": {
+    "first_game_glossary": "https://github.com/OthinusG/neptunia_zh_localization/blob/c54ddae1cab888b58fc8791243ea9c7b44120cb3/analysis/neptunia_glossary.json",
+    "first_game_translation": "https://github.com/OthinusG/neptunia_zh_localization/blob/c54ddae1cab888b58fc8791243ea9c7b44120cb3/all_text_cn.json"
+  },
+  "entries": [
+    {"jp":"ネプテューヌ","zh":"涅普迪努","category":"character","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000001#0"},
+    {"jp":"ノワール","zh":"诺瓦露","category":"character","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000003#2"},
+    {"jp":"ブラン","zh":"布兰","category":"character","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000004#3"},
+    {"jp":"ベール","zh":"贝露","category":"character","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000002#1"},
+    {"jp":"コンパ","zh":"空帕","category":"character","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000005#4"},
+    {"jp":"アイエフ","zh":"艾伊芙","category":"character","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000006#5"},
+    {"jp":"イストワール","zh":"伊丝特瓦尔","category":"character","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000950#826"},
+    {"jp":"マジェコンヌ","zh":"玛洁空奴","category":"character","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000611#610"},
+    {"jp":"パープルハート","zh":"紫色之心","category":"transformed persona","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000021#20"},
+    {"jp":"ブラックハート","zh":"黑色之心","category":"transformed persona","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000053#52"},
+    {"jp":"ホワイトハート","zh":"白色之心","category":"transformed persona","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000054#53"},
+    {"jp":"グリーンハート","zh":"绿色之心","category":"transformed persona","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000052#51"},
+    {"jp":"プラネテューヌ","zh":"紫曜之都","category":"location","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000001#1"},
+    {"jp":"ラステイション","zh":"黑土边域","category":"location","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000003#3"},
+    {"jp":"ルウィー","zh":"白露之滨","category":"location","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000004#4"},
+    {"jp":"リーンボックス","zh":"绿荫箱庭","category":"location","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000002#2"},
+    {"jp":"女神化","zh":"女神化","category":"mechanic","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_SKILL/00000041#41"},
+    {"jp":"ゲイムギョウ界","zh":"游戏业界","category":"setting","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_ITEM/00000161#161","reference_span":{"jp":"ゲイムギョウ界メモリーズ","zh":"游戏业界回忆录"}},
+    {"jp":"守護女神","zh":"守护女神","category":"title","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_INFO_GATHER/00000139#29","reference_span":{"jp":"守護女神ブラックハート","zh":"守护女神黑色之心"}},
+    {"jp":"シェア","zh":"信仰份额","category":"mechanic","scope":"Share of faith among the nations","reference_id":"base:EBOOT.BIN@0x4daa60","reference_span":{"jp":"シェア情報","zh":"信仰份额信息"}},
+    {"jp":"ガードブレイク","zh":"破防","category":"mechanic","reference_id":"base:data/text/ja/main.DAT/TEXT_WINDOW/01090001#62","reference_span":{"jp":"ガードブレイク","zh":"破防"}},
+    {"jp":"がすと","zh":"加斯特","category":"character","scope":"Character name and direct address","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000007#6"},
+    {"jp":"日本一","zh":"日本一","category":"character","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000008#7"},
+    {"jp":"５ｐｂ．","zh":"5pb.","category":"character","reference_id":"patch_01.02:DLC/text/ja/main.DAT/TEXT_NAME_CHARA/00000009#8"},
+    {"jp":"真マジェコンヌ","zh":"真·玛洁空奴","category":"transformed persona","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000613#612"},
+    {"jp":"スライヌ","zh":"史莱犬","category":"monster","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000701#700"},
+    {"jp":"鋼スライヌ","zh":"钢史莱犬","category":"monster","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000706#705"},
+    {"jp":"シカベーダー","zh":"四角侵略者","category":"monster","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000711#710"},
+    {"jp":"ブチベーダー","zh":"斑点侵略者","category":"monster","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000714#713"},
+    {"jp":"マルベーダー","zh":"圆侵略者","category":"monster","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000713#712"},
+    {"jp":"ハードブレイカー","zh":"硬件破坏者","category":"monster","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000551#550"},
+    {"jp":"キラーマシン","zh":"杀戮机器","category":"monster","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000521#520"},
+    {"jp":"リーンボックス特命課","zh":"绿荫箱庭特命科","category":"organization","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_INFO_GATHER/00001034#292"},
+    {"jp":"ウェイトレス","zh":"女侍发饰","category":"accessory","scope":"Compa's hair accessory","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_ACCESSORY/00000050#50"},
+    {"jp":"クロ","zh":"纯黑","category":"equipment","scope":"Coat and hat","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_COSTUME/00000054#54"},
+    {"jp":"シロ","zh":"纯白","category":"equipment","scope":"Coat and hat","reference_id":"base:data/text/ja/main.DAT/TEXT_NAME_COSTUME/00000051#51"}
+  ]
 }
