@@ -1,0 +1,135 @@
+{
+  "entries": [
+    {
+      "jp": "ネプテューヌ",
+      "zh": "涅普迪努",
+      "category": "character",
+      "evidence": "analysis/neptunia_glossary.json",
+      "status": "upstream_provisional",
+      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000001#0"
+    },
+    {
+      "jp": "ノワール",
+      "zh": "诺瓦露",
+      "category": "character",
+      "evidence": "analysis/neptunia_glossary.json",
+      "status": "upstream_provisional",
+      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000003#2"
+    },
+    {
+      "jp": "ブラン",
+      "zh": "布兰",
+      "category": "character",
+      "evidence": "analysis/neptunia_glossary.json",
+      "status": "upstream_provisional",
+      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000004#3"
+    },
+    {
+      "jp": "ベール",
+      "zh": "贝露",
+      "category": "character",
+      "evidence": "analysis/neptunia_glossary.json",
+      "status": "upstream_provisional",
+      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000002#1"
+    },
+    {
+      "jp": "コンパ",
+      "zh": "空帕",
+      "category": "character",
+      "evidence": "analysis/neptunia_glossary.json",
+      "status": "upstream_provisional",
+      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000005#4"
+    },
+    {
+      "jp": "アイエフ",
+      "zh": "艾伊芙",
+      "category": "character",
+      "evidence": "analysis/neptunia_glossary.json",
+      "status": "upstream_provisional",
+      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000006#5"
+    },
+    {
+      "jp": "パープルハート",
+      "zh": "紫色之心",
+      "category": "transformed persona",
+      "evidence": "analysis/neptunia_glossary.json",
+      "status": "upstream_provisional",
+      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000021#20"
+    },
+    {
+      "jp": "ブラックハート",
+      "zh": "黑色之心",
+      "category": "transformed persona",
+      "evidence": "analysis/neptunia_glossary.json",
+      "status": "upstream_provisional",
+      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000053#52"
+    },
+    {
+      "jp": "ホワイトハート",
+      "zh": "白色之心",
+      "category": "transformed persona",
+      "evidence": "analysis/neptunia_glossary.json",
+      "status": "upstream_provisional",
+      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000054#53"
+    },
+    {
+      "jp": "グリーンハート",
+      "zh": "绿色之心",
+      "category": "transformed persona",
+      "evidence": "analysis/neptunia_glossary.json",
+      "status": "upstream_provisional",
+      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000052#51"
+    },
+    {
+      "jp": "ゲイムギョウ界",
+      "zh": "游戏业界",
+      "category": "setting",
+      "evidence": "analysis/neptunia_glossary.json",
+      "status": "upstream_provisional",
+      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_ITEM/00000161#161",
+      "reference_match": "term within translated item name"
+    },
+    {
+      "jp": "女神化",
+      "zh": "女神化",
+      "category": "mechanic",
+      "evidence": "analysis/neptunia_glossary.json",
+      "status": "upstream_provisional",
+      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_SKILL/00000041#41"
+    },
+    {
+      "jp": "プラネテューヌ",
+      "zh": "紫曜之都",
+      "category": "nation",
+      "status": "upstream_committed_usage",
+      "evidence": "tsv/translations.tsv",
+      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000001#1"
+    },
+    {
+      "jp": "ラステイション",
+      "zh": "黑土边域",
+      "category": "nation",
+      "status": "upstream_committed_usage",
+      "evidence": "tsv/translations.tsv",
+      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000003#3"
+    },
+    {
+      "jp": "ルウィー",
+      "zh": "白露之滨",
+      "category": "nation",
+      "status": "upstream_committed_usage",
+      "evidence": "tsv/translations.tsv",
+      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000004#4"
+    },
+    {
+      "jp": "リーンボックス",
+      "zh": "绿荫箱庭",
+      "category": "nation",
+      "status": "upstream_committed_usage",
+      "evidence": "tsv/translations.tsv",
+      "reference_stable_id": "base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000002#2"
+    }
+  ],
+  "reference_commit": "c54ddae1cab888b58fc8791243ea9c7b44120cb3",
+  "reference_repository": "https://github.com/OthinusG/neptunia_zh_localization"
+}

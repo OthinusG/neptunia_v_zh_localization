@@ -1,0 +1,7 @@
+# Project Context
+
+- Initialized on 2026-12-07 for PS3 Japanese Neptunia V (BLJM60492), as identified by the supplied file and destination repository name. The extraction metadata describes combined base and update content with a 01.02 EBOOT.
+- `nv_all_text_jp_zh.json` is the sole source baseline, UTF-8 without BOM and with CRLF. SHA-256 is `ce9fefa374737b0d40af7dca586100feae3feba870fe4b2f4b134572d0f81088`. Each `source_sha256` matches the first 16 hex digits of SHA-256 over `jp` encoded as UTF-8.
+- There are 27,295 unique IDs, 21,507 distinct Japanese strings, and zero filled Chinese fields. Identical Japanese strings can have different speakers, meanings, or destinations. Use stable IDs for overlays and maintain each target position independently until reuse is confirmed in context.
+- First-game terminology is pinned to `OthinusG/neptunia_zh_localization@c54ddae1cab888b58fc8791243ea9c7b44120cb3`. The upstream glossary is provisional; the upstream versioned TSV contains 12,908 filled translations and provides evidence of how terms were actually used.
+- The original binary files and reinsertion pipeline are pending. The extraction flags 91 unreferenced GD rows. Chapter titles have a `files` metadata field that must survive integration. EBOOT reports 2 CP932 and 22 UTF-8 entries. Recorded source encodings and byte lengths are extraction facts. Verify writable capacity, relocation, glyph support, and display behavior with the target build.
