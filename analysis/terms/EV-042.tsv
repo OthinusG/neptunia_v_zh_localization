@@ -1,0 +1,16 @@
+jp	sense	zh	status	v_stable_id	evidence
+ネプテューヌ	character	涅普迪努	shared	script:GAME.CPK!EVENT/SCRIPT/0918/main.CL3!main.DAT@0x1f4fc#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000001#0)
+ノワール	character	诺瓦露	shared	script:GAME.CPK!EVENT/SCRIPT/0918/main.CL3!main.DAT@0x1e63c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000003#2)
+ブラン	character	布兰	shared	script:GAME.CPK!EVENT/SCRIPT/0918/main.CL3!main.DAT@0x1fb6c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000004#3)
+ベール	character	贝露	shared	script:GAME.CPK!EVENT/SCRIPT/0918/main.CL3!main.DAT@0x1e7bc#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000002#1)
+コンパ	character	空帕	shared	script:GAME.CPK!EVENT/SCRIPT/0918/main.CL3!main.DAT@0x1e01c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000005#4)
+アイエフ	character	艾伊芙	shared	script:GAME.CPK!EVENT/SCRIPT/0919/main.CL3!main.DAT@0x17990#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000006#5)
+イストワール	character	伊丝特瓦尔	shared	script:GAME.CPK!EVENT/SCRIPT/0919/main.CL3!main.DAT@0x16f30#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000950#826)
+ネプギア	character	涅普姬雅	v_specific	script:GAME.CPK!EVENT/SCRIPT/0918/main.CL3!main.DAT@0x1e4ec#0	V script speaker & dialogue (mk2 sibling standard)
+プルルート	character	普露露特	v_specific	script:GAME.CPK!EVENT/SCRIPT/0918/main.CL3!main.DAT@0x1e36c#0	V script speaker & dialogue
+ピーシェ	character	碧榭	v_specific	script:GAME.CPK!EVENT/SCRIPT/0918/main.CL3!main.DAT@0x1e9ac#0	V script speaker & dialogue
+イエローハート	transformed persona	黄色之心	v_specific	script:GAME.CPK!EVENT/SCRIPT/0918/main.CL3!main.DAT@0x1f69c#0	V script speaker & dialogue
+ワレチュー	character	瓦雷鼠	v_specific	script:GAME.CPK!EVENT/SCRIPT/0918/main.CL3!main.DAT@0x1e1bc#0	V script speaker (mk2 sibling standard)
+レイ	character	蕾伊	v_specific	script:GAME.CPK!EVENT/SCRIPT/0919/main.CL3!main.DAT@0x18930#0	V script speaker & dialogue
+キセイジョウ・レイ	character full name	奇世城·蕾伊	v_specific	script:GAME.CPK!EVENT/SCRIPT/0919/main.CL3!main.DAT@0x18930#0	V script dialogue
+クロワール	character	库洛瓦尔	v_specific	script:GAME.CPK!EVENT/SCRIPT/1001/main.CL3!main.DAT@0x16450#0	V script speaker

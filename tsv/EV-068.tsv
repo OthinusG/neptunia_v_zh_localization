@@ -1,0 +1,378 @@
+stable_id	zh
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x50af8#0	问题#n啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊#n咿咿咿咿咿咿咿咿咿咿咿咿咿咿咿
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x50b6c#0	选项A　中奖
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x50bc8#0	选项B　未中
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x50c24#0	选项C　未中
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x53614#0	要购买本次的商品吗？
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5365c#1	是
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x536b0#1	否
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5df20#0	"好—本期也开始啦，愉快的电视购物节目
+钱包粉碎机涅普！"
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5df50#0	"用愉快又欢乐的商品阵容
+把你逼到破产哦（爱心）"
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5df80#0	"今天的嘉宾，又是跨越次元
+通过显示器登场哦！
+黑土边域的女神候补生，优妮小姐—"
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5e050#0	是，请多关照
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5e080#0	"请多关照哦—。
+优妮酱和她姐姐不一样，
+很坦率所以一定很好合作呢"
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5e1b0#0	哎？你刚刚说什么了吗？
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5e1e0#0	"没有哦，什么都没说！
+那么今天的推荐商品就是这个！"
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5e2c0#0	"锵锵！
+丸小食品，英雄香肠！"
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5e2f0#0	"好怀念—！在那边世界的时候，
+周日早上都会看英雄节目，
+这个广告我也经常看呢—"
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5e470#0	"就是在面向女孩子的“Fresh铁皮屋”
+紧接着前一个时段播出的，
+假面英雄的香肠对吧"
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5e4a0#0	"我最喜欢的是
+“铁皮屋MaxHard”呢。"
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5e4d0#0	"喜欢里面登场的ShinyNoLuminous
+呢—"
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5e500#0	"NoLuminous，ShiningNutream！
+这样子"
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5e530#0	我果然还是最喜欢铁皮屋Periy一呢
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5e560#0	"蓝色的主机是希望的印章！
+新鲜出炉Fresh！铁皮屋Periy一！"
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5e590#0	"…开玩笑的。
+因为是很久以前播出的了，好怀念啊—"
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5e5c0#0	"真希望现在也能用铁皮屋出个
+香肠啊。
+女孩子也是会吃香肠的嘛！"
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5e5f0#0	"那个主意不错呢！
+现在也还在上映全明星电影，
+肯定有需求的！"
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5e620#0	"因为从小女孩到大朋友
+都是主要目标群体嘛！"
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5e650#0	"那么就由我和优妮酱
+来拍广告怎么样，丸大…"
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5e680#0	不是“大”啦！∑(￣皿￣
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5e6b0#0	"涅普！
+对、对不起。一不小心顺口了…"
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5e7e0#0	"再、再说下去各方面都要不妙了
+我们还是认真主持吧…"
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5e810#0	"那、那个，英雄香肠
+吃下去能恢复体力并暂时提升STR。
+是稍微有点划算的商品"
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5e840#0	"这样的英雄香肠
+价格在这里！"
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5e8d0#1	英雄香肠5个只要4980 CREDIT！
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5e95c#0	然后就是Winner！
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5e9dc#0	不，那个就免了吧…
+script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5ebb4#5	感谢您的购买！
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x50cf8#0	问题#n啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊#n咿咿咿咿咿咿咿咿咿咿咿咿咿咿咿
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x50d6c#0	选项A　中奖
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x50dc8#0	选项B　未中
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x50e24#0	选项C　未中
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x53814#0	要购买本次的商品吗？
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5385c#1	是
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x538b0#1	否
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e1a0#0	"好—本期也开始啦，愉快的电视购物节目
+钱包粉碎机涅普！"
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e1d0#0	"用愉快又欢乐的商品阵容
+把你逼到破产哦（爱心）"
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e250#0	"今天推荐的商品是这个！锵锵！
+效果也和名字一模一样，SP充能剂！"
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e280#0	"那么，关于这个商品的使用体验
+就请今天的嘉宾…"
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e300#0	这个对玩网游熬夜也有效吗！？
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e330#0	啊啊我还没叫呢怎么就出来了！？
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e360#0	"到底怎么样呀！？
+对玩网游熬夜有效果吗！？"
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e390#0	"就算半夜有大规模战斗活动，
+只要有这个
+就能轻轻松松撑过去吧！？"
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e3c0#0	"不、不是，我正想问嘉宾呢…
+而且这东西也不是提神醒脑的药…"
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e3f0#0	"怎、怎么这样…！
+那岂不是毫无意义了嘛…"
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e420#0	"就算你这么说，你看。
+上面也写着这是用来恢复
+技能所需SP的药嘛"
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e450#0	技能…哈！
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e480#0	"既然如此，那对玩游戏的技能，
+还有不睡觉的技能也有效对吧！？"
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e4b0#0	"都说了我不知道啦。
+话说回来，那些也能算作技能吗？"
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e4e0#0	"说到底，
+贝露自己居然没用过这完全超出预料了。
+我本来还想听听使用体验的"
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e510#0	"我还没试过呢。
+你看，最近四女神Online不是
+要举办大规模战斗活动了吗？"
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e540#0	不，我不知道啊…
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e570#0	"在那里拿到团体成绩第一名的公会，
+可以获得超弩级超级稀有道具
+哦！"
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e5a0#0	"所以，如果有效果的话，
+我打算留到那个时候再用"
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e5d0#0	"嗯—…不过啊，以贝露来说
+玩网游熬个两三天夜根本小菜一碟吧。
+就算不用这种东西"
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e600#0	"我不是说了是团体战吗？
+光靠我一个人是不行的。
+所以我打算发给公会里的大家"
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e630#0	…嗯，挺好的嘛。你喜欢怎么发就怎么发…
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e660#0	"所以，到底这个SP充能剂
+对熬夜有没有效啊！？
+这才是重点！"
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e690#0	"有效的话我就大量购入！
+直接包圆！"
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e6c0#0	"嘛、嘛既然能恢复SP，
+应该…有效…吧…大概…"
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e6f0#0	"买了！！
+请给我来个1024瓶左右！"
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e720#0	这、这么多！？
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e750#0	"啊—那个…连、连女神都信赖的
+SP充能剂，
+现在套装只要这个价格！"
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e780#1	SP充能剂10个只要1480 CREDIT！
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e808#0	"来，快把我的那份
+包起来吧！
+快点，快点！"
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e838#0	"啊—真是的你给我安静点贝露！
+稍微安静一会儿也好！"
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e868#0	当时的我还不知道…
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e898#0	"因为贝露实在太过拼命
+导致这款商品大卖特卖…"
+script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e9b0#5	感谢您的购买！
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x50c28#0	问题#n啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊#n咿咿咿咿咿咿咿咿咿咿咿咿咿咿咿
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x50c9c#0	选项A　中奖
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x50cf8#0	选项B　未中
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x50d54#0	选项C　未中
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x53744#0	要购买本次的商品吗？
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5378c#1	是
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x537e0#1	否
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e080#0	"好—本期也开始啦，愉快的电视购物节目
+钱包粉碎机涅普！"
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e0b0#0	"用愉快又欢乐的商品阵容
+把你逼到破产哦（爱心）"
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e0e0#0	今天的嘉宾是…又来？
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e110#0	是诺瓦露小姐，已经是第3次了—
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e1a0#0	"别用这么露骨的嫌弃语气说话啊。
+大家好。我是诺瓦露"
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e1d0#0	那么，今天推荐的商品是什么呀？
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e200#0	"好好好。
+今天要介绍的商品就是这个！"
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e280#0	锵锵！马鸟的生马肉片—！
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e2b0#0	"效果是恢复体力，以及暂时提升VIT呢。
+这样的马鸟套装与价格在这里！"
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e2e0#1	生马肉片5个只要19800 CREDIT！！
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e354#0	这还真是相当划算呢
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e384#0	"不过啊，虽然写着是马鸟的生马肉片，
+但说到底马鸟真的算是马吗？"
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e3b4#0	"按名字的顺序来看“鸟”字排在后面，
+难道不是鸟吗？"
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e3e4#0	"听你这么一说，也许确实是那样…
+不过，那种事根本不重要吧"
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e414#0	"很重要的！鸡肉低卡路里
+非常健康哦？
+不会发胖的哦？"
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e444#0	也不至于完全不会发胖吧…
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e474#0	"好！那就吃吃看分辨一下吧！
+幸好这里要多少有多少！"
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e4a4#0	…你，真的能靠味道吃出来吗？
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e4d4#0	"吃得出吃得出。
+涅普姬雅—，去准备一点试吃的份—"
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e504#0	嚼嚼…唔，这可能有点难分辨…
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e534#0	结果还不是吃不出来嘛
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e564#0	"不，这是你看，
+因为做成刺身所以不太好分辨…"
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e594#0	"对了，如果是炸鸡块的话！
+涅普姬雅！把这个，火速做成炸块端过来！"
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e5c4#0	嚼嚼…呜呜，果然还是吃不出来…
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e5f4#0	"话说回来我，
+本来就没吃过炸马肉块啊…"
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e624#0	吃之前就该发现吧…
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e654#0	"对、对了！照烧！如果是照烧的话…
+涅普姬雅！涅普姬雅—！"
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e684#0	呜、嗯—…已经吃不下了啦…
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e6b4#0	"真没想到平时在说梦话时常听到的台词，
+会在电视购物节目里听到呢…"
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e6e4#0	"呜呜呜…结果，
+还是没搞清到底是马还是鸟…"
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e714#0	"话说回来，吃了这么多，
+管它是不是低卡路里
+都已经没关系了吧？"
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e744#0	…啊
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e774#0	"实际上视部位而定，
+马肉和鸡肉（去皮）的热量几乎没有区别"
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e7a4#0	"各位观众，
+还请注意不要吃太多哦"
+script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e8cc#5	感谢您的购买！
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x50c38#0	问题#n啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊#n咿咿咿咿咿咿咿咿咿咿咿咿咿咿咿
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x50cac#0	选项A　中奖
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x50d08#0	选项B　未中
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x50d64#0	选项C　未中
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x53754#0	要购买本次的商品吗？
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5379c#1	是
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x537f0#1	否
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e090#0	"好—本期也开始啦，愉快的电视购物节目
+钱包粉碎机涅普！"
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e0c0#0	"用愉快又欢乐的商品阵容
+把你逼到破产哦（爱心）"
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e140#0	"今天要介绍的是这个！锵锵！
+涅普姬安达姆—！"
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e170#0	"涅普姬安达姆是会主动攻击敌人的
+超级优秀装备！"
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e1a0#0	"那么，今天我们邀请了
+用它去试刀的人
+作为嘉宾登场！"
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e1d0#0	普露露—！
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e250#0	嘿嘿～。大家好～
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e280#0	"事不宜迟，普露露，
+快把试用之后的心得
+告诉大家吧！"
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e2b0#0	"因为攻击力比想象中还要高～，
+一不小心就把好多敌人先生
+送去血祭了呢～"
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e2e0#0	"呜哦，
+用这么灿烂的笑容说着好可怕的话呢…"
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e310#0	"可、可是啊，那难道不只是因为
+普露露你很强吗？
+操作起来不会很难吗？"
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e340#0	"连我都能用得来～，
+很简单的哦～"
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e370#0	"而且而且～，
+这个用起来超级开心的哦～"
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e3a0#0	"开心…？
+是、是怎么个开心法…？"
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e3d0#0	那个呢～，在攻击的时候～…
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e400#0	"啊，这下肯定升天了～啦，
+人头拿到手了～啦，
+通过手感就能清清楚楚地感觉到～！"
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e430#0	"所以也不会漏掉任何敌人～，
+谁都能轻松完成大屠杀哦～！"
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e460#0	"…你这么开心地说出来，
+我也很难接话啊…"
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e490#0	"嘛、嘛不过，确实会有那种情况呢！
+明明还没彻底补刀，结果一不小心
+就把连击中断了之类的！"
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e4c0#0	"如果靠手感就能分辨出来的话，
+说不定就不会犯那种失误了呢！"
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e4f0#0	"而且～，外观也很可爱对吧～。
+总觉得很像姬雅酱呢～"
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e520#0	"是啊。比起本人，
+说不定这个玩偶
+更有冲击力呢"
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e550#0	"我～，也想给自己
+买一个了～…
+涅普姬安达姆很贵吧～？"
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e580#0	"才没有那回事呢。
+今天将按这个特别价格为您奉上！"
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e5b0#1	涅普姬安达姆只要49800 CREDIT！！
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e638#0	"哇～，好便宜～。
+这样的话说不定买得起呢～"
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e668#0	"无论是危险的怪物，还是看不顺眼的
+混蛋，就用这个涅普姬安达姆
+统统剁成肉酱吧"
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e698#0	"呼哇，
+涅普酱在说好激进的话～…"
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e6c8#0	"虽然不想被普露露你这么说。
+好，下一个就轮到你了！"
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e6f8#0	"就算大家买了～，
+最后装备它的也是我就是了～"
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e728#0	普露露，那句话可不能说啊
+script:GAME.CPK!EVENT/SCRIPT/9029/main.CL3!main.DAT@0x5e840#5	感谢您的购买！
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x50b08#0	问题#n啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊#n咿咿咿咿咿咿咿咿咿咿咿咿咿咿咿
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x50b7c#0	选项A　中奖
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x50bd8#0	选项B　未中
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x50c34#0	选项C　未中
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x53624#0	要购买本次的商品吗？
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5366c#1	是
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x536c0#1	否
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5df60#0	大家—，都有乖乖当好孩子吗—？
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5df90#0	"今天愉快的电视购物节目，
+钱包粉碎机涅普
+也要开始咯—！"
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5dfc0#0	"用愉快又欢乐的商品阵容
+把你逼到破产哦（爱心）"
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5e050#0	"今天由我作为嘉宾来打扰了。
+请多关照哦"
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5e080#0	"请多关照—。
+那么今天要介绍的商品是这个！锵锵！"
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5e0b0#0	"在恢复道具中也堪称最高级的极品！
+涅普维他命EXⅡ！"
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5e130#0	"这是经典恢复药的超级强化版呢。
+只要这一瓶，就算濒死也能立刻完全恢复！"
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5e160#0	是游戏后期冒险旅途中不可或缺的道具呢
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5e190#0	立刻…立刻，吗…
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5e1c0#0	咦？怎么了，姐姐
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5e1f0#0	"我以前就一直在想了…
+为什么能立刻恢复呢？"
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5e220#0	"哎？因为这是体力恢复道具嘛，
+不立刻恢复的话会很困扰的呀"
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5e250#0	"可是啊，喝下去瞬间
+就能见效的药不觉得很奇怪吗？"
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5e280#0	"哇哇，姐姐！
+用太直白的词去形容的话，
+总觉得会变成很危险的感觉啊！"
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5e2b0#0	"不管怎么说这速效性也太强了吧！
+这是猛药啊，猛药！"
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5e2e0#0	"哈！也就是说肯定对身体也不好吧？
+虽然能恢复体力但伤身体！好神奇！"
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5e310#0	"姐姐，不妙啊！
+会被赞助商骂的啦！"
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5e340#0	"我们这些人啊，
+至今为止一直在不知情的情况下喝着…
+绝对很危险啊，这个药…"
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5e3b0#0	～请稍候片刻～
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5e480#0	"总、总而言之，这就是没有任何副作用的
+安全药品，涅普维他命EXⅡ！"
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5e4b0#0	"连体力也能完全恢复，
+是完美无缺的极品哦！"
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5e4e0#1	涅普维他命EXⅡ 3个只要99800 CREDIT！
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5e55c#0	"今天将按您看到的套装为您奉上！
+订购时请注意不要弄错
+哦"
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5e58c#0	"…还有就是，
+有一个非常遗憾的通知…"
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5e5bc#0	"钱包粉碎机涅普
+到本期就正式结束了！
+至今为止真的非常感谢大家！"
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5e5ec#0	"以赞助商为首的
+各相关人士，
+给大家添麻烦了真是非常抱歉…"
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5e61c#0	"那个，今后为了不再发生此类事件，
+我们会切实努力防止再次发生！"
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5e64c#0	那么各位观众，再见—！
+script:GAME.CPK!EVENT/SCRIPT/9030/main.CL3!main.DAT@0x5e774#5	感谢您的购买！
+script:GAME.CPK!EVENT/SCRIPT/9031/main.CL3!main.DAT@0x19940#0	………唉…肚子，好饿…
+script:GAME.CPK!EVENT/SCRIPT/9031/main.CL3!main.DAT@0x19970#0	"受够了…谁都不肯分我一点食物…
+我自己也弄不到吃的…"
+script:GAME.CPK!EVENT/SCRIPT/9031/main.CL3!main.DAT@0x199a0#0	有没有在哪里，掉着什么呢…能吃的东西…
+script:GAME.CPK!EVENT/SCRIPT/9031/main.CL3!main.DAT@0x199d0#0	"呜呜呜呜呜…为什么我，
+非得受这种罪，还活着呢…"
+script:GAME.CPK!EVENT/SCRIPT/9031/main.CL3!main.DAT@0x19a00#0	呜…？咦？这是什么呀…？在发光…
+script:GAME.CPK!EVENT/SCRIPT/9031/main.CL3!main.DAT@0x19a30#0	"食物？好像不是的样子…
+算了，什么都好。
+只要能进到肚子里就行…啊咕！"
+script:GAME.CPK!EVENT/SCRIPT/9031/main.CL3!main.DAT@0x19a60#0	嘎吱！
+script:GAME.CPK!EVENT/SCRIPT/9031/main.CL3!main.DAT@0x19a90#0	哈！？好、好痛！？牙齿…要…
+script:GAME.CPK!EVENT/SCRIPT/9031/main.CL3!main.DAT@0x19ac0#0	"居、居然这么硬…呜呜呜呜…
+为什么？我，为什么不管做什么，都这么…"
+script:GAME.CPK!EVENT/SCRIPT/9031/main.CL3!main.DAT@0x19af0#0	这种…只是在发光的东西算什么呀…！
+script:GAME.CPK!EVENT/SCRIPT/9031/main.CL3!main.DAT@0x19b20#0	"…哎？这、这是什么…？
+比刚才更亮了…哎？"
+script:GAME.CPK!EVENT/SCRIPT/9031/main.CL3!main.DAT@0x19be0#0	"进到身体里面来了…？
+哎？哎…？哎哎哎哎哎！？"
+script:GAME.CPK!EVENT/SCRIPT/9031/main.CL3!main.DAT@0x19c90#0	…哎？哎？到底，发生了什么…
+script:GAME.CPK!EVENT/SCRIPT/9031/main.CL3!main.DAT@0x19cf0#0	"呼—。好久没能出来透气了啊…
+嗯？就是你吗？"
+script:GAME.CPK!EVENT/SCRIPT/9031/main.CL3!main.DAT@0x19d20#0	"哈哈！
+这次还真是个上了年纪的家伙当上了啊！"
+script:GAME.CPK!EVENT/SCRIPT/9031/main.CL3!main.DAT@0x19d50#0	哎…？呀啊啊啊啊啊！？
+script:GAME.CPK!EVENT/SCRIPT/9031/main.CL3!main.DAT@0x19d80#0	"哇哦！？
+别吓唬人啊，突然这么大喊大叫的"
+script:GAME.CPK!EVENT/SCRIPT/9031/main.CL3!main.DAT@0x19db0#0	"对对对对不起！
+那、那个请问，您您您是哪位呀？
+妖怪？幽灵？还是说，座敷童子！？"
+script:GAME.CPK!EVENT/SCRIPT/9031/main.CL3!main.DAT@0x19de0#0	"哪个都不是啦。我是…算了，
+一个个解释也太麻烦了"
+script:GAME.CPK!EVENT/SCRIPT/9031/main.CL3!main.DAT@0x19e10#0	"嘛，反正今后要相处很长时间，
+以后再告诉你吧。今后请多关照了"
+script:GAME.CPK!EVENT/SCRIPT/9031/main.CL3!main.DAT@0x19e40#0	"相、相处很长时间什么的…
+我完完全全，听不懂您在说什么呀！"

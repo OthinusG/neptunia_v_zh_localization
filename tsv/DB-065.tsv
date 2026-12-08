@@ -1,0 +1,200 @@
+stable_id	zh
+gbin:stSkill.gbin/r1315/f2	火山弹
+gbin:stSkill.gbin/r1315/f3	火山弹B
+gbin:stSkill.gbin/r1315/f85	虽说是大威力的子弹……但这火力也太高了吧？
+gbin:stSkill.gbin/r1316/f2	冰柱弹
+gbin:stSkill.gbin/r1316/f3	I弹
+gbin:stSkill.gbin/r1316/f85	使用绝对零度的特殊弹丸冻结敌人。
+gbin:stSkill.gbin/r1317/f2	贯通弹
+gbin:stSkill.gbin/r1317/f85	特化了穿透性能的子弹哦。
+gbin:stSkill.gbin/r1318/f2	剧毒射击
+gbin:stSkill.gbin/r1318/f85	附加了高浓度毒素的特制子弹哦。……怎么样，很厉害吧？
+gbin:stSkill.gbin/r1319/f2	麻痹射击
+gbin:stSkill.gbin/r1319/f85	用装有麻痹运动神经药剂的特制子弹把你麻翻吧。
+gbin:stSkill.gbin/r1320/f2	EX多重爆破炮
+gbin:stSkill.gbin/r1320/f85	用EX多重爆破炮开辟道路！
+gbin:stSkill.gbin/r1321/f2	X.M.B：女皇
+gbin:stSkill.gbin/r1321/f85	用解除EX多重爆破炮限制器的特殊模式把你烧成灰烬。
+gbin:stSkill.gbin/r1322/f2	布雷夫加农炮
+gbin:stSkill.gbin/r1322/f85	"这是从布雷夫那里继承来的XMB新射击模式哦。
+虽然不太清楚原理，但力量源泉似乎是正义之力。"
+gbin:stSkill.gbin/r1323/f2	技巧支援
+gbin:stSkill.gbin/r1323/f85	"真拿你们没办法，就由我来支援吧。
+（提升我方单体的TEC）"
+gbin:stSkill.gbin/r1324/f2	回避支援
+gbin:stSkill.gbin/r1324/f85	"这样一来就更容易躲开敌人的动作了吧？
+（提升我方单体的AGI）"
+gbin:stSkill.gbin/r1325/f2	你在看哪里啊！？
+gbin:stSkill.gbin/r1325/f85	"等、等等！你在看哪里啊！？
+（降低敌方单体的AGI）"
+gbin:stSkill.gbin/r1326/f2	N.G.P
+gbin:stSkill.gbin/r1326/f85	"优妮的必杀技。
+将连续射击击飞的敌人用“模式：女皇”状态的X.M.B一举贯穿的必杀技哦。"
+gbin:stSkill.gbin/r1327/f2	爆破术
+gbin:stSkill.gbin/r1327/f85	……无、无属性的多段攻击。
+gbin:stSkill.gbin/r1328/f2	冰柱龙卷
+gbin:stSkill.gbin/r1328/f3	冰柱T
+gbin:stSkill.gbin/r1328/f85	小拉姆教给我的冰之龙卷魔法……。
+gbin:stSkill.gbin/r1329/f2	气旋龙卷
+gbin:stSkill.gbin/r1329/f85	小拉姆教给我的龙卷魔法……。
+gbin:stSkill.gbin/r1330/f2	小罗姆式歼灭魔法
+gbin:stSkill.gbin/r1330/f3	歼灭魔法
+gbin:stSkill.gbin/r1330/f85	拼尽全力想出来的攻击魔法……。
+gbin:stSkill.gbin/r1331/f2	寒冰束缚
+gbin:stSkill.gbin/r1331/f85	小拉姆说，这是用冰抓住敌人的魔法。
+gbin:stSkill.gbin/r1332/f2	冰之圣域
+gbin:stSkill.gbin/r1332/f3	冰域S
+gbin:stSkill.gbin/r1332/f85	小拉姆说，这是寒冰束缚的上位魔法。
+gbin:stSkill.gbin/r1333/f2	气旋爆破
+gbin:stSkill.gbin/r1333/f85	能产生超级巨大龙卷风的魔法。是小拉姆教给我的哦。
+gbin:stSkill.gbin/r1334/f2	大爆炸
+gbin:stSkill.gbin/r1334/f3	EX大爆炸
+gbin:stSkill.gbin/r1334/f85	爆炸魔法……。因为很危险，所以不能太常用呢……。
+gbin:stSkill.gbin/r1335/f2	冰之棺
+gbin:stSkill.gbin/r1335/f85	和小拉姆同款的冰系魔法。能把对手冻成冰块哦。
+gbin:stSkill.gbin/r1336/f2	E力量暴风雪
+gbin:stSkill.gbin/r1336/f85	布兰姐姐教给我的魔法。听说中招的人会死哦。
+gbin:stSkill.gbin/r1337/f2	要跳出来咯
+gbin:stSkill.gbin/r1337/f85	"……有什么要跳出来呀？
+（提升我方单体的STR和INT）"
+gbin:stSkill.gbin/r1338/f2	要加油哦
+gbin:stSkill.gbin/r1338/f85	"要加油哦。
+（提升我方单体的AGI和TEC）"
+gbin:stSkill.gbin/r1339/f2	帮你治好哦
+gbin:stSkill.gbin/r1339/f85	"大家就由我来治好吧。
+（恢复范围内我方75%的HP）"
+gbin:stSkill.gbin/r1340/f2	来治疗咯
+gbin:stSkill.gbin/r1340/f85	"什么都能治好哦？
+（治愈我方单体的所有异常状态）"
+gbin:stSkill.gbin/r1341/f2	要复活咯
+gbin:stSkill.gbin/r1341/f85	"拜托了，活过来吧……
+（复活阵亡的我方角色并恢复最大HP的50%）"
+gbin:stSkill.gbin/r1342/f2	来恢复咯
+gbin:stSkill.gbin/r1342/f85	"帮你恢复SP好吗？
+（恢复范围内我方1000点SP）"
+gbin:stSkill.gbin/r1343/f2	保护你们哦
+gbin:stSkill.gbin/r1343/f85	"我会保护你的哦？
+（提升我方单体的VIT和MEN）"
+gbin:stSkill.gbin/r1344/f2	精神满满—
+gbin:stSkill.gbin/r1344/f85	"大家一起精神满满—
+（复活范围内阵亡的我方角色并恢复最大HP的75%）"
+gbin:stSkill.gbin/r1345/f2	北十字星
+gbin:stSkill.gbin/r1345/f85	借助夜空中十字星力量的必杀技。闪闪发光可漂亮了哦？
+gbin:stSkill.gbin/r1346/f2	爆破术
+gbin:stSkill.gbin/r1346/f85	……无、无属性的多段攻击。
+gbin:stSkill.gbin/r1347/f2	冰柱龙卷
+gbin:stSkill.gbin/r1347/f3	冰柱T
+gbin:stSkill.gbin/r1347/f85	小拉姆教给我的冰之龙卷魔法……。
+gbin:stSkill.gbin/r1348/f2	气旋龙卷
+gbin:stSkill.gbin/r1348/f85	小拉姆教给我的龙卷魔法……。
+gbin:stSkill.gbin/r1349/f2	小罗姆式歼灭魔法
+gbin:stSkill.gbin/r1349/f3	歼灭魔法
+gbin:stSkill.gbin/r1349/f85	拼尽全力想出来的攻击魔法……。
+gbin:stSkill.gbin/r1350/f2	寒冰束缚
+gbin:stSkill.gbin/r1350/f85	小拉姆说，这是用冰抓住敌人的魔法。
+gbin:stSkill.gbin/r1351/f2	冰之圣域
+gbin:stSkill.gbin/r1351/f3	冰域S
+gbin:stSkill.gbin/r1351/f85	小拉姆说，这是寒冰束缚的上位魔法。
+gbin:stSkill.gbin/r1352/f2	气旋爆破
+gbin:stSkill.gbin/r1352/f85	能产生超级巨大龙卷风的魔法。是小拉姆教给我的哦。
+gbin:stSkill.gbin/r1353/f2	大爆炸
+gbin:stSkill.gbin/r1353/f3	EX大爆炸
+gbin:stSkill.gbin/r1353/f85	爆炸魔法……。因为很危险，所以不能太常用呢……。
+gbin:stSkill.gbin/r1354/f2	冰之棺
+gbin:stSkill.gbin/r1354/f85	和小拉姆同款的冰系魔法。能把对手冻成冰块哦。
+gbin:stSkill.gbin/r1355/f2	E力量暴风雪
+gbin:stSkill.gbin/r1355/f85	布兰姐姐教给我的魔法。听说中招的人会死哦。
+gbin:stSkill.gbin/r1356/f2	要跳出来咯
+gbin:stSkill.gbin/r1356/f85	"……有什么要跳出来呀？
+（提升我方单体的STR和INT）"
+gbin:stSkill.gbin/r1357/f2	要加油哦
+gbin:stSkill.gbin/r1357/f85	"要加油哦。
+（提升我方单体的AGI和TEC）"
+gbin:stSkill.gbin/r1358/f2	帮你治好哦
+gbin:stSkill.gbin/r1358/f85	"大家就由我来治好吧。
+（恢复范围内我方75%的HP）"
+gbin:stSkill.gbin/r1359/f2	来治疗咯
+gbin:stSkill.gbin/r1359/f85	"什么都能治好哦？
+（治愈我方单体的所有异常状态）"
+gbin:stSkill.gbin/r1360/f2	要复活咯
+gbin:stSkill.gbin/r1360/f85	"拜托了，活过来吧……
+（复活阵亡的我方角色并恢复最大HP的50%）"
+gbin:stSkill.gbin/r1361/f2	来恢复咯
+gbin:stSkill.gbin/r1361/f85	"帮你恢复SP好吗？
+（恢复范围内我方1000点SP）"
+gbin:stSkill.gbin/r1362/f2	保护你们哦
+gbin:stSkill.gbin/r1362/f85	"我会保护你的哦？
+（提升我方单体的VIT和MEN）"
+gbin:stSkill.gbin/r1363/f2	精神满满—
+gbin:stSkill.gbin/r1363/f85	"大家一起精神满满—
+（复活范围内阵亡的我方角色并恢复最大HP的75%）"
+gbin:stSkill.gbin/r1364/f2	北十字星
+gbin:stSkill.gbin/r1364/f85	借助夜空中十字星力量的必杀技。闪闪发光可漂亮了哦？
+gbin:stSkill.gbin/r1365/f2	大爆炸
+gbin:stSkill.gbin/r1365/f3	EX大爆炸
+gbin:stSkill.gbin/r1365/f85	轰隆—！来引发大爆炸吧！
+gbin:stSkill.gbin/r1366/f2	气旋爆破
+gbin:stSkill.gbin/r1366/f85	在大范围内引发风属性龙卷风的上级魔法哦。
+gbin:stSkill.gbin/r1367/f2	冰之圣域
+gbin:stSkill.gbin/r1367/f3	冰域S
+gbin:stSkill.gbin/r1367/f85	在大范围内引发冰属性龙卷风的上级魔法哦。
+gbin:stSkill.gbin/r1368/f2	小拉姆式炮击魔法
+gbin:stSkill.gbin/r1368/f3	炮击魔法
+gbin:stSkill.gbin/r1368/f85	看我狠狠轰你一炮！
+gbin:stSkill.gbin/r1369/f2	寒冰束缚
+gbin:stSkill.gbin/r1369/f85	抓到啦—！
+gbin:stSkill.gbin/r1370/f2	冰柱龙卷
+gbin:stSkill.gbin/r1370/f3	冰柱T
+gbin:stSkill.gbin/r1370/f85	把你关进冰之圣域里吧。
+gbin:stSkill.gbin/r1371/f2	气旋龙卷
+gbin:stSkill.gbin/r1371/f85	能引发超巨大龙卷风的攻击魔法哦。全都给我吹飞吧—！
+gbin:stSkill.gbin/r1372/f2	剧毒魔法
+gbin:stSkill.gbin/r1372/f85	乖乖中毒吧！
+gbin:stSkill.gbin/r1373/f2	冰之棺
+gbin:stSkill.gbin/r1373/f85	把封进冰之棺的敌人击碎来攻击，这是和小罗姆同款的魔法哦！
+gbin:stSkill.gbin/r1374/f2	E力量暴风雪
+gbin:stSkill.gbin/r1374/f85	"这可是姐姐亲传的永恒力量暴风雪哦！
+……话说，“中二”是什么呀？"
+gbin:stSkill.gbin/r1375/f2	来摸摸咯
+gbin:stSkill.gbin/r1375/f85	"嗯——，要摸摸哪里才好呢？
+（使我方单体进入治疗状态。）"
+gbin:stSkill.gbin/r1376/f2	要加油哦
+gbin:stSkill.gbin/r1376/f85	"本小姐都为你加油了，给我好好努力啊！
+（恢复我方单体25%的HP，并提升INT和MEN）"
+gbin:stSkill.gbin/r1377/f2	绝对零度
+gbin:stSkill.gbin/r1377/f85	"这可是我的最强魔法哦！
+谁都别想从绝对零度的寒气中逃脱！"
+gbin:stSkill.gbin/r1378/f2	大爆炸
+gbin:stSkill.gbin/r1378/f3	EX大爆炸
+gbin:stSkill.gbin/r1378/f85	轰隆—！来引发大爆炸吧！
+gbin:stSkill.gbin/r1379/f2	气旋爆破
+gbin:stSkill.gbin/r1379/f85	在大范围内引发风属性龙卷风的上级魔法哦。
+gbin:stSkill.gbin/r1380/f2	冰之圣域
+gbin:stSkill.gbin/r1380/f3	冰域S
+gbin:stSkill.gbin/r1380/f85	在大范围内引发冰属性龙卷风的上级魔法哦。
+gbin:stSkill.gbin/r1381/f2	小拉姆式炮击魔法
+gbin:stSkill.gbin/r1381/f3	炮击魔法
+gbin:stSkill.gbin/r1381/f85	看我狠狠轰你一炮！
+gbin:stSkill.gbin/r1382/f2	寒冰束缚
+gbin:stSkill.gbin/r1382/f85	抓到啦—！
+gbin:stSkill.gbin/r1383/f2	冰柱龙卷
+gbin:stSkill.gbin/r1383/f3	冰柱T
+gbin:stSkill.gbin/r1383/f85	把你关进冰之圣域里吧。
+gbin:stSkill.gbin/r1384/f2	气旋龙卷
+gbin:stSkill.gbin/r1384/f85	能引发超巨大龙卷风的攻击魔法哦。全都给我吹飞吧—！
+gbin:stSkill.gbin/r1385/f2	剧毒魔法
+gbin:stSkill.gbin/r1385/f85	乖乖中毒吧！
+gbin:stSkill.gbin/r1386/f2	冰之棺
+gbin:stSkill.gbin/r1386/f85	把封进冰之棺的敌人击碎来攻击，这是和小罗姆同款的魔法哦！
+gbin:stSkill.gbin/r1387/f2	E力量暴风雪
+gbin:stSkill.gbin/r1387/f85	"这可是姐姐亲传的永恒力量暴风雪哦！
+……话说，“中二”是什么呀？"
+gbin:stSkill.gbin/r1388/f2	来摸摸咯
+gbin:stSkill.gbin/r1388/f85	"嗯——，要摸摸哪里才好呢？
+（使我方单体进入治疗状态。）"
+gbin:stSkill.gbin/r1389/f2	要加油哦
+gbin:stSkill.gbin/r1389/f85	"本小姐都为你加油了，给我好好努力啊！
+（恢复我方单体25%的HP，并提升INT和MEN）"
+gbin:stSkill.gbin/r1390/f2	绝对零度
+gbin:stSkill.gbin/r1390/f85	"这可是我的最强魔法哦！
+谁都别想从绝对零度的寒气中逃脱！"

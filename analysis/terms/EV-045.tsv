@@ -1,0 +1,23 @@
+jp	sense	zh	status	v_stable_id	evidence
+ネプテューヌ	character	涅普迪努	shared	script:GAME.CPK!EVENT/SCRIPT/1006/main.CL3!main.DAT@0x1a594#0	neptunia_glossary.json
+ノワール	character	诺瓦露	shared	script:GAME.CPK!EVENT/SCRIPT/1006/main.CL3!main.DAT@0x1b154#0	neptunia_glossary.json
+ブラン	character	布兰	shared	script:GAME.CPK!EVENT/SCRIPT/1006/main.CL3!main.DAT@0x1b2a4#0	neptunia_glossary.json
+ベール	character	贝露	shared	script:GAME.CPK!EVENT/SCRIPT/1006/main.CL3!main.DAT@0x1aab4#0	neptunia_glossary.json
+イストワール	character	伊丝特瓦尔	shared	script:GAME.CPK!EVENT/SCRIPT/1006/main.CL3!main.DAT@0x1a514#0	neptunia_glossary.json
+アイエフ	character	艾伊芙	shared	script:GAME.CPK!EVENT/SCRIPT/1006/main.CL3!main.DAT@0x1f484#0	neptunia_glossary.json
+コンパ	character	空帕	shared	script:GAME.CPK!EVENT/SCRIPT/1006/main.CL3!main.DAT@0x1f484#0	neptunia_glossary.json
+ホワイトハート	transformed persona	白色之心	shared	script:GAME.CPK!EVENT/SCRIPT/1011/main.CL3!main.DAT@0x6cd9c#0	neptunia_glossary.json
+プラネテューヌ	location	紫曜之都	shared	script:GAME.CPK!EVENT/SCRIPT/1006/main.CL3!main.DAT@0x1f264#0	neptunia_glossary.json
+ゲイムギョウ界	setting	游戏业界	shared	script:GAME.CPK!EVENT/SCRIPT/1006/main.CL3!main.DAT@0x20d34#0	neptunia_glossary.json
+ネプギア	character	涅普姬雅	v_specific	script:GAME.CPK!EVENT/SCRIPT/1006/main.CL3!main.DAT@0x1a2d4#0	V EV-045 script
+プルルート	character	普露露特	v_specific	script:GAME.CPK!EVENT/SCRIPT/1006/main.CL3!main.DAT@0x1a8d4#0	V EV-045 script
+ピーシェ	character	碧榭	v_specific	script:GAME.CPK!EVENT/SCRIPT/1006/main.CL3!main.DAT@0x1a984#0	V EV-045 script
+いーすん	character nickname (Histoire)	伊斯	v_specific	script:GAME.CPK!EVENT/SCRIPT/1006/main.CL3!main.DAT@0x1a2d4#0	V EV-045 script
+ユニ	character	优妮	v_specific	script:GAME.CPK!EVENT/SCRIPT/1006/main.CL3!main.DAT@0x1b334#0	V EV-045 script
+ロム	character	罗姆	v_specific	script:GAME.CPK!EVENT/SCRIPT/1006/main.CL3!main.DAT@0x1b364#0	V EV-045 script
+ラム	character	拉姆	v_specific	script:GAME.CPK!EVENT/SCRIPT/1006/main.CL3!main.DAT@0x1b394#0	V EV-045 script
+レイ	character	蕾伊	v_specific	script:GAME.CPK!EVENT/SCRIPT/1006/main.CL3!main.DAT@0x1f264#0	V EV-045 script
+キセイジョウ・レイ	character	奇生条·蕾伊	v_specific	script:GAME.CPK!EVENT/SCRIPT/1006/main.CL3!main.DAT@0x1f264#0	V EV-045 script
+クロワール	character	库洛瓦尔	v_specific	script:GAME.CPK!EVENT/SCRIPT/1009/main.CL3!main.DAT@0x16310#0	V EV-045 script
+アノネデス	character	阿诺涅德斯	v_specific	script:GAME.CPK!EVENT/SCRIPT/1008/main.CL3!main.DAT@0x2eb3c#0	V EV-045 script
+女神候補生	title/role	女神候补生	v_specific	script:GAME.CPK!EVENT/SCRIPT/1006/main.CL3!main.DAT@0x1f484#0	V EV-045 script

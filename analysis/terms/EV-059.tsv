@@ -1,0 +1,4 @@
+jp	sense	zh	status	v_stable_id	evidence
+ノワール	character	诺瓦露	shared	script:GAME.CPK!EVENT/SCRIPT/8422/main.CL3!main.DAT@0x2f404#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000003#2)
+プラネテューヌ	location	紫曜之都	shared	script:GAME.CPK!EVENT/SCRIPT/8421/main.CL3!main.DAT@0x2f338#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000001#1)
+シェア	mechanic	信仰份额	shared	script:GAME.CPK!EVENT/SCRIPT/8421/main.CL3!main.DAT@0x2f338#0	neptunia_glossary.json (base:EBOOT.BIN@0x4daa60)

@@ -1,0 +1,26 @@
+jp	sense	zh	status	v_stable_id	evidence
+イストワール	character	伊丝特瓦尔	shared	script:GAME.CPK!EVENT/SCRIPT/1016/main.CL3!main.DAT@0x6520c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000950#826)
+ネプテューヌ	character	涅普迪努	shared	script:GAME.CPK!EVENT/SCRIPT/1016/main.CL3!main.DAT@0x6544c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000001#0)
+ノワール	character	诺瓦露	shared	script:GAME.CPK!EVENT/SCRIPT/1016/main.CL3!main.DAT@0x6623c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000003#2)
+ブラン	character	布兰	shared	script:GAME.CPK!EVENT/SCRIPT/1016/main.CL3!main.DAT@0x668fc#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000004#3)
+ベール	character	贝露	shared	script:GAME.CPK!EVENT/SCRIPT/1016/main.CL3!main.DAT@0x67c4c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000002#1)
+ホワイトハート	transformed persona	白色之心	shared	script:GAME.CPK!EVENT/SCRIPT/1016/main.CL3!main.DAT@0x66ccc#0	neptunia_glossary.json
+アイエフ	character	艾伊芙	shared	script:GAME.CPK!EVENT/SCRIPT/1016/main.CL3!main.DAT@0x6d14c#0	neptunia_glossary.json
+コンパ	character	空帕	shared	script:GAME.CPK!EVENT/SCRIPT/1016/main.CL3!main.DAT@0x6d2cc#0	neptunia_glossary.json
+マジェコンヌ	character	玛洁空奴	shared	script:GAME.CPK!EVENT/SCRIPT/1016/main.CL3!main.DAT@0x6b0ac#0	neptunia_glossary.json
+プルルート	character	普露露特	v_specific	script:GAME.CPK!EVENT/SCRIPT/1016/main.CL3!main.DAT@0x6544c#0	V script speaker & dialogue
+いーすん	character nickname (Histoire)	伊斯	v_specific	script:GAME.CPK!EVENT/SCRIPT/1016/main.CL3!main.DAT@0x655dc#0	V script dialogue nickname for イストワール
+ユニ	character	优妮	v_specific	script:GAME.CPK!EVENT/SCRIPT/1016/main.CL3!main.DAT@0x6620c#0	V script speaker & dialogue (mk2 sibling standard)
+ラム	character	拉姆	v_specific	script:GAME.CPK!EVENT/SCRIPT/1016/main.CL3!main.DAT@0x6692c#0	V script speaker & dialogue (mk2 sibling standard)
+ロム	character	萝姆	v_specific	script:GAME.CPK!EVENT/SCRIPT/1016/main.CL3!main.DAT@0x669cc#0	V script speaker & dialogue (mk2 sibling standard)
+ネプギア	character	涅普姬雅	v_specific	script:GAME.CPK!EVENT/SCRIPT/1016/main.CL3!main.DAT@0x6821c#0	V script speaker & dialogue (mk2 sibling standard)
+ピーシェ	character	碧榭	v_specific	script:GAME.CPK!EVENT/SCRIPT/1016/main.CL3!main.DAT@0x67c7c#0	V script speaker & dialogue
+マジェコン	character	玛洁空	v_specific	script:GAME.CPK!EVENT/SCRIPT/1016/main.CL3!main.DAT@0x667fc#0	V script speaker (Copypaste)
+コピリーちゃん	character nickname (Copypaste)	可比莉酱	v_specific	script:GAME.CPK!EVENT/SCRIPT/1016/main.CL3!main.DAT@0x6692c#0	V script dialogue nickname for マジェコン
+アクダイジーン	character	阿库代吉恩	v_specific	script:GAME.CPK!EVENT/SCRIPT/1016/main.CL3!main.DAT@0x6a2ac#0	V script speaker
+アブネス	character	阿布涅丝	v_specific	script:GAME.CPK!EVENT/SCRIPT/1016/main.CL3!main.DAT@0x6aa5c#0	V script speaker
+ワレチュー	character	瓦雷丘	v_specific	script:GAME.CPK!EVENT/SCRIPT/1016/main.CL3!main.DAT@0x6b02c#0	V script speaker & dialogue (mk2 sibling standard)
+アノネデス	character	阿诺涅德丝	v_specific	script:GAME.CPK!EVENT/SCRIPT/1016/main.CL3!main.DAT@0x6b75c#0	V script speaker
+レイ	character	蕾伊	v_specific	script:GAME.CPK!EVENT/SCRIPT/1016/main.CL3!main.DAT@0x6b72c#0	V script speaker & dialogue
+クロワール	character	库洛瓦尔	v_specific	script:GAME.CPK!EVENT/SCRIPT/1017/main.CL3!main.DAT@0x32e18#0	V script speaker
+七賢人	organization	七贤人	v_specific	script:GAME.CPK!EVENT/SCRIPT/1016/main.CL3!main.DAT@0x6a06c#0	V script dialogue

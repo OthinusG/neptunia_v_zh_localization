@@ -1,0 +1,14 @@
+jp	sense	zh	status	v_stable_id	evidence
+ネプテューヌ	character	涅普迪努	shared	script:GAME.CPK!EVENT/SCRIPT/0100/main.CL3!main.DAT@0x23a80#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000001#0)
+ノワール	character	诺瓦露	shared	script:GAME.CPK!EVENT/SCRIPT/0100/main.CL3!main.DAT@0x234f8#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000003#2)
+ブラン	character	布兰	shared	script:GAME.CPK!EVENT/SCRIPT/0100/main.CL3!main.DAT@0x23af0#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000004#3)
+イストワール	character	伊丝特瓦尔	shared	script:GAME.CPK!EVENT/SCRIPT/0101/main.CL3!main.DAT@0x59ec#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000950#826)
+ブラックハート	transformed persona	圣黑之心	shared	script:GAME.CPK!EVENT/SCRIPT/0100/main.CL3!main.DAT@0x234c0#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000023#22)
+プラネテューヌ	location	紫曜之都	shared	script:GAME.CPK!EVENT/SCRIPT/0100/main.CL3!main.DAT@0x236a8#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000001#1)
+ラステイション	location	黑土边域	shared	script:GAME.CPK!EVENT/SCRIPT/0101/main.CL3!main.DAT@0x76ec#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000003#3)
+ルウィー	location	白露之滨	shared	script:GAME.CPK!EVENT/SCRIPT/0100/main.CL3!main.DAT@0x23aa8#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000004#4)
+プルルート	character	普露露特	v_specific	script:GAME.CPK!EVENT/SCRIPT/0100/main.CL3!main.DAT@0x236e0#0	V script speaker & dialogue
+アイリスハート	transformed persona	虹膜之心	v_specific	script:GAME.CPK!EVENT/SCRIPT/0100/main.CL3!main.DAT@0x23490#0	V script speaker & dialogue (Pururut HDD)
+いーすん	character nickname (Histoire)	伊斯	v_specific	script:GAME.CPK!EVENT/SCRIPT/0100/main.CL3!main.DAT@0x23c10#0	V script dialogue nickname for イストワール
+七賢人	organization	七贤人	v_specific	script:GAME.CPK!EVENT/SCRIPT/0100/main.CL3!main.DAT@0x23960#0	V script dialogue (antagonist group in V)
+ネプステーション	program/show	涅普电台	v_specific	script:GAME.CPK!EVENT/SCRIPT/0101/main.CL3!main.DAT@0x73c0#0	V script dialogue (Neptune's show)

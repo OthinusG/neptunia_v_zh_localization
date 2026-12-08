@@ -1,0 +1,7 @@
+jp	sense	zh	status	v_stable_id	evidence
+アイリスハート	transformed_persona	虹膜之心	v_new	gbin:stGallery.gbin/r8/f0	gbin:stGallery.gbin/r8/f0
+イエローハート	transformed_persona	黄色之心	v_new	gbin:stGallery.gbin/r17/f0	gbin:stGallery.gbin/r17/f0
+プラネテューヌ	location	紫曜之都	shared	gbin:stGallery.gbin/r31/f0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000001#1)
+ラステイション	location	黑土边域	shared	gbin:stGallery.gbin/r32/f0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000003#3)
+ルウィー	location	白露之滨	shared	gbin:stGallery.gbin/r33/f0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000004#4)
+リーンボックス	location	绿荫箱庭	shared	gbin:stGallery.gbin/r34/f0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000002#2)

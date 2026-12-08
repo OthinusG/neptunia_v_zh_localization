@@ -1,0 +1,452 @@
+stable_id	zh
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5e0cc#0	"哦—，七贤人……也就是说他们几个，
+就是这次的反派角色对吧？"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5e14c#0	"……真的明白了吗？
+你有好好听人说话吗？"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5e1ac#0	"啊，干嘛用那种怀疑的眼神看我。
+我有在好好听啦"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5e1dc#0	那好，你简单复述一下我刚才说的话
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5e20c#0	"哦，打算考验我吗？
+好呀，这个挑战我接下了！"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5e23c#0	"那个……所谓七贤人，
+就是反对女神治理国家，
+一直在那儿唧唧歪歪挑刺的家伙对吧？"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5e26c#0	嗯。到目前为止是对的
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5e29c#0	"结论，七贤人是坏家伙。
+证明完毕！"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5e31c#0	"省略过头了！才不是那么简单的事……
+你果然从中间开始就完全没在听吧？"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5e37c#0	啊哈哈，被发现啦
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5e51c#0	"哎呀～？
+小涅普说的话，很奇怪吗～？"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5e54c#0	……难道说，你也没听懂吗？
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5e57c#0	"嗯～……七贤人就是，
+老是说些坏话的女孩子对吧～？
+我最不擅长应付那孩子了～……"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5e62c#0	"……连你都只理解到这种程度啊。
+好吧，我只再说明最后一次。"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5e68c#0	可能会有点长，这次可要给我好好记牢了
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5e82c#0	"哎—，很长吗？
+不能像游戏名人那样连打按键跳过吗？"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5e85c#0	"我不擅长连打呀～，
+还是按Start键跳过比较好呢～"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5e9fc#0	……给—我—好—好—听—着—哦？
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5ebcc#1	是……
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5ec2c#0	是……
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5eebc#0	"七贤人——因为有七位首领，
+所以才得此名的神秘组织"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5eeec#0	"他们主张通过制定正确的法规，
+来建设不需要女神统治的国家
+"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5ef1c#0	"既然打着这样的旗号，
+他们当然也否定女神本身的存在"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5ef4c#0	"普露露特在建立紫曜之都后，
+也受到过好几次骚扰了呢"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5ef7c#0	"虽然推测他们大概是从十年前开始活动的，
+但那方面的情报也很模糊，
+总之充满了秘密……"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5efac#0	"说到底，就连首领的七个人里，
+公开露面的也只有一个人而已"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5efdc#0	"虽然也有传言说他们在背地里干着犯罪般的勾当，
+但没有任何确凿的证据"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5f00c#0	"刚才说的可能和白露之滨有所勾结，
+也终究只是那种传言之一罢了"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5f03c#0	"不过，据说赞同他们思想的普通民众，
+数量也相当可观"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5f06c#0	"所以，也没办法简单地把他们断定为
+百分之百的邪恶"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5f09c#0	"……怎么样？我尽量总结得简单些了，
+这次总算听明白了吧？"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5f2fc#0	这个嘛—……
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5f37c#0	那个呀～……
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5f52c#0	"……啊啊，这种事就叫白费力气吧。
+行了，算了。我累坏了……"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5f5ac#0	"啊啊！普露露，诺瓦露她刚才，
+把我们两个给抛弃了！"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5f72c#0	别抛弃我们嘛～，小诺瓦露～
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5f87c#0	"啊—，好吵好吵。
+之后自己去看涅普百科复习去"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5fa6c#0	"呜呜，诺瓦露好冷漠……
+真是的，诺瓦露的解释
+总是绕来绕去的，太难懂了啦"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5fa9c#0	就是说嘛就是说嘛～
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5facc#0	"明明直接认定他们是坏家伙
+不就简单多了嘛……。
+那个—，叫什么来着？七味粉？"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5fafc#0	七味粉是坏家伙～
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5fc4c#0	是七贤人吧！怎么连名字都忘了啊！
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5ff7c#0	哗啦！
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x5ffbc#0	……找到你了！
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6016c#0	涅普！？谁啊？普露露，有人来了哦？
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x602ec#0	呃，说曹操曹操到……
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6043c#0	是爱欺负人的家伙～！
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x605dc#0	哼嗯。你就是那个新来的呢……盯——……
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6060c#0	"什、什么情况？这孩子是谁？
+从脚尖到头顶，
+正被她舔舐般地上下打量着啊！"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6081c#0	"哎呀？她的目标难道是涅普迪努……？
+那抱歉了。
+我可不太想跟她扯上关系"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6084c#0	我也是～……抱歉啦，小涅普～……
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x60a8c#0	"啊啊！两个人淡出退场了！
+等等，别抛下我啊—！"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x60c3c#0	"嗯嗯……从外表上看虽然也不能说不是少女……
+但是，身体还没发育完全！
+你是幼女！幼女认定！"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x60cbc#0	"涅普！？
+被比自己还小的小不点认定成幼女了！？"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x60d1c#0	"真是的……竟然让这么年幼无知的幼女
+作为女神来工作！"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x60d9c#0	"太不人道了！太畜生了！简直是无法无天的国家！
+不可原谅，紫曜之都！！"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x60dcc#0	这次又自顾自地发火了……
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x60dfc#0	"真是的—，搞什么嘛！
+凭什么要被素不相识的幼女，
+一直幼女幼女地叫个不停啊！？"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x60e2c#0	"你、你说什么！？
+我哪里像幼女了！
+说别人是幼女的人才是幼女呢！"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x60e5c#0	"那这么说果然还是你才是幼女吧。
+先说幼女的可是你那边哦！"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x60e8c#0	"又说我是幼女！
+一而再再而三地……
+不可原谅！气死我了！"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x60ebc#0	哦，想打架吗？比打架我可不会输的哦！
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6100c#0	"呜哇啊—！她打人了—！
+幼女打人了—！呜哇啊啊—！"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6103c#0	"哼哼—。完全不是对手嘛。
+幼女想向我挑战还早了一百年呢！"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6106c#0	呜哇—！她又说我是幼女了—！
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6131c#0	哇啊～，小涅普好厉害～……
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6134c#0	倒不如说，是对方太弱了吧？
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6137c#0	"不过，原来如此。不陪她讲歪理，
+直接用物理手段进攻也算是一招呢。
+……嘛，我是学不来就是了"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x615dc#0	"吸溜……真不敢相信！
+对幼女动手可是违反国际法的！
+绝对不会原谅你的—！"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6160c#0	啊，刚才自己承认是幼女了！
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6168c#0	啊……不、不是。刚才那是……
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x616ec#0	略略略！果然就是幼女嘛。幼女幼女—！
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6171c#0	呜、呜……呜哇啊啊啊啊！！
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x619cc#0	……小涅普，说得太过分了啦～
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x619fc#0	真不成熟呢，跟小孩子较劲……
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x61c5c#0	"哎？怎么变成我在被指责了？
+不会吧，我也是因为被你们俩抛弃了
+才没办法……"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x61ddc#0	乖啦乖啦，好孩子别哭了嘛～
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x61fcc#0	"啊，渗出血来了哦。
+是被涅普迪努抓伤的吧。好可怜……"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x621bc#0	哎哎—……？这股疏离感是怎么回事……
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x623ac#0	"呜咕、吸溜……别碰我！
+我才不接受敌人的施舍！"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x624cc#0	啪
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6259c#0	好痛～……
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x626ec#0	"啊，喂。
+人家好心想帮你包扎一下的……"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6276c#0	"好吵好吵！
+……哼。终于露出本性了吧，
+紫曜之都！"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6279c#0	"让幼女当女神来使唤就已经出局了，
+被逼急了竟然还施暴……太差劲了！
+会给年幼的幼女带来不良影响的！"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x628ec#0	先动手的人明明是你那边吧！
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x62a3c#0	我才不是幼女呢～……
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x62b8c#0	"真是的，每次每次
+都跑来找茬大闹一场……"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x62bbc#0	"闭嘴！
+我可是为了保护全世界的年幼幼女
+才展开活动的！"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x62bec#0	"所以我就是正义！
+违抗我的人，全都是异常性癖好者！"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x62d3c#0	这也太蛮不讲理了吧……
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x62d9c#0	"不过话说回来，
+那家伙的情报看来是真的呢。
+没想到，竟然能和我打得不相上下……"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x62eec#0	哪止不相上下，你不是都被她弄哭了吗
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6303c#0	是小涅普压倒性的胜利对吧～？
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6306c#0	都说了好吵啊！
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6309c#0	"……咳哼。我已经调查清楚了。
+你就是这个国家的，新女神对吧！"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6323c#0	"哦哦？
+连素不相识的幼女，
+都已经知道我的大名了吗？"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6326c#0	"哎呀—，真伤脑筋—。
+变得太有名的话，私人空间都……
+魅力太大也真是让人头疼啊—"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x633bc#0	这孩子，不是女神哦
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6343c#0	……哎？
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6358c#0	"喂，诺瓦露。用不着这么直白吧。
+人家好不容易以为我是女神的……"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6370c#0	就是说嘛～。小涅普，又不会变身～
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6385c#0	……哎？哎？
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6388c#0	"啊—，连普露露也这样—。不行的啦。
+怎么能说破坏小孩子梦想的话呢……"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x638bc#0	"不是、女神……？
+那、那我为什么会输啊！？"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x63a0c#0	因为你太弱了吧？
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x63c9c#0	是因为太弱了吗～？
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x63e3c#0	比史莱犬还要弱呢
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x63f1c#0	你、你你、你！叫什么名字！？
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x63f4c#0	我？我叫涅普迪努……
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x63f7c#0	"涅普迪努是吧。
+这个名字，我绝对不会忘记的！"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x63fac#0	"啊，等等。光问别人的名字，
+自己却不报上名来，这样不太好吧？"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x63fdc#0	……哼哼。好吧，就特别告诉你好了
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x641ac#0	"我正是七贤人之一！
+既是七贤人的偶像又是宣传担当！
+阿布涅斯酱哦！"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6452c#0	"涅普！？什、什么？刚才那帅气的演出？
+我初登场的时候，可没有那种特效啊？"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6458c#0	"今天的事，我会好好提交到七贤人会议上
+讨论的"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x645bc#0	"等我们认真起来，
+这种国家转眼间就会被法规捆得严严实实！
+给我做好觉悟吧！"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x647ec#0	"走掉了……唔—，好狡猾！
+明明是个弱爆了的萝莉，
+居然有那么帅气的Logo！"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6481c#0	"不过话说回来，那么弱居然也是七贤人之一……
+七贤人其实也没什么大不了的？"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x6492c#0	"嘛，单就那孩子的战斗力来看确实如此呢。
+虽然不知道其他六个人怎么样"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x64a7c#0	"幸好有小涅普在，真是帮大忙了～。
+平时那孩子，老是只对我说些
+欺负人的话～"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x64aac#0	"嘛，跟笨蛋讲深奥的道理也行不通。
+这正是所谓的，笨蛋和剪刀都要看怎么用呢"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x64c9c#0	"哎嘿嘿嘿—，也没有那么厉害啦—……不对，
+诺瓦露，你这是在夸我吗？"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x64ccc#0	"是在夸你哦。为了报复今天的事，
+她以后说不定还会来吵吵闹闹的，
+到时候就拜托你了，涅普迪努"
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x64e1c#0	拜托你啦～，小涅普～
+script:GAME.CPK!EVENT/SCRIPT/0109/main.CL3!main.DAT@0x64ecc#0	"嗯、嗯……
+被大家依赖是很高兴啦，
+但总觉得好像被顺理成章地利用了……"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x25ec4#0	啊—，好累啊—！已经动不了了！
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x25ef4#0	我也精疲力竭了～……
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x26044#0	"真是的，真没出息。
+这点工作，算不上什么大事吧"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x26074#0	"算得上大事啦～……
+小诺瓦露，精力太充沛了～……"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x261c4#0	"就是说啊。先不管普露露，
+我的身体构造本来就不是为了
+老老实实干活而设计的！"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x261f4#0	"别找这种莫名其妙的借口。听好了？
+普露露特是女神，而你是寄人篱下的食客哦"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x26224#0	"你们两个，立场都决定你们必须比我
+多干几十倍的活才行"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x26254#0	"好严格！诺瓦露太严格了啦！
+就连伊斯，
+都没有对我这么严格过！"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x26284#0	"不经历严厉的管教
+是没有人能独当一面的"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x263d4#0	"呐呐。小涅普偶尔会提到的
+那个伊斯，是谁呀？"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x26404#0	"啊啊，我也很在意呢。
+听名字，是中华系的人？"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x265a4#0	"不对不对。不是易孙，是伊斯。
+是假名不是汉字。这点很重要"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x265d4#0	哇啊。小涅普的中文发音好标准～
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x26724#0	"不是，怎么写汉字之类的
+根本无所谓啦。
+所以，到底是谁啊？"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x26754#0	嗯—，该怎么解释才好呢—……
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x26784#0	"伊斯是我所在国家的教祖，
+总是飘在空中，
+虽然很聪明但总感觉哪里缺根筋……"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x267b4#0	"然后动不动就生气喊着“快去工作—！”。
+嘛，虽然我也搞不太清她算不算人就是了"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x26834#0	……啊啊嗯。总算大概明白了
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x269b4#0	刚才那样就听懂了～？小诺瓦露好厉害～
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x26b04#0	"哎哎哎？反而是普露露没听懂吗？
+我有点受打击了"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x26c54#0	"其实我也完全没听懂你的解释就是了。
+你看，这里不也有个差不多的家伙嘛"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x26c84#0	"飘在空中，虽然聪明但有点缺根筋，
+还总是生气催着去工作的家伙"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x26cb4#0	"呼哎？
+啊～！原来如此，确实是呢！
+跟伊丝特瓦尔一模一样～！"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x26e14#0	"嗯嗯。你能明白真是太好了……
+哎？刚才，伊丝特瓦尔……"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x26eb4#0	"普露露特小姐。普露露特小姐。
+请开一下门—(ﾟ∀ﾟ　)"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x26ee4#0	啊，看来正好回来了呢
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x26f14#0	"哎？刚才的声音……
+虽然比我认识的那个要萝莉音得多，
+难道说难道说……"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x270d4#0	欢迎回来～，伊丝特瓦尔～
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x27504#0	"哈啊，呼。
+总算回来了—……(；・∀・)"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x27534#0	涅普！？
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x27564#0	好慢呀～，你去哪里了呀～？
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x27594#0	"那个，稍微去了一趟街边上的杂货店
+买东西……
+(~_~;)"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x275c4#0	去那里的话，走路不是连一小时都不到吗
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x275f4#0	"话是这么说没错，
+因为五号电池在打折所以就多买了一些，
+结果重得要命……(-_-;)"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x27624#0	"结果，光是为了回来
+就花了三天时间……(-_-;)"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x27654#0	不行的啦～，身体这么小还勉强自己～
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x27684#0	果然哪里缺根筋呢，伊丝特瓦尔
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x279d4#0	"呜呜，真是无地自容……哦呀？
+好像有一位不认识的人在呢……
+那位是？(゜_゜>)"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x27b84#0	这孩子是小涅普～。是新交的朋友哦～
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x27bb4#0	"原来如此。
+总觉得好像在哪里见过面的样子……(-.-)
+"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x27be4#0	"啊，自我介绍迟了呢。
+我是肩负着引导这个国家女神职责的，
+名叫伊丝特瓦尔……(´▽｀)"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x27e04#0	"伊、伊……是伊斯啊—！！
+小小只的伊斯啊—！！"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x27fb4#0	"呀哇！？什什、什么情况？
+不要突然抱过来啊—！
+Σ(ﾟдﾟlll)"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x28014#0	"好可爱—！简直是掌上尺寸！
+小小伊斯！可爱伊斯！"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x282b4#0	原来伊斯，指的就是伊丝特瓦尔呀～？
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x282e4#0	"好像是这样呢。
+虽然嘴上说着什么小小只的"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x28314#0	"这样啊～。好可爱的叫法呢～。
+我也决定这么叫了～"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x28574#0	"等、好难受……
+你们两位，救命……( ＞Д＜；)"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x285a4#0	哇啊，不好了。伊斯要被压扁了～
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x286f4#0	"那个，还是阻止一下比较好呢。
+喂，快放开她。涅普迪努"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x289a4#0	"哈呜呜，遭大罪了—……
+真是的！不能突然全力抱住别人
+知道吗！？ﾟ(ﾟ´Д｀ﾟ)ﾟ"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x28b04#0	"啊哈哈，抱歉抱歉。
+因为伊斯实在太可爱了，一不小心就"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x28c04#0	"你这种人，要是养小动物的话
+肯定一天就会养死吧"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x28c34#0	"呐呐，我能把这个伊斯带回去吗？
+要是和大伊斯摆在一起，
+感觉会是相当梦幻的画面呢"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x28d84#0	"还有大伊斯吗～？
+那样的话～，交换一下也不错呢～"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x28f24#0	"不要擅自把我就这样拿去交易啊！
+那个，……您刚才说是叫涅普迪努小姐，
+没错吧？(´▽｀)"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x28f54#0	"嗯。那个—，果然伊斯也
+不认识我吗？"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x28f84#0	"是的，不认识。(=_=)
+不……按理说是不认识才对……
+但总觉得心里像卡着什么东西一样……"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x28fb4#0	真的吗！？那你能认出我吗！？
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x28fe4#0	"不，倒也不是那样……这样吧。
+总之能先请您详细说明一下情况吗？(－－〆)
+"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x29014#0	嗯！
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x29294#0	"……原来如此。在涅普迪努小姐原本所在的地方，
+涅普迪努小姐是女神，
+诺瓦露小姐和我也在那里……(－－〆)"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x292c4#0	"就是这样啊。
+一开始我还以为是诺瓦露在欺负我，
+故意装作不认识呢"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x292f4#0	"可是，诺瓦露是冒牌诺瓦露，
+伊斯又这么小小只，
+我已经完全搞不懂是怎么回事了"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x29444#0	"我说过多少次了，
+能不能认真别再用那个称呼了？"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x295e4#0	"嗯嗯……如果是这样的话……(-_-)
+但是，那种事……？
+不，也不能否定这种可能性……"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x29614#0	（噗嘶噗嘶……）
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x29764#0	哇啊～！伊斯，头上在冒烟了～！
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x29934#0	"喂，不要紧吧？
+是不是超出处理能力了？"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x29ad4#0	"哎哎？小小伊斯，配置这么低的吗？
+感觉像是为了追求便携性而牺牲了性能？"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x29b04#0	"人家正在认真思考问题呢，
+请不要在旁边插科打诨！(｀・ω・´)"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x29b34#0	"所以，也就是说……是的。
+果然，只能得出这个结论了呢
+(一_一)"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x29b64#0	"什么什么？
+别一个人自顾自地接受了，快好好解释一下啊"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x29b94#0	这终究只是我的推测……(-_-;)
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x29bc4#0	"涅普迪努小姐，您说不定……
+是从另一个次元的世界过来的！
+(-_-)/~"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x29cb4#0	什、什么——！？
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x29ef4#0	你在胡说些什么啊……
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2a094#0	"啊—不行不行。
+这里应该是三个人异口同声的时候吧。
+真是的—，一点都不懂配合"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2a0c4#0	这种异想天开的话怎么可能配合得起来啊
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2a0f4#0	"伊丝特瓦尔也是。
+这孩子说的只是胡吹大气罢了，
+用不着认真理会她的哦？"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2a124#0	"才不是胡吹大气呢！
+我可是女神，而且是主角啊！"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2a2c4#0	"当成胡吹大气一笔带过倒是很简单，
+但话虽如此，她说的又莫名带有几分真实感……
+(ーー;)"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2a2f4#0	"更重要的是，如果那样的话
+就无法解释我对涅普迪努小姐感受到的，
+那股不可思议的亲切感了（￣＾￣）"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2a444#0	呐呐，另一个次元是什么呀～？
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2a5c4#0	"伊丝特瓦尔……你一定是累了吧。
+是不是哪里出故障了？"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2a714#0	"那、那！要怎么才能回去啊？
+伊斯肯定知道的吧！？"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2a744#0	"哇哇哇，请不要一下子全都问过来！
+((=￣□￣=;),)"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2a774#0	"那个……我想想。(゜_゜)
+首先有必要确认一下涅普迪努小姐
+是否真的来自另一个次元"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2a8c4#0	"怎么确认啊？
+这种事怎么可能做得到嘛"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2a8f4#0	做得到哦=*＾-＾*=
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2a924#0	哎？
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2a954#0	"做得到。如果涅普迪努小姐原本的世界里
+也存在着“伊丝特瓦尔”的话，
+同为我自己，一定能够取得联系才对＾＾"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2aaa4#0	"哦哦哦，好厉害！伊斯你这家伙，
+什么时候学会这种新功能的！？"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2ac44#0	"哇啊～。那这样的话～，
+就能和大伊斯说话了呢～"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2ade4#0	"那么，请稍等片刻。
+我这就立刻尝试进行通讯(｀・ω・´)"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2ae14#0	嗯！拜托你了！
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2b064#0	扑通扑通～。好兴奋～
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2b264#0	唉。随便你们折腾吧
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2b3e4#0	"……那个。呐—，伊斯。还没好吗？
+已经等了挺久了哦"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2b414#0	"啊啊真是的，请不要跟我搭话。
+这可不是一瞬间就能做到的事
+{{ (>_<) }}"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2b444#0	"要和另一个次元通讯的话，我想想……
+至少需要三天以上哦？
+(・A・)"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2b4c4#0	"要那么久！？
+不能想办法打个折缩短到三分钟左右吗？"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2b644#0	好想快点说上话呀～。再加把劲嘛～
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2b674#0	请不要提无理的要求……(-_-;)
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2b6a4#0	"啊，还有。(｀・ω・´)
+在通讯接通之前，我将完全
+无法移动也无法说话"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2b6d4#0	"在这期间，可不许对我搞恶作剧哦？
+那么……(-_-)"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2b874#0	啊，等一下。我话还没说完……
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2b8a4#0	"……正在搜索网络……
+……正在寻找连接目标……
+……正在搜索网络……(*･ω･*)~~~"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2b8d4#0	"哎呀—，没辙了。
+变得像快坏掉的电脑一样了"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2ba24#0	"戳戳～……哦哦～，真的动不了了～。
+像人偶一样～……"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2baa4#0	哎嘿嘿～。要不给她换换衣服什么的吧～
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2bbd4#0	"喂—。不是说了不许搞恶作剧吗。
+总之这三天？就先别管她了"
+script:GAME.CPK!EVENT/SCRIPT/0110/main.CL3!main.DAT@0x2bc04#0	"要是那样还不行的话，
+伊丝特瓦尔自己也就会死心了吧"

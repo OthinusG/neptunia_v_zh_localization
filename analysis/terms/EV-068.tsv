@@ -1,0 +1,6 @@
+jp	sense	zh	status	v_stable_id	evidence
+ネプテューヌ	character	涅普迪努	shared	script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5df20#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000001#0)
+ノワール	character	诺瓦露	shared	script:GAME.CPK!EVENT/SCRIPT/9028/main.CL3!main.DAT@0x5e110#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000003#2)
+ベール	character	贝露	shared	script:GAME.CPK!EVENT/SCRIPT/9027/main.CL3!main.DAT@0x5e300#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000002#1)
+イストワール	character	伊丝特瓦尔	shared	script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5e680#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000950#826)
+ラステイション	location	黑土边域	shared	script:GAME.CPK!EVENT/SCRIPT/9026/main.CL3!main.DAT@0x5df80#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000003#3)

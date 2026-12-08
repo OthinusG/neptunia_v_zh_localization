@@ -1,0 +1,24 @@
+jp	sense	zh	status	v_stable_id	evidence
+ネプテューヌ	character	涅普迪努	shared	script:GAME.CPK!EVENT/SCRIPT/0502/main.CL3!main.DAT@0x81b70#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000001#0)
+ノワール	character	诺瓦露	shared	script:GAME.CPK!EVENT/SCRIPT/0502/main.CL3!main.DAT@0x820e0#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000003#2)
+ブラン	character	布兰	shared	script:GAME.CPK!EVENT/SCRIPT/0502/main.CL3!main.DAT@0x82380#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000004#3)
+ベール	character	贝露	shared	script:GAME.CPK!EVENT/SCRIPT/0502/main.CL3!main.DAT@0x82670#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000002#1)
+イストワール	character	伊丝特瓦尔	shared	script:GAME.CPK!EVENT/SCRIPT/0502/main.CL3!main.DAT@0x824d0#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000950#826)
+アイエフ	character	IF	shared	script:GAME.CPK!EVENT/SCRIPT/0502/main.CL3!main.DAT@0x81cf0#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000005#4)
+コンパ	character	孔帕	shared	script:GAME.CPK!EVENT/SCRIPT/0502/main.CL3!main.DAT@0x81e40#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000006#5)
+プラネテューヌ	location	紫曜之都	shared	script:GAME.CPK!EVENT/SCRIPT/0502/main.CL3!main.DAT@0x88710#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000001#1)
+ラステイション	location	黑土边域	shared	script:GAME.CPK!EVENT/SCRIPT/0502/main.CL3!main.DAT@0x87990#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000003#3)
+リーンボックス	location	绿荫箱庭	shared	script:GAME.CPK!EVENT/SCRIPT/0502/main.CL3!main.DAT@0x8a100#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000002#2)
+ルウィー	location	白露之滨	shared	script:GAME.CPK!EVENT/SCRIPT/0502/main.CL3!main.DAT@0x89d90#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000004#4)
+ネプギア	character	涅普姬雅	v_specific	script:GAME.CPK!EVENT/SCRIPT/0502/main.CL3!main.DAT@0x82230#0	V script speaker & dialogue (mk2 sibling standard)
+いーすん	character nickname (Histoire)	伊斯	v_specific	script:GAME.CPK!EVENT/SCRIPT/0502/main.CL3!main.DAT@0x84e00#0	V script dialogue nickname for イストワール
+プルルート	character	普露露特	v_specific	script:GAME.CPK!EVENT/SCRIPT/0502/main.CL3!main.DAT@0x81f90#0	V script speaker & dialogue
+ピーシェ	character	碧雪	v_specific	script:GAME.CPK!EVENT/SCRIPT/0502/main.CL3!main.DAT@0x818a0#0	V script speaker & dialogue
+マジェコンヌ	character	玛洁空奴	shared	script:GAME.CPK!EVENT/SCRIPT/0501/main.CL3!main.DAT@0x173e0#0	neptunia_glossary.json
+マジェコン	character	玛洁空	v_specific	script:GAME.CPK!EVENT/SCRIPT/0501/main.CL3!main.DAT@0x18250#0	V script speaker
+レイ	character	蕾伊	v_specific	script:GAME.CPK!EVENT/SCRIPT/0501/main.CL3!main.DAT@0x18690#0	V script speaker & dialogue
+ワレチュー	character	瓦雷鼠	v_specific	script:GAME.CPK!EVENT/SCRIPT/0501/main.CL3!main.DAT@0x17a60#0	V script speaker & dialogue
+アノネデス	character	阿诺内德斯	v_specific	script:GAME.CPK!EVENT/SCRIPT/0501/main.CL3!main.DAT@0x17c70#0	V script speaker & dialogue
+アクダイジーン	character	阿库代吉恩	v_specific	script:GAME.CPK!EVENT/SCRIPT/0501/main.CL3!main.DAT@0x178e0#0	V script speaker
+アブネス	character	阿布涅斯	v_specific	script:GAME.CPK!EVENT/SCRIPT/0501/main.CL3!main.DAT@0x1a050#0	V script dialogue
+七賢人	organization	七贤人	v_specific	script:GAME.CPK!EVENT/SCRIPT/0501/main.CL3!main.DAT@0x18bd0#0	V script dialogue

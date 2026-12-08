@@ -1,0 +1,29 @@
+jp	sense	zh	status	v_stable_id	evidence
+ネプテューヌ	character	涅普迪努	shared	gstr:strEvent.gstr/7101	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000001#0)
+パープルハート	transformed persona	紫色之心	shared	gstr:strEvent.gstr/7102	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000021#20)
+ノワール	character	诺瓦露	shared	gstr:strEvent.gstr/7109	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000003#2)
+ブラックハート	transformed persona	黑色之心	shared	gstr:strEvent.gstr/7110	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000022#21)
+ベール	character	贝露	shared	gstr:strEvent.gstr/7115	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000002#1)
+グリーンハート	transformed persona	绿色之心	shared	gstr:strEvent.gstr/7116	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000023#22)
+ブラン	character	布兰	shared	gstr:strEvent.gstr/7121	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000004#3)
+ホワイトハート	transformed persona	白色之心	shared	gstr:strEvent.gstr/7122	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000024#23)
+コンパ	character	空帕	shared	gstr:strEvent.gstr/7129	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000005#4)
+アイエフ	character	艾伊芙	shared	gstr:strEvent.gstr/7134	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000006#5)
+イストワール	character	伊丝特瓦尔	shared	gstr:strEvent.gstr/7139	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000950#826)
+マジェコンヌ	character	玛洁空奴	shared	gstr:strEvent.gstr/7153	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000957#833)
+ラステイション	location	黑土边域	shared	gstr:strEvent.gstr/7169	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000003#3)
+ルウィー	location	白露之滨	shared	gstr:strEvent.gstr/7170	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000004#4)
+エグゼドライヴ	mechanic	EXE驱动	shared	gstr:strEvent.gstr/7719	user_instruction / neptunia_v_zh_localization
+プルルート	character	普露露特	v_new	gstr:strEvent.gstr/7104	gstr:strEvent.gstr/7104
+アイリスハート	transformed persona	爱丽丝之心	v_new	gstr:strEvent.gstr/7105	gstr:strEvent.gstr/7105
+ピーシェ	character	碧榭	v_new	gstr:strEvent.gstr/7106	gstr:strEvent.gstr/7106
+イエローハート	transformed persona	黄色之心	v_new	gstr:strEvent.gstr/7107	gstr:strEvent.gstr/7107
+ネプギア	character	涅普姬雅	v_new	gstr:strEvent.gstr/7127	gstr:strEvent.gstr/7127
+パープルシスター	transformed persona	紫色妹妹	v_new	gstr:strEvent.gstr/7128	gstr:strEvent.gstr/7128
+クロワール	character	库洛瓦尔	v_new	gstr:strEvent.gstr/7142	gstr:strEvent.gstr/7142
+ユニ	character	优妮	v_new	gstr:strEvent.gstr/7143	gstr:strEvent.gstr/7143
+ブラックシスター	transformed persona	黑色妹妹	v_new	gstr:strEvent.gstr/7144	gstr:strEvent.gstr/7144
+ラム	character	拉姆	v_new	gstr:strEvent.gstr/7145	gstr:strEvent.gstr/7145
+ロム	character	罗姆	v_new	gstr:strEvent.gstr/7147	gstr:strEvent.gstr/7147
+ホワイトシスター	transformed persona	白色妹妹	v_new	gstr:strEvent.gstr/7146	gstr:strEvent.gstr/7146
+レイ	character	蕾伊	v_new	gstr:strEvent.gstr/7149	gstr:strEvent.gstr/7149

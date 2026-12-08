@@ -1,0 +1,8 @@
+jp	sense	zh	status	v_stable_id	evidence
+ネプテューヌ	character	涅普迪努	shared	script:GAME.CPK!EVENT/SCRIPT/1011/main.CL3!main.DAT@0x6da6c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000001#0)
+ノワール	character	诺瓦露	shared	script:GAME.CPK!EVENT/SCRIPT/1011/main.CL3!main.DAT@0x6e37c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000003#2)
+ブラン	character	布兰	shared	script:GAME.CPK!EVENT/SCRIPT/1011/main.CL3!main.DAT@0x6d1dc#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000004#3)
+ベール	character	贝露	shared	script:GAME.CPK!EVENT/SCRIPT/1011/main.CL3!main.DAT@0x6cdcc#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000002#1)
+ブラックハート	transformed persona	黑色之心	shared	script:GAME.CPK!EVENT/SCRIPT/1013/main.CL3!main.DAT@0x2fbec#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000053#52)
+ホワイトハート	transformed persona	白色之心	shared	script:GAME.CPK!EVENT/SCRIPT/1011/main.CL3!main.DAT@0x6d20c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000054#53)
+グリーンハート	transformed persona	绿色之心	shared	script:GAME.CPK!EVENT/SCRIPT/1013/main.CL3!main.DAT@0x30a5c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000052#51)

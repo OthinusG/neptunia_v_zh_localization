@@ -1,0 +1,26 @@
+jp	sense	zh	status	v_stable_id	evidence
+ネプテューヌ	character	涅普迪努	shared	script:GAME.CPK!EVENT/SCRIPT/3101/main.CL3!main.DAT@0xcfa7c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000001#0)
+ノワール	character	诺瓦露	shared	script:GAME.CPK!EVENT/SCRIPT/3022/main.CL3!main.DAT@0x3e0ec#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000003#2)
+ブラン	character	布兰	shared	script:GAME.CPK!EVENT/SCRIPT/3612/main.CL3!main.DAT@0x90428#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000004#3)
+ベール	character	贝露	shared	script:GAME.CPK!EVENT/SCRIPT/3612/main.CL3!main.DAT@0x90458#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000002#1)
+コンパ	character	空帕	shared	script:GAME.CPK!EVENT/SCRIPT/4002/main.CL3!main.DAT@0x3a23c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000005#4)
+アイエフ	character	艾伊芙	shared	script:GAME.CPK!EVENT/SCRIPT/4002/main.CL3!main.DAT@0x3a05c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000006#5)
+イストワール	character	伊丝特瓦尔	shared	script:GAME.CPK!EVENT/SCRIPT/4002/main.CL3!main.DAT@0x38c3c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000950#826)
+マジェコンヌ	character	玛洁空奴	shared	script:GAME.CPK!EVENT/SCRIPT/3114/main.CL3!main.DAT@0x405c0#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000611#610)
+パープルハート	transformed persona	紫色之心	shared	script:GAME.CPK!EVENT/SCRIPT/3332/main.CL3!main.DAT@0x541b0#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000021#20)
+ブラックハート	transformed persona	黑色之心	shared	script:GAME.CPK!EVENT/SCRIPT/3332/main.CL3!main.DAT@0x54230#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000053#52)
+ホワイトハート	transformed persona	白色之心	shared	script:GAME.CPK!EVENT/SCRIPT/3314/main.CL3!main.DAT@0x5826c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000054#53)
+グリーンハート	transformed persona	绿色之心	shared	script:GAME.CPK!EVENT/SCRIPT/3332/main.CL3!main.DAT@0x541b0#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000052#51)
+ネプギア	character	涅普姬雅	v_specific	script:GAME.CPK!EVENT/SCRIPT/3332/main.CL3!main.DAT@0x541e0#0	V script speaker & dialogue (mk2 sibling standard)
+パープルシスター	transformed persona	紫色妹妹	v_specific	script:GAME.CPK!EVENT/SCRIPT/3601/main.CL3!main.DAT@0xa3438#0	V script speaker (ネプギア transformed, mk2 sibling standard)
+プルルート	character	普露露特	v_specific	script:GAME.CPK!EVENT/SCRIPT/3111/main.CL3!main.DAT@0x25ae0#0	V script speaker & dialogue
+アイリスハート	transformed persona	爱丽丝之心	v_specific	script:GAME.CPK!EVENT/SCRIPT/3022/main.CL3!main.DAT@0x3dfd8#0	V script speaker (プルルート transformed)
+ピーシェ	character	碧榭	v_specific	script:GAME.CPK!EVENT/SCRIPT/4002/main.CL3!main.DAT@0x3a05c#0	V script speaker & dialogue
+イエローハート	transformed persona	黄色之心	v_specific	script:GAME.CPK!EVENT/SCRIPT/3022/main.CL3!main.DAT@0x3df98#0	V script speaker (ピーシェ transformed)
+レイ	character	蕾伊	v_specific	script:GAME.CPK!EVENT/SCRIPT/3022/main.CL3!main.DAT@0x3e028#0	V script speaker & dialogue
+クロワール	character	库洛瓦尔	v_specific	script:GAME.CPK!EVENT/SCRIPT/4002/main.CL3!main.DAT@0x3879c#0	V script speaker & dialogue
+七賢人	organization	七贤人	v_specific	script:GAME.CPK!EVENT/SCRIPT/3109/main.CL3!main.DAT@0x33b58#0	V script dialogue
+コピリーエース	character	科皮利艾斯	v_specific	script:GAME.CPK!EVENT/SCRIPT/3109/main.CL3!main.DAT@0x33b58#0	V script dialogue (Seven Sages member)
+ワレチュー	character	盗版鼠	v_specific	script:GAME.CPK!EVENT/SCRIPT/3109/main.CL3!main.DAT@0x33c18#0	V script speaker & dialogue (Seven Sages mascot)
+アクダイジーン	character	恶大臣	v_specific	script:GAME.CPK!EVENT/SCRIPT/3115/main.CL3!main.DAT@0x111f0#0	V script speaker
+アノネデス	character	阿诺内德斯	v_specific	script:GAME.CPK!EVENT/SCRIPT/3333/main.CL3!main.DAT@0x2d03c#0	V script dialogue (Seven Sages hacker)

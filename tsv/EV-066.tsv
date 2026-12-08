@@ -1,0 +1,316 @@
+stable_id	zh
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x3f2d8#0	问题#n啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊#n咿咿咿咿咿咿咿咿咿咿咿咿咿咿咿
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x3f34c#0	选项A　中奖
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x3f3a8#0	选项B　未中
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x3f404#0	选项C　未中
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x41df4#0	要购买本次的商品吗？
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x41e3c#1	是
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x41e90#1	否
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x4c718#0	猜谜！百万涅普！
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x4c748#0	"好，开始啦，猜谜百万涅普。
+主持人依然是大家熟悉的
+我涅普迪努来为大家主持哦！"
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x4c778#0	"我是助理普露露特～。
+那个～，这个节目是～，猜谜节目～"
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x4c7a8#0	"嗯。谢谢你这么理所当然的
+解说。在这个节目里，
+每期会出3道猜谜题"
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x4c7d8#0	"观众朋友们只要答对题目，
+就能获得道具，是个
+超级划算的节目哦！"
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x4c808#0	"就算答错了～，
+也完全没有任何惩罚哦～"
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x4c838#0	"而且而且，一直到节目最终回为止
+全题都答对的人…"
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x4c868#0	竟然！将获赠100万信用点！简直就是百万涅普！
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x4c898#0	哦哦～！一百万～！
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x4c8c8#0	…咦～？可是可是涅普酱～
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x4c8f8#0	嗯？怎么了吗，普露露？
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x4c928#0	"这个节目的最终回～，
+应该是在很后面很后面吧？到那时候
+就算拿到100万也不怎么开心了吧～…"
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x4c958#0	那么我们马上开始吧！锵锵！
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x4c988#1	"第一题。
+我，涅普迪努的妹妹的名字，
+是以下哪一个！？"
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x4c9f8#8	叮咚叮咚～
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x4cc1c#1	"第二题！在这边的游戏业界，
+成为女神所需的道具是？"
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x4cc8c#8	叮咚叮咚～
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x4cebc#1	"第三题！
+涅普迪努平时把普露露特
+叫作什么？"
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x4cf2c#8	叮咚叮咚～
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x4d140#0	"结—束—！
+呼，实际做起来一眨眼就结束了呢"
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x4d170#0	"像这样，从下期开始也会这样
+按部就班地推进哦"
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x4d1a0#0	偶尔有这种节目也不错呢～
+script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x4d1d0#0	"那么，本期就到这里。
+下期也等着你的挑战哦！"
+script:GAME.CPK!EVENT/SCRIPT/9013/main.CL3!main.DAT@0x3f058#0	问题#n啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊#n咿咿咿咿咿咿咿咿咿咿咿咿咿咿咿
+script:GAME.CPK!EVENT/SCRIPT/9013/main.CL3!main.DAT@0x3f0cc#0	选项A　中奖
+script:GAME.CPK!EVENT/SCRIPT/9013/main.CL3!main.DAT@0x3f128#0	选项B　未中
+script:GAME.CPK!EVENT/SCRIPT/9013/main.CL3!main.DAT@0x3f184#0	选项C　未中
+script:GAME.CPK!EVENT/SCRIPT/9013/main.CL3!main.DAT@0x41b74#0	要购买本次的商品吗？
+script:GAME.CPK!EVENT/SCRIPT/9013/main.CL3!main.DAT@0x41bbc#1	是
+script:GAME.CPK!EVENT/SCRIPT/9013/main.CL3!main.DAT@0x41c10#1	否
+script:GAME.CPK!EVENT/SCRIPT/9013/main.CL3!main.DAT@0x4c498#0	猜谜！百万涅普！
+script:GAME.CPK!EVENT/SCRIPT/9013/main.CL3!main.DAT@0x4c4c8#0	"好，本期也开始啦，
+猜谜百万涅普。只要回答问题
+就能拿到道具的超级轻松节目！"
+script:GAME.CPK!EVENT/SCRIPT/9013/main.CL3!main.DAT@0x4c4f8#0	"呐呐，涅普酱～。
+这次可以让我来念题目吗～？"
+script:GAME.CPK!EVENT/SCRIPT/9013/main.CL3!main.DAT@0x4c528#0	"嗯—，让普露露来念的话，
+感觉会从另一种意义上提高难度，所以驳回！"
+script:GAME.CPK!EVENT/SCRIPT/9013/main.CL3!main.DAT@0x4c558#0	普露露…
+script:GAME.CPK!EVENT/SCRIPT/9013/main.CL3!main.DAT@0x4c588#0	"本期将为大家带来诺瓦露特辑哦！
+那么，第一题！"
+script:GAME.CPK!EVENT/SCRIPT/9013/main.CL3!main.DAT@0x4c5b8#1	"涅普迪努和普露露特
+从诺瓦露那里听说的
+划时代系统名称是？"
+script:GAME.CPK!EVENT/SCRIPT/9013/main.CL3!main.DAT@0x4c628#8	叮咚叮咚～
+script:GAME.CPK!EVENT/SCRIPT/9013/main.CL3!main.DAT@0x4c860#1	"第二题！
+诺瓦露让国民怎么
+称呼自己？"
+script:GAME.CPK!EVENT/SCRIPT/9013/main.CL3!main.DAT@0x4c8d0#8	叮咚叮咚～
+script:GAME.CPK!EVENT/SCRIPT/9013/main.CL3!main.DAT@0x4cb00#1	"第三题！
+请问，诺瓦露建立的国家叫什么名字？"
+script:GAME.CPK!EVENT/SCRIPT/9013/main.CL3!main.DAT@0x4cb70#8	叮咚叮咚～
+script:GAME.CPK!EVENT/SCRIPT/9013/main.CL3!main.DAT@0x4cd90#0	"以上！怎么样？
+有顺利拿到道具吗？
+本期就到这里！"
+script:GAME.CPK!EVENT/SCRIPT/9013/main.CL3!main.DAT@0x4cdc0#0	"呼哇。
+这个节目～，超级短的呢～"
+script:GAME.CPK!EVENT/SCRIPT/9013/main.CL3!main.DAT@0x4cdf0#0	"嘛，因为被伊斯狠狠地
+叮嘱过不要乱开玩笑
+嘛"
+script:GAME.CPK!EVENT/SCRIPT/9013/main.CL3!main.DAT@0x4ce20#0	那么下期再见。等着你的挑战！
+script:GAME.CPK!EVENT/SCRIPT/9013/main.CL3!main.DAT@0x4ce50#0	拜拜～
+script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x3f0b8#0	问题#n啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊#n咿咿咿咿咿咿咿咿咿咿咿咿咿咿咿
+script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x3f12c#0	选项A　中奖
+script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x3f188#0	选项B　未中
+script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x3f1e4#0	选项C　未中
+script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x41bd4#0	要购买本次的商品吗？
+script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x41c1c#1	是
+script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x41c70#1	否
+script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x4c450#0	猜谜！百万涅普！
+script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x4c480#0	"好，已经是大家非常熟悉的
+第三期百万涅普啦！"
+script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x4c4b0#0	呼哇～…唔喵…
+script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x4c4e0#0	"喂，普露露。已经开始了哦。
+稍微拿出点干劲来啦"
+script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x4c510#0	"因为～，
+这个节目，我又没什么事可做～…"
+script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x4c540#0	"不不，答对答错的音效
+可是很重要的。加油啊！"
+script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x4c570#0	唔呣～…
+script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x4c5a0#0	"这下不行了呢。
+趁普露露彻底睡着之前
+赶紧结束吧"
+script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x4c5d0#1	"那么，第一题！
+布兰被伪装成大臣的
+恶大臣称呼为什么？"
+script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x4c640#8	叮咚叮咚～
+script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x4c86c#1	"第二题。在白露之滨迷路的
+普露露特所遇到的，
+自称神秘美少女的人叫什么名字？"
+script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x4c8dc#8	叮咚叮咚～
+script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x4cafc#1	"第三题。
+以下之中，女神化时
+身高增长最多的是？"
+script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x4cb6c#8	叮咚叮咚～
+script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x4cd80#0	"结束！
+呼，总算赶在普露露睡着之前
+结束了呢"
+script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x4cdb0#0	唔扭～…好困～
+script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x4cde0#0	好啦好啦，接下来只剩告别词了
+script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x4ce10#0	"那么，本期就到这里！
+敬请期待下期哦！"
+script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x4ce40#0	晚安～…
+script:GAME.CPK!EVENT/SCRIPT/9015/main.CL3!main.DAT@0x3f0a8#0	问题#n啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊#n咿咿咿咿咿咿咿咿咿咿咿咿咿咿咿
+script:GAME.CPK!EVENT/SCRIPT/9015/main.CL3!main.DAT@0x3f11c#0	选项A　中奖
+script:GAME.CPK!EVENT/SCRIPT/9015/main.CL3!main.DAT@0x3f178#0	选项B　未中
+script:GAME.CPK!EVENT/SCRIPT/9015/main.CL3!main.DAT@0x3f1d4#0	选项C　未中
+script:GAME.CPK!EVENT/SCRIPT/9015/main.CL3!main.DAT@0x41bc4#0	要购买本次的商品吗？
+script:GAME.CPK!EVENT/SCRIPT/9015/main.CL3!main.DAT@0x41c0c#1	是
+script:GAME.CPK!EVENT/SCRIPT/9015/main.CL3!main.DAT@0x41c60#1	否
+script:GAME.CPK!EVENT/SCRIPT/9015/main.CL3!main.DAT@0x4c4b8#0	猜谜！百万涅普！
+script:GAME.CPK!EVENT/SCRIPT/9015/main.CL3!main.DAT@0x4c4e8#0	"好，国民级猜谜节目百万涅普。
+本期也开始啦！"
+script:GAME.CPK!EVENT/SCRIPT/9015/main.CL3!main.DAT@0x4c518#0	"嘿嘿～。今天～，
+睡过午觉了所以眼睛睁得大大的哦～"
+script:GAME.CPK!EVENT/SCRIPT/9015/main.CL3!main.DAT@0x4c548#0	"话虽如此，以普露露的性格
+也不知道能撑到什么时候，
+今天也麻利地推进吧—！"
+script:GAME.CPK!EVENT/SCRIPT/9015/main.CL3!main.DAT@0x4c578#0	哦哦～！
+script:GAME.CPK!EVENT/SCRIPT/9015/main.CL3!main.DAT@0x4c5a8#1	"第一题。
+即使女神化性格也
+几乎不会改变的，是以下哪位？"
+script:GAME.CPK!EVENT/SCRIPT/9015/main.CL3!main.DAT@0x4c618#8	叮咚叮咚～
+script:GAME.CPK!EVENT/SCRIPT/9015/main.CL3!main.DAT@0x4c83c#1	"第二题。
+在前作海王星mk2中，
+涅普姬雅的定位是？"
+script:GAME.CPK!EVENT/SCRIPT/9015/main.CL3!main.DAT@0x4c8ac#8	叮咚叮咚～
+script:GAME.CPK!EVENT/SCRIPT/9015/main.CL3!main.DAT@0x4cac4#1	"第三题。以下之中，针对绿荫箱庭的
+游戏主机，
+没有收到过的投诉是？"
+script:GAME.CPK!EVENT/SCRIPT/9015/main.CL3!main.DAT@0x4cb34#8	叮咚叮咚～
+script:GAME.CPK!EVENT/SCRIPT/9015/main.CL3!main.DAT@0x4cd50#0	好的，以上就是全部题目！
+script:GAME.CPK!EVENT/SCRIPT/9015/main.CL3!main.DAT@0x4cd80#0	以上就是全部题目～
+script:GAME.CPK!EVENT/SCRIPT/9015/main.CL3!main.DAT@0x4cdb0#0	"哦—。普露露今天真的
+精神满满地撑到最后了呢"
+script:GAME.CPK!EVENT/SCRIPT/9015/main.CL3!main.DAT@0x4cde0#0	"嗯～。因为～，为了今天
+我从昨天中午就开始睡午觉了嘛～"
+script:GAME.CPK!EVENT/SCRIPT/9015/main.CL3!main.DAT@0x4ce10#0	…从昨天中午开始？
+script:GAME.CPK!EVENT/SCRIPT/9015/main.CL3!main.DAT@0x4ce40#0	嗯～。所以精神百倍～！
+script:GAME.CPK!EVENT/SCRIPT/9015/main.CL3!main.DAT@0x4ce70#0	"啊—…虽然有很多想吐槽的地方，
+不过还是留到节目之后再说吧。
+那么，敬请期待下期！"
+script:GAME.CPK!EVENT/SCRIPT/9015/main.CL3!main.DAT@0x4cea0#0	下次见～。拜拜～
+script:GAME.CPK!EVENT/SCRIPT/9016/main.CL3!main.DAT@0x3f078#0	问题#n啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊#n咿咿咿咿咿咿咿咿咿咿咿咿咿咿咿
+script:GAME.CPK!EVENT/SCRIPT/9016/main.CL3!main.DAT@0x3f0ec#0	选项A　中奖
+script:GAME.CPK!EVENT/SCRIPT/9016/main.CL3!main.DAT@0x3f148#0	选项B　未中
+script:GAME.CPK!EVENT/SCRIPT/9016/main.CL3!main.DAT@0x3f1a4#0	选项C　未中
+script:GAME.CPK!EVENT/SCRIPT/9016/main.CL3!main.DAT@0x41b94#0	要购买本次的商品吗？
+script:GAME.CPK!EVENT/SCRIPT/9016/main.CL3!main.DAT@0x41bdc#1	是
+script:GAME.CPK!EVENT/SCRIPT/9016/main.CL3!main.DAT@0x41c30#1	否
+script:GAME.CPK!EVENT/SCRIPT/9016/main.CL3!main.DAT@0x4c488#0	猜谜！百万涅普！
+script:GAME.CPK!EVENT/SCRIPT/9016/main.CL3!main.DAT@0x4c4b8#0	"感觉差不多有点进入疲软期的
+百万涅普。
+第五期节目开播啦！"
+script:GAME.CPK!EVENT/SCRIPT/9016/main.CL3!main.DAT@0x4c4e8#0	好懒～…
+script:GAME.CPK!EVENT/SCRIPT/9016/main.CL3!main.DAT@0x4c518#0	"话虽如此，
+也不能中途腰斩嘛。
+就算硬着头皮也要冲到最后哦！"
+script:GAME.CPK!EVENT/SCRIPT/9016/main.CL3!main.DAT@0x4c548#0	好懒懒～…
+script:GAME.CPK!EVENT/SCRIPT/9016/main.CL3!main.DAT@0x4c578#0	"好啦，普露露也振作一点。
+那么要开始咯，第一题。"
+script:GAME.CPK!EVENT/SCRIPT/9016/main.CL3!main.DAT@0x4c5a8#1	说到涅普迪努喜欢的食物是？
+script:GAME.CPK!EVENT/SCRIPT/9016/main.CL3!main.DAT@0x4c618#8	叮咚叮咚～
+script:GAME.CPK!EVENT/SCRIPT/9016/main.CL3!main.DAT@0x4c838#1	"第二题。
+以下之中，没有被寄养在
+紫曜之都教会的孩子是？"
+script:GAME.CPK!EVENT/SCRIPT/9016/main.CL3!main.DAT@0x4c8a8#8	叮咚叮咚～
+script:GAME.CPK!EVENT/SCRIPT/9016/main.CL3!main.DAT@0x4cac4#1	"第三题。
+自称七贤人偶像的是谁？"
+script:GAME.CPK!EVENT/SCRIPT/9016/main.CL3!main.DAT@0x4cb34#8	叮咚叮咚～
+script:GAME.CPK!EVENT/SCRIPT/9016/main.CL3!main.DAT@0x4cd4c#0	"好，结束。
+嘛—，因为流程都固定好了，
+做起来倒也挺轻松的呢。这个节目"
+script:GAME.CPK!EVENT/SCRIPT/9016/main.CL3!main.DAT@0x4cd7c#0	好懒懒懒～…
+script:GAME.CPK!EVENT/SCRIPT/9016/main.CL3!main.DAT@0x4cdac#0	"然后越来越懒散的普露露…
+虽然也有点想看看这样下去
+能懒散到什么地步…"
+script:GAME.CPK!EVENT/SCRIPT/9016/main.CL3!main.DAT@0x4cddc#0	好懒懒懒懒～…
+script:GAME.CPK!EVENT/SCRIPT/9016/main.CL3!main.DAT@0x4ce0c#0	"感觉会没完没了，所以本期就到这里！
+那么，下期也请多关照！"
+script:GAME.CPK!EVENT/SCRIPT/9016/main.CL3!main.DAT@0x4ce3c#0	好懒懒懒懒懒～…
+script:GAME.CPK!EVENT/SCRIPT/9017/main.CL3!main.DAT@0x3f028#0	问题#n啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊#n咿咿咿咿咿咿咿咿咿咿咿咿咿咿咿
+script:GAME.CPK!EVENT/SCRIPT/9017/main.CL3!main.DAT@0x3f09c#0	选项A　中奖
+script:GAME.CPK!EVENT/SCRIPT/9017/main.CL3!main.DAT@0x3f0f8#0	选项B　未中
+script:GAME.CPK!EVENT/SCRIPT/9017/main.CL3!main.DAT@0x3f154#0	选项C　未中
+script:GAME.CPK!EVENT/SCRIPT/9017/main.CL3!main.DAT@0x41b44#0	要购买本次的商品吗？
+script:GAME.CPK!EVENT/SCRIPT/9017/main.CL3!main.DAT@0x41b8c#1	是
+script:GAME.CPK!EVENT/SCRIPT/9017/main.CL3!main.DAT@0x41be0#1	否
+script:GAME.CPK!EVENT/SCRIPT/9017/main.CL3!main.DAT@0x4c468#0	猜谜！百万涅普！
+script:GAME.CPK!EVENT/SCRIPT/9017/main.CL3!main.DAT@0x4c498#0	"上期在毫无紧张感的氛围中播出的
+百万涅普。
+本期要干脆利落地拿下哦"
+script:GAME.CPK!EVENT/SCRIPT/9017/main.CL3!main.DAT@0x4c4c8#0	好懒懒～…
+script:GAME.CPK!EVENT/SCRIPT/9017/main.CL3!main.DAT@0x4c4f8#0	普露露，那个梗已经够了
+script:GAME.CPK!EVENT/SCRIPT/9017/main.CL3!main.DAT@0x4c528#0	好～。我会认真做的～
+script:GAME.CPK!EVENT/SCRIPT/9017/main.CL3!main.DAT@0x4c558#0	那么，开始咯—。第一题！
+script:GAME.CPK!EVENT/SCRIPT/9017/main.CL3!main.DAT@0x4c588#1	请问，以下之中胸部最大的是？
+script:GAME.CPK!EVENT/SCRIPT/9017/main.CL3!main.DAT@0x4c5f8#8	叮咚叮咚～
+script:GAME.CPK!EVENT/SCRIPT/9017/main.CL3!main.DAT@0x4c828#1	"第二题。在涅普迪努所在的世界和
+普露露特所在的世界，
+两边都有同名角色的是？"
+script:GAME.CPK!EVENT/SCRIPT/9017/main.CL3!main.DAT@0x4c898#8	叮咚叮咚～
+script:GAME.CPK!EVENT/SCRIPT/9017/main.CL3!main.DAT@0x4cac0#1	"第三题。在涅普迪努所在的世界
+进行的国民调查中，
+人气最高的女神是？"
+script:GAME.CPK!EVENT/SCRIPT/9017/main.CL3!main.DAT@0x4cb30#8	叮咚叮咚～
+script:GAME.CPK!EVENT/SCRIPT/9017/main.CL3!main.DAT@0x4cd44#0	"好，到此为止！
+这次相对来说简单的题目比较多吧？"
+script:GAME.CPK!EVENT/SCRIPT/9017/main.CL3!main.DAT@0x4cd74#0	"哎～。
+我完全不知道啊～？"
+script:GAME.CPK!EVENT/SCRIPT/9017/main.CL3!main.DAT@0x4cda4#0	"那嘛，毕竟是普露露嘛。
+老样子了"
+script:GAME.CPK!EVENT/SCRIPT/9017/main.CL3!main.DAT@0x4cdd4#0	这样啊～。老样子的话那就没办法了～
+script:GAME.CPK!EVENT/SCRIPT/9017/main.CL3!main.DAT@0x4ce04#0	"那么今天就到此散场！
+敬请期待下期哦！"
+script:GAME.CPK!EVENT/SCRIPT/9017/main.CL3!main.DAT@0x4ce34#0	下次再见哦～
+script:GAME.CPK!EVENT/SCRIPT/9018/main.CL3!main.DAT@0x3f048#0	问题#n啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊#n咿咿咿咿咿咿咿咿咿咿咿咿咿咿咿
+script:GAME.CPK!EVENT/SCRIPT/9018/main.CL3!main.DAT@0x3f0bc#0	选项A　中奖
+script:GAME.CPK!EVENT/SCRIPT/9018/main.CL3!main.DAT@0x3f118#0	选项B　未中
+script:GAME.CPK!EVENT/SCRIPT/9018/main.CL3!main.DAT@0x3f174#0	选项C　未中
+script:GAME.CPK!EVENT/SCRIPT/9018/main.CL3!main.DAT@0x41b64#0	要购买本次的商品吗？
+script:GAME.CPK!EVENT/SCRIPT/9018/main.CL3!main.DAT@0x41bac#1	是
+script:GAME.CPK!EVENT/SCRIPT/9018/main.CL3!main.DAT@0x41c00#1	否
+script:GAME.CPK!EVENT/SCRIPT/9018/main.CL3!main.DAT@0x4c458#0	猜谜！百万涅普！
+script:GAME.CPK!EVENT/SCRIPT/9018/main.CL3!main.DAT@0x4c488#0	"好啦好啦，
+只剩下最后三期的百万涅普！
+第七期节目开播啦！"
+script:GAME.CPK!EVENT/SCRIPT/9018/main.CL3!main.DAT@0x4c4b8#0	"呼哇。也就是说这个游戏也
+快要结束了呢～"
+script:GAME.CPK!EVENT/SCRIPT/9018/main.CL3!main.DAT@0x4c4e8#0	"不，嘛，话是这么说啦。
+把这种事这么直白地
+说出来有点…"
+script:GAME.CPK!EVENT/SCRIPT/9018/main.CL3!main.DAT@0x4c518#0	呼哎？不行吗～？
+script:GAME.CPK!EVENT/SCRIPT/9018/main.CL3!main.DAT@0x4c548#0	"嗯—，嘛，说都说出口了也没办法。
+就当没听见，
+本期也开始吧！"
+script:GAME.CPK!EVENT/SCRIPT/9018/main.CL3!main.DAT@0x4c578#0	开始吧～
+script:GAME.CPK!EVENT/SCRIPT/9018/main.CL3!main.DAT@0x4c5a8#1	"第一题。
+以下之中，左撇子是谁？"
+script:GAME.CPK!EVENT/SCRIPT/9018/main.CL3!main.DAT@0x4c618#8	叮咚叮咚～
+script:GAME.CPK!EVENT/SCRIPT/9018/main.CL3!main.DAT@0x4c830#1	"第二题。
+女神化时，鬓角变长最多的是？"
+script:GAME.CPK!EVENT/SCRIPT/9018/main.CL3!main.DAT@0x4c8a0#8	叮咚叮咚～
+script:GAME.CPK!EVENT/SCRIPT/9018/main.CL3!main.DAT@0x4cac4#1	"第三题。
+阿诺内德斯的心理性别是？"
+script:GAME.CPK!EVENT/SCRIPT/9018/main.CL3!main.DAT@0x4cb34#8	叮咚叮咚～
+script:GAME.CPK!EVENT/SCRIPT/9018/main.CL3!main.DAT@0x4cd40#0	"好，到此为止！
+这次一反常态，难度偏高吧？"
+script:GAME.CPK!EVENT/SCRIPT/9018/main.CL3!main.DAT@0x4cd70#0	"不仔细看的话～，
+惯用手什么的确实不知道呢～"
+script:GAME.CPK!EVENT/SCRIPT/9018/main.CL3!main.DAT@0x4cda0#0	"嘛，不小心答错的人，
+读档重来挑战一次也不错哦。
+那么，下次见—！"
+script:GAME.CPK!EVENT/SCRIPT/9018/main.CL3!main.DAT@0x4cdd0#0	"要是有之前的存档数据就好了呢～。
+拜拜～"
+script:GAME.CPK!EVENT/SCRIPT/9019/main.CL3!main.DAT@0x3efe8#0	问题#n啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊#n咿咿咿咿咿咿咿咿咿咿咿咿咿咿咿
+script:GAME.CPK!EVENT/SCRIPT/9019/main.CL3!main.DAT@0x3f05c#0	选项A　中奖
+script:GAME.CPK!EVENT/SCRIPT/9019/main.CL3!main.DAT@0x3f0b8#0	选项B　未中
+script:GAME.CPK!EVENT/SCRIPT/9019/main.CL3!main.DAT@0x3f114#0	选项C　未中
+script:GAME.CPK!EVENT/SCRIPT/9019/main.CL3!main.DAT@0x41b04#0	要购买本次的商品吗？
+script:GAME.CPK!EVENT/SCRIPT/9019/main.CL3!main.DAT@0x41b4c#1	是
+script:GAME.CPK!EVENT/SCRIPT/9019/main.CL3!main.DAT@0x41ba0#1	否
+script:GAME.CPK!EVENT/SCRIPT/9019/main.CL3!main.DAT@0x4c3f8#0	猜谜！百万涅普！
+script:GAME.CPK!EVENT/SCRIPT/9019/main.CL3!main.DAT@0x4c428#0	好，本期是最终回前夕特别篇！
+script:GAME.CPK!EVENT/SCRIPT/9019/main.CL3!main.DAT@0x4c458#0	"…话虽如此，
+还是和往常一模一样的内容为您呈现"
+script:GAME.CPK!EVENT/SCRIPT/9019/main.CL3!main.DAT@0x4c488#0	让抱有期待的人失望了真抱歉～
+script:GAME.CPK!EVENT/SCRIPT/9019/main.CL3!main.DAT@0x4c4b8#0	"嘛，
+毕竟这是个以猜谜为主的节目嘛。
+那么本期也麻利地开始吧！"
+script:GAME.CPK!EVENT/SCRIPT/9019/main.CL3!main.DAT@0x4c4e8#0	加油回答哦～
+script:GAME.CPK!EVENT/SCRIPT/9019/main.CL3!main.DAT@0x4c518#1	"第一题。去营救被绑架的
+艾伊埃弗时，以下之中
+唯一没有被叫到名字的人是？"
+script:GAME.CPK!EVENT/SCRIPT/9019/main.CL3!main.DAT@0x4c588#8	叮咚叮咚～
+script:GAME.CPK!EVENT/SCRIPT/9019/main.CL3!main.DAT@0x4c7b0#1	"第二题。
+碧雪把涅普迪努
+叫作什么？"
+script:GAME.CPK!EVENT/SCRIPT/9019/main.CL3!main.DAT@0x4c820#8	叮咚叮咚～
+script:GAME.CPK!EVENT/SCRIPT/9019/main.CL3!main.DAT@0x4ca40#1	"第三题。
+长大后的艾伊埃弗，
+把普露露特叫作什么？"
+script:GAME.CPK!EVENT/SCRIPT/9019/main.CL3!main.DAT@0x4cab0#8	叮咚叮咚～
+script:GAME.CPK!EVENT/SCRIPT/9019/main.CL3!main.DAT@0x4ccc4#0	结—束—。辛苦啦—
+script:GAME.CPK!EVENT/SCRIPT/9019/main.CL3!main.DAT@0x4ccf4#0	呼哇。真的和平时一模一样呢～
+script:GAME.CPK!EVENT/SCRIPT/9019/main.CL3!main.DAT@0x4cd24#0	"嗯，嘛。我觉得形式美
+也是很重要的。总而言之，
+本期就到这里。下期终于就是最终回啦！"
+script:GAME.CPK!EVENT/SCRIPT/9019/main.CL3!main.DAT@0x4cd54#0	到最后也请多关照哦～。拜拜～

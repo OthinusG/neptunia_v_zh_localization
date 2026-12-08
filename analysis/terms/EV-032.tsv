@@ -1,0 +1,24 @@
+jp	sense	zh	status	v_stable_id	evidence
+ネプテューヌ	character	涅普迪努	shared	script:GAME.CPK!EVENT/SCRIPT/0709/main.CL3!main.DAT@0x3463c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000001#0)
+ノワール	character	诺瓦露	shared	script:GAME.CPK!EVENT/SCRIPT/0709/main.CL3!main.DAT@0x34b3c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000003#2)
+ブラン	character	布兰	shared	script:GAME.CPK!EVENT/SCRIPT/0709/main.CL3!main.DAT@0x34d3c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000004#3)
+ベール	character	贝露	shared	script:GAME.CPK!EVENT/SCRIPT/0709/main.CL3!main.DAT@0x3527c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000002#1)
+コンパ	character	空帕	shared	script:GAME.CPK!EVENT/SCRIPT/0709/main.CL3!main.DAT@0x3488c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000005#4)
+アイエフ	character	艾伊芙	shared	script:GAME.CPK!EVENT/SCRIPT/0709/main.CL3!main.DAT@0x3418c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000006#5)
+イストワール	character	伊丝特瓦尔	shared	script:GAME.CPK!EVENT/SCRIPT/0710/main.CL3!main.DAT@0x33590#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000950#826)
+マジェコンヌ	character	玛洁空奴	shared	script:GAME.CPK!EVENT/SCRIPT/0709/main.CL3!main.DAT@0x340cc#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000611#610)
+ブラックハート	transformed persona	黑色之心	shared	script:GAME.CPK!EVENT/SCRIPT/0712/main.CL3!main.DAT@0x1e76c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000053#52)
+ホワイトハート	transformed persona	白色之心	shared	script:GAME.CPK!EVENT/SCRIPT/0712/main.CL3!main.DAT@0x1f3fc#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000054#53)
+グリーンハート	transformed persona	绿色之心	shared	script:GAME.CPK!EVENT/SCRIPT/0712/main.CL3!main.DAT@0x1f22c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000052#51)
+ネプギア	character	涅普姬雅	v_specific	script:GAME.CPK!EVENT/SCRIPT/0709/main.CL3!main.DAT@0x3488c#0	V script speaker & dialogue (mk2 sibling standard)
+いーすん	character nickname (Histoire)	伊斯	v_specific	script:GAME.CPK!EVENT/SCRIPT/0710/main.CL3!main.DAT@0x350c0#0	V script dialogue nickname for イストワール
+プルルート	character	普露露特	v_specific	script:GAME.CPK!EVENT/SCRIPT/0709/main.CL3!main.DAT@0x3418c#0	V script speaker & dialogue
+アイリスハート	transformed persona	虹色之心	v_specific	script:GAME.CPK!EVENT/SCRIPT/0712/main.CL3!main.DAT@0x1f8fc#0	V script speaker & dialogue
+イエローハート	transformed persona	黄色之心	v_specific	script:GAME.CPK!EVENT/SCRIPT/0710/main.CL3!main.DAT@0x34c10#0	V script dialogue
+パープルシスター	transformed persona	紫色妹妹	v_specific	script:GAME.CPK!EVENT/SCRIPT/0712/main.CL3!main.DAT@0x1fcbc#0	V script speaker & dialogue
+ワレチュー	character	瓦雷丘	v_specific	script:GAME.CPK!EVENT/SCRIPT/0709/main.CL3!main.DAT@0x340fc#0	V script speaker & dialogue
+アブネス	character	阿布涅斯	v_specific	script:GAME.CPK!EVENT/SCRIPT/0711/main.CL3!main.DAT@0x16c30#0	V script speaker & dialogue
+アノネデス	character alias (Abnes)	阿诺涅德斯	v_specific	script:GAME.CPK!EVENT/SCRIPT/0710/main.CL3!main.DAT@0x35610#0	V script dialogue self-reference for アブネス
+アクダイジーン	character	阿库达伊金	v_specific	script:GAME.CPK!EVENT/SCRIPT/0712/main.CL3!main.DAT@0x1a25c#0	V script speaker & dialogue
+七賢人	organization	七贤人	v_specific	script:GAME.CPK!EVENT/SCRIPT/0710/main.CL3!main.DAT@0x34ac0#0	V script dialogue
+エディン	location	艾丁	v_specific	script:GAME.CPK!EVENT/SCRIPT/0710/main.CL3!main.DAT@0x35610#0	V script dialogue

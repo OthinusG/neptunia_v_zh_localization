@@ -1,0 +1,258 @@
+stable_id	zh
+gbin:stItem.gbin/r0/f2	－－－－－－－－
+gbin:stItem.gbin/r1/f2	治疗草
+gbin:stItem.gbin/r1/f112	恢复单体1000点HP
+gbin:stItem.gbin/r2/f2	治疗荚
+gbin:stItem.gbin/r2/f112	恢复单体2500点HP。
+gbin:stItem.gbin/r3/f2	治疗饮品
+gbin:stItem.gbin/r3/f112	恢复单体5000点HP。
+gbin:stItem.gbin/r4/f2	治疗药瓶
+gbin:stItem.gbin/r4/f112	恢复单体10000点HP。
+gbin:stItem.gbin/r5/f2	涅普维他
+gbin:stItem.gbin/r5/f112	恢复单体30%HP。
+gbin:stItem.gbin/r6/f2	涅普维他C
+gbin:stItem.gbin/r6/f112	"恢复单体50%HP。
+改良涅普维他制成的恢复道具。"
+gbin:stItem.gbin/r7/f2	特制涅普维他
+gbin:stItem.gbin/r7/f112	"恢复单体70%HP。
+进一步改良涅普维他C制成的恢复道具。"
+gbin:stItem.gbin/r8/f2	涅普维他EX
+gbin:stItem.gbin/r8/f112	"恢复单体100%HP。
+涅普姬雅与涅普迪努共同制成的究极涅普维他。堪称姐妹羁绊的结晶。"
+gbin:stItem.gbin/r9/f2	涅普维他EXⅡ
+gbin:stItem.gbin/r9/f112	恢复单体100%HP与SP，并治疗所有异常状态。
+gbin:stItem.gbin/r10/f2	治疗法阵
+gbin:stItem.gbin/r10/f112	恢复小范围内目标30%HP。
+gbin:stItem.gbin/r11/f2	治疗之雨
+gbin:stItem.gbin/r11/f112	恢复小范围内目标50%HP。
+gbin:stItem.gbin/r12/f2	治疗领域
+gbin:stItem.gbin/r12/f112	恢复小范围内目标70%HP。
+gbin:stItem.gbin/r13/f2	治疗之光
+gbin:stItem.gbin/r13/f112	恢复小范围内目标100%HP。
+gbin:stItem.gbin/r14/f2	SP充能剂
+gbin:stItem.gbin/r14/f112	恢复单体25%SP。
+gbin:stItem.gbin/r15/f2	便携SP充能剂
+gbin:stItem.gbin/r15/f112	"恢复单体40%SP。
+正式名称为“便携式SP充能剂”。便携性出色的SP恢复道具。"
+gbin:stItem.gbin/r16/f2	便携SP充能剂2
+gbin:stItem.gbin/r16/f112	"恢复单体60%SP。
+经过改良的便携式SP充能剂。"
+gbin:stItem.gbin/r17/f2	英雄饮品
+gbin:stItem.gbin/r17/f112	恢复单体20%HP，并恢复1500点SP。
+gbin:stItem.gbin/r18/f2	英雄饮品C
+gbin:stItem.gbin/r18/f112	恢复单体30%HP，并恢复2500点SP。
+gbin:stItem.gbin/r19/f2	英雄香肠
+gbin:stItem.gbin/r19/f112	"说到英雄就是这个！丸小食品引以为傲的周日早晨经典商品。遗憾的是没有小香肠。
+恢复单体50%HP，并恢复3500点SP。"
+gbin:stItem.gbin/r20/f2	布兰馒头
+gbin:stItem.gbin/r20/f112	"印有布兰头像烙印的名产馒头。
+据说好吃到能连发百万销量。完全恢复HP并提升TEC。"
+gbin:stItem.gbin/r21/f2	史莱犬肉包
+gbin:stItem.gbin/r21/f112	"昔日全国便利店有售的肉包的山寨货。
+不过味道还不错。恢复30%HP。"
+gbin:stItem.gbin/r22/f2	马鸟刺身
+gbin:stItem.gbin/r22/f112	"低卡路里且非常美味的马肉刺身。似乎和鸡肉不太一样。
+恢复50%HP与SP。"
+gbin:stItem.gbin/r23/f2	解毒剂
+gbin:stItem.gbin/r23/f112	治疗单体的中毒状态。
+gbin:stItem.gbin/r24/f2	解麻剂
+gbin:stItem.gbin/r24/f112	治疗单体的麻痹状态。
+gbin:stItem.gbin/r25/f2	清醒剂
+gbin:stItem.gbin/r25/f112	治疗单体的技能封印状态。
+gbin:stItem.gbin/r26/f2	强效解毒片
+gbin:stItem.gbin/r26/f112	治疗单体的病毒状态。
+gbin:stItem.gbin/r27/f2	抗毒药
+gbin:stItem.gbin/r27/f112	恢复单体30%HP，并治疗中毒状态。
+gbin:stItem.gbin/r28/f2	抗麻药
+gbin:stItem.gbin/r28/f112	恢复单体30%HP，并治疗麻痹状态。
+gbin:stItem.gbin/r29/f2	解封药
+gbin:stItem.gbin/r29/f112	恢复单体30%HP，并治疗技能封印状态。
+gbin:stItem.gbin/r30/f2	抗病毒药
+gbin:stItem.gbin/r30/f112	恢复单体30%HP，并治疗病毒状态。
+gbin:stItem.gbin/r31/f2	万能药
+gbin:stItem.gbin/r31/f112	恢复小范围内目标30%HP，并解除所有异常状态。
+gbin:stItem.gbin/r32/f2	超级万能药
+gbin:stItem.gbin/r32/f112	恢复小范围内目标50%HP，并解除所有异常状态。
+gbin:stItem.gbin/r33/f2	智力增强剂
+gbin:stItem.gbin/r33/f112	提升小范围内目标的INT。
+gbin:stItem.gbin/r34/f2	智力增强剂Z
+gbin:stItem.gbin/r34/f112	提升小范围内目标的INT与MEN。
+gbin:stItem.gbin/r35/f2	敏捷增强剂
+gbin:stItem.gbin/r35/f112	提升小范围内目标的AGI。
+gbin:stItem.gbin/r36/f2	敏捷增强剂Z
+gbin:stItem.gbin/r36/f112	提升小范围内目标的TEC与AGI。
+gbin:stItem.gbin/r37/f2	力量增强剂
+gbin:stItem.gbin/r37/f112	提升小范围内目标的STR。
+gbin:stItem.gbin/r38/f2	力量增强剂Z
+gbin:stItem.gbin/r38/f112	提升小范围内目标的STR与VIT。
+gbin:stItem.gbin/r39/f2	生命碎片
+gbin:stItem.gbin/r39/f112	以最大HP的30%复活单体。
+gbin:stItem.gbin/r40/f2	元气碎片
+gbin:stItem.gbin/r40/f112	以最大HP的50%复活单体。
+gbin:stItem.gbin/r41/f2	元气块
+gbin:stItem.gbin/r41/f112	以最大HP的80%复活单体。
+gbin:stItem.gbin/r42/f2	天使之羽
+gbin:stItem.gbin/r42/f112	以最大HP的30%复活小范围内目标。
+gbin:stItem.gbin/r43/f2	真天使之羽
+gbin:stItem.gbin/r43/f112	以最大HP的50%复活小范围内目标。
+gbin:stItem.gbin/r44/f2	弹射按钮
+gbin:stItem.gbin/r44/f112	能够从迷宫中脱离的不可思议的按钮。
+gbin:stItem.gbin/r45/f2	禁忌之枝
+gbin:stItem.gbin/r45/f112	在迷宫中使用，可以让被打倒的怪物重新刷新。
+gbin:stItem.gbin/r46/f2	跳跃之星
+gbin:stItem.gbin/r46/f112	只要持有不知为何就能跳得更高的道具。为什么呢！？
+gbin:stItem.gbin/r47/f2	涅普布丁
+gbin:stItem.gbin/r47/f112	"写着“涅普的”字样的布丁。
+碧榭的最爱"
+gbin:stItem.gbin/r48/f2	空帕的注射器
+gbin:stItem.gbin/r48/f112	空帕的注射器。小孩子挥舞这个还太早了！
+gbin:stItem.gbin/r49/f2	艾伊芙的笔记本
+gbin:stItem.gbin/r49/f112	"写满羞耻中二设定的艾伊芙笔记本。
+为了她本人着想，长大后最好别被发现"
+gbin:stItem.gbin/r50/f2	布偶
+gbin:stItem.gbin/r50/f112	布偶
+gbin:stItem.gbin/r51/f2	碧榭的画
+gbin:stItem.gbin/r51/f112	"碧榭画的住在紫曜之都教会的大家的画。
+涅普迪努从碧榭那里收到的"
+gbin:stItem.gbin/r52/f2	大勋章A
+gbin:stItem.gbin/r52/f112	"虽然没有大勋章之王，但还是多多收集吧！应该会有人拿什么东西来交换…吧！
+“A”好像是“A酱呀…”的“A”"
+gbin:stItem.gbin/r53/f2	大勋章B
+gbin:stItem.gbin/r53/f112	"虽然没有大勋章之王，但还是多多收集吧！应该会有人拿什么东西来交换…吧！
+“B”好像是棒球（Baseball）的“B”"
+gbin:stItem.gbin/r54/f2	大勋章C
+gbin:stItem.gbin/r54/f112	"虽然没有大勋章之王，但还是多多收集吧！应该会有人拿什么东西来交换…吧！
+“C”好像是恭喜（Congratulation）…！啪唧啪唧啪唧…的“C”"
+gbin:stItem.gbin/r55/f2	大勋章D
+gbin:stItem.gbin/r55/f112	"虽然没有大勋章之王，但还是多多收集吧！应该会有人拿什么东西来交换…吧！
+“D”好像是“嘿哟（Dosukoi）”的“D”。不过嘿哟到底是什么呀…？"
+gbin:stItem.gbin/r56/f2	大勋章E
+gbin:stItem.gbin/r56/f112	"虽然没有大勋章之王，但还是多多收集吧！应该会有人拿什么东西来交换…吧！
+“E”好像是皇帝与奴隶卡牌游戏的“E”…！"
+gbin:stItem.gbin/r57/f2	大勋章F
+gbin:stItem.gbin/r57/f112	"虽然没有大勋章之王，但还是多多收集吧！应该会有人拿什么东西来交换…吧！
+“F”好像是30万购买者共同Debug的“F”"
+gbin:stItem.gbin/r58/f2	大勋章G
+gbin:stItem.gbin/r58/f112	"虽然没有大勋章之王，但还是多多收集吧！应该会有人拿什么东西来交换…吧！
+“G”好像是只顾着独自吃饭的中年男性的“G”"
+gbin:stItem.gbin/r59/f2	大勋章H
+gbin:stItem.gbin/r59/f112	"虽然没有大勋章之王，但还是多多收集吧！应该会有人拿什么东西来交换…吧！
+“H”是…别让我说出来啦好害羞"
+gbin:stItem.gbin/r60/f2	大勋章I
+gbin:stItem.gbin/r60/f112	"虽然没有大勋章之王，但还是多多收集吧！应该会有人拿什么东西来交换…吧！
+“I”好像是人气轻小说系列的“I”"
+gbin:stItem.gbin/r61/f2	大勋章J
+gbin:stItem.gbin/r61/f112	"虽然没有大勋章之王，但还是多多收集吧！应该会有人拿什么东西来交换…吧！
+“J”好像是巨大（Jumbo）的“J”"
+gbin:stItem.gbin/r62/f2	大勋章K
+gbin:stItem.gbin/r62/f112	"虽然没有大勋章之王，但还是多多收集吧！应该会有人拿什么东西来交换…吧！
+“K”好像是掌机（Keitai-ki）的“K”。…原来不是Portable啊"
+gbin:stItem.gbin/r63/f2	大勋章L
+gbin:stItem.gbin/r63/f112	"虽然没有大勋章之王，但还是多多收集吧！应该会有人拿什么东西来交换…吧！
+“L”好像是Change the World的“L”…"
+gbin:stItem.gbin/r64/f2	大勋章M
+gbin:stItem.gbin/r64/f112	"虽然没有大勋章之王，但还是多多收集吧！应该会有人拿什么东西来交换…吧！
+“M”是…就写在布兰那里的水管工戴着的帽子上呢"
+gbin:stItem.gbin/r65/f2	大勋章N
+gbin:stItem.gbin/r65/f112	"虽然没有大勋章之王，但还是多多收集吧！应该会有人拿什么东西来交换…吧！
+“N”好像是戴黄色帽子的资深特工的“N”。不是“能做到吗？”，而是“给我去做！”…"
+gbin:stItem.gbin/r66/f2	大勋章O
+gbin:stItem.gbin/r66/f112	"虽然没有大勋章之王，但还是多多收集吧！应该会有人拿什么东西来交换…吧！
+“O”是…就算并排写两个也不会变成天使的名字…"
+gbin:stItem.gbin/r67/f2	大勋章P
+gbin:stItem.gbin/r67/f112	"虽然没有大勋章之王，但还是多多收集吧！应该会有人拿什么东西来交换…吧！
+“P”好像是…随便起名的鸟类名字里常见到的“P”"
+gbin:stItem.gbin/r68/f2	大勋章Q
+gbin:stItem.gbin/r68/f112	"虽然没有大勋章之王，但还是多多收集吧！应该会有人拿什么东西来交换…吧！
+“Q”是幽灵呢。虽然不知道是什么幽灵"
+gbin:stItem.gbin/r69/f2	大勋章R
+gbin:stItem.gbin/r69/f112	"虽然没有大勋章之王，但还是多多收集吧！应该会有人拿什么东西来交换…吧！
+“R”好像是…经常加在重制版作品上的那个“R”"
+gbin:stItem.gbin/r70/f2	大勋章S
+gbin:stItem.gbin/r70/f112	"虽然没有大勋章之王，但还是多多收集吧！应该会有人拿什么东西来交换…吧！
+“S”不是Super，好像是麻雀（Suzume）的“S”"
+gbin:stItem.gbin/r71/f2	大勋章T
+gbin:stItem.gbin/r71/f112	"虽然没有大勋章之王，但还是多多收集吧！应该会有人拿什么东西来交换…吧！
+“T”好像是以卡牌闻名的“T”。每次都要被问一遍偶尔还挺麻烦的呢—"
+gbin:stItem.gbin/r72/f2	大勋章U
+gbin:stItem.gbin/r72/f112	"虽然没有大勋章之王，但还是多多收集吧！应该会有人拿什么东西来交换…吧！
+“U”是…“U”是…，嗯—…跳过"
+gbin:stItem.gbin/r73/f2	大勋章V
+gbin:stItem.gbin/r73/f112	"虽然没有大勋章之王，但还是多多收集吧！应该会有人拿什么东西来交换…吧！
+“V”当然是Victory（胜利）！和别的Victory写法不一样哦！"
+gbin:stItem.gbin/r74/f2	大勋章W
+gbin:stItem.gbin/r74/f112	"虽然没有大勋章之王，但还是多多收集吧！应该会有人拿什么东西来交换…吧！
+“W”好像是两人一体的假面英雄。令人兴奋呢"
+gbin:stItem.gbin/r75/f2	大勋章X
+gbin:stItem.gbin/r75/f112	"虽然没有大勋章之王，但还是多多收集吧！应该会有人拿什么东西来交换…吧！
+“X”就是那个主机哦，那个主机。要是直接做成X字形发售肯定超帅的—"
+gbin:stItem.gbin/r76/f2	大勋章Y
+gbin:stItem.gbin/r76/f112	"虽然没有大勋章之王，但还是多多收集吧！应该会有人拿什么东西来交换…吧！
+“Y”是…不行了没梗了。Pass 2—"
+gbin:stItem.gbin/r77/f2	大勋章Z
+gbin:stItem.gbin/r77/f112	"虽然没有大勋章之王，但还是多多收集吧！应该会有人拿什么东西来交换…吧！
+“Z”就是大哥！Z—！！以上，是涅普迪努的一句话点评"
+gbin:stItem.gbin/r78/f2	玉米片
+gbin:stItem.gbin/r78/f112	玉米片
+gbin:stItem.gbin/r79/f2	女神香肠
+gbin:stItem.gbin/r79/f112	女神香肠
+gbin:stItem.gbin/r80/f2	附女神贴纸巧克力
+gbin:stItem.gbin/r80/f112	附女神贴纸巧克力
+gbin:stItem.gbin/r81/f2	附七贤人贴纸巧克力
+gbin:stItem.gbin/r81/f112	附七贤人贴纸巧克力
+gbin:stItem.gbin/r82/f2	角色卡
+gbin:stItem.gbin/r82/f112	角色卡
+gbin:stItem.gbin/r83/f2	涅普玩偶
+gbin:stItem.gbin/r83/f112	普露露特制作的，模仿涅普迪努的玩偶
+gbin:stItem.gbin/r84/f2	普露玩偶
+gbin:stItem.gbin/r84/f112	普露露特制作的，模仿普露露特的玩偶
+gbin:stItem.gbin/r85/f2	诺瓦玩偶
+gbin:stItem.gbin/r85/f112	普露露特制作的，模仿诺瓦露的玩偶
+gbin:stItem.gbin/r86/f2	布兰玩偶
+gbin:stItem.gbin/r86/f112	普露露特制作的，模仿布兰的玩偶
+gbin:stItem.gbin/r87/f2	贝露玩偶
+gbin:stItem.gbin/r87/f112	普露露特制作的，模仿贝露的玩偶
+gbin:stItem.gbin/r88/f2	姬雅玩偶
+gbin:stItem.gbin/r88/f112	普露露特制作的，模仿涅普姬雅的玩偶
+gbin:stItem.gbin/r89/f2	碧榭玩偶
+gbin:stItem.gbin/r89/f112	普露露特制作的，模仿碧榭的玩偶
+gbin:stItem.gbin/r90/f2	涅普迪努挂件
+gbin:stItem.gbin/r90/f112	涅普迪努挂件
+gbin:stItem.gbin/r91/f2	诺瓦露挂件
+gbin:stItem.gbin/r91/f112	诺瓦露挂件
+gbin:stItem.gbin/r92/f2	普露露特挂件
+gbin:stItem.gbin/r92/f112	普露露特挂件
+gbin:stItem.gbin/r93/f2	布兰挂件
+gbin:stItem.gbin/r93/f112	布兰挂件
+gbin:stItem.gbin/r94/f2	贝露挂件
+gbin:stItem.gbin/r94/f112	贝露挂件
+gbin:stItem.gbin/r95/f2	碧榭挂件
+gbin:stItem.gbin/r95/f112	碧榭挂件
+gbin:stItem.gbin/r96/f2	紫色之心手办
+gbin:stItem.gbin/r96/f112	紫色之心手办
+gbin:stItem.gbin/r97/f2	虹膜之心手办
+gbin:stItem.gbin/r97/f112	虹膜之心手办
+gbin:stItem.gbin/r98/f2	黑色之心手办
+gbin:stItem.gbin/r98/f112	黑色之心手办
+gbin:stItem.gbin/r99/f2	白色之心手办
+gbin:stItem.gbin/r99/f112	白色之心手办
+gbin:stItem.gbin/r100/f2	绿色之心手办
+gbin:stItem.gbin/r100/f112	绿色之心手办
+gbin:stItem.gbin/r101/f2	黄色之心手办
+gbin:stItem.gbin/r101/f112	黄色之心手办
+gbin:stItem.gbin/r102/f2	邪神手办
+gbin:stItem.gbin/r102/f112	邪神手办
+gbin:stItem.gbin/r103/f2	超合金阿诺涅德斯
+gbin:stItem.gbin/r103/f112	超合金阿诺涅德斯
+gbin:stItem.gbin/r104/f2	超合金科皮利艾斯
+gbin:stItem.gbin/r104/f112	超合金科皮利艾斯
+gbin:stItem.gbin/r105/f2	科皮利艾斯的传单
+gbin:stItem.gbin/r105/f112	科皮利艾斯的传单
+gbin:stItem.gbin/r106/f2	寄生上例传单
+gbin:stItem.gbin/r106/f112	寄生上例的传单
+gbin:stItem.gbin/r107/f2	七贤人海报
+gbin:stItem.gbin/r107/f112	七贤人海报
+gbin:stItem.gbin/r108/f2	女神海报
+gbin:stItem.gbin/r108/f112	女神海报
+gbin:stItem.gbin/r109/f2	女神记忆
+gbin:stItem.gbin/r109/f112	女神记忆

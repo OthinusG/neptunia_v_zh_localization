@@ -1,0 +1,24 @@
+jp	sense	zh	status	v_stable_id	evidence
+ネプテューヌ	character	涅普迪努	shared	script:GAME.CPK!EVENT/SCRIPT/1003/main.CL3!main.DAT@0x1aefc#0	neptunia_glossary.json
+ノワール	character	诺瓦露	shared	script:GAME.CPK!EVENT/SCRIPT/1003/main.CL3!main.DAT@0x1b23c#0	neptunia_glossary.json
+ブラン	character	布兰	shared	script:GAME.CPK!EVENT/SCRIPT/1003/main.CL3!main.DAT@0x1a76c#0	neptunia_glossary.json
+ベール	character	贝露	shared	script:GAME.CPK!EVENT/SCRIPT/1003/main.CL3!main.DAT@0x1a61c#0	neptunia_glossary.json
+イストワール	character	伊丝特瓦尔	shared	script:GAME.CPK!EVENT/SCRIPT/1003/main.CL3!main.DAT@0x1b61c#0	neptunia_glossary.json
+アイエフ	character	艾伊芙	shared	script:GAME.CPK!EVENT/SCRIPT/1003/main.CL3!main.DAT@0x1b46c#0	neptunia_glossary.json
+コンパ	character	空帕	shared	script:GAME.CPK!EVENT/SCRIPT/1003/main.CL3!main.DAT@0x1b4cc#0	neptunia_glossary.json
+プラネテューヌ	location	紫曜之都	shared	script:GAME.CPK!EVENT/SCRIPT/1003/main.CL3!main.DAT@0x1cbdc#0	neptunia_glossary.json
+ラステイション	location	黑土边域	shared	script:GAME.CPK!EVENT/SCRIPT/1004/main.CL3!main.DAT@0x6b0f8#0	neptunia_glossary.json
+ルウィー	location	白露之滨	shared	script:GAME.CPK!EVENT/SCRIPT/1004/main.CL3!main.DAT@0x6b488#0	neptunia_glossary.json
+ゲイムギョウ界	setting	游戏业界	shared	script:GAME.CPK!EVENT/SCRIPT/1004/main.CL3!main.DAT@0x69218#0	neptunia_glossary.json
+シェア	system/setting	信仰份额	shared	script:GAME.CPK!EVENT/SCRIPT/1003/main.CL3!main.DAT@0x1d8ac#0	neptunia_glossary.json
+ネプギア	character	涅普姬雅	v_specific	script:GAME.CPK!EVENT/SCRIPT/1003/main.CL3!main.DAT@0x1aaac#0	V EV-044 script
+プルルート	character	普露露特	v_specific	script:GAME.CPK!EVENT/SCRIPT/1003/main.CL3!main.DAT@0x1ac2c#0	V EV-044 script
+ピーシェ	character	碧榭	v_specific	script:GAME.CPK!EVENT/SCRIPT/1003/main.CL3!main.DAT@0x1a90c#0	V EV-044 script
+いーすん	character nickname (Histoire)	伊斯	v_specific	script:GAME.CPK!EVENT/SCRIPT/1003/main.CL3!main.DAT@0x1b76c#0	V EV-044 script
+レイ	character	蕾伊	v_specific	script:GAME.CPK!EVENT/SCRIPT/1003/main.CL3!main.DAT@0x1b40c#0	V EV-044 script
+アブネス	character	阿布内斯	v_specific	script:GAME.CPK!EVENT/SCRIPT/1004/main.CL3!main.DAT@0x6aaa8#0	V EV-044 script
+アノネデス	character	阿诺涅德斯	v_specific	script:GAME.CPK!EVENT/SCRIPT/1004/main.CL3!main.DAT@0x6b048#0	V EV-044 script
+アクダイジーン	character	恶代官	v_specific	script:GAME.CPK!EVENT/SCRIPT/1004/main.CL3!main.DAT@0x6b328#0	V EV-044 script
+ワレチュー	character	瓦雷鼠	v_specific	script:GAME.CPK!EVENT/SCRIPT/1004/main.CL3!main.DAT@0x6bf98#0	V EV-044 script
+コピリーエース	character	拷贝艾斯	v_specific	script:GAME.CPK!EVENT/SCRIPT/1004/main.CL3!main.DAT@0x6a198#0	V EV-044 script
+七賢人	organization	七贤人	v_specific	script:GAME.CPK!EVENT/SCRIPT/1004/main.CL3!main.DAT@0x6d6a8#0	V EV-044 script

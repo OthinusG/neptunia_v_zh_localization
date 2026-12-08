@@ -1,0 +1,11 @@
+jp	sense	zh	status	v_stable_id	evidence
+ネプテューヌ	character	涅普迪努	shared	script:GAME.CPK!EVENT/SCRIPT/0103/main.CL3!main.DAT@0x24134#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000001#0)
+ノワール	character	诺瓦露	shared	script:GAME.CPK!EVENT/SCRIPT/0103/main.CL3!main.DAT@0x24134#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000003#2)
+プルルート	character	普露露特	v_specific	script:GAME.CPK!EVENT/SCRIPT/0103/main.CL3!main.DAT@0x24394#0	V script speaker & dialogue
+ラステイション	location	黑土边域	shared	script:GAME.CPK!EVENT/SCRIPT/0103/main.CL3!main.DAT@0x248a4#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000003#3)
+ユニ	character	优妮	v_specific	script:GAME.CPK!EVENT/SCRIPT/0103/main.CL3!main.DAT@0x24c94#0	V script dialogue (mk2 sibling standard)
+七賢人	organization	七贤人	v_specific	script:GAME.CPK!EVENT/SCRIPT/0103/main.CL3!main.DAT@0x271d4#0	V script dialogue
+ネプギア	character	涅普姬雅	v_specific	script:GAME.CPK!EVENT/SCRIPT/0104/main.CL3!main.DAT@0x1c99c#0	V script dialogue (mk2 sibling standard)
+いーすん	character nickname (Histoire)	伊斯	v_specific	script:GAME.CPK!EVENT/SCRIPT/0104/main.CL3!main.DAT@0x1c99c#0	V script dialogue nickname for イストワール
+プラネテューヌ	location	紫曜之都	shared	script:GAME.CPK!EVENT/SCRIPT/0105/main.CL3!main.DAT@0x3c85c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000001#1)
+女神化	mechanic	女神化	shared	script:GAME.CPK!EVENT/SCRIPT/0105/main.CL3!main.DAT@0x3ce9c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_SKILL/00000041#41)

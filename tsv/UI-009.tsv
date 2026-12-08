@@ -1,0 +1,11 @@
+stable_id	zh
+gstr:strTown.gstr/6000	城镇
+gstr:strTown.gstr/6001	没有象征物
+gstr:strTown.gstr/6003	信仰份额
+gstr:strTown.gstr/6004	剩余
+gstr:strTown.gstr/6006	#Icon[%u]探索天数
+gstr:strTown.gstr/6007	#FontPos[%d,0]%5u天
+gstr:strTown.gstr/6008	#FontPos[%d,0]%5.1f倍
+gstr:strTown.gstr/6009	出现怪物
+gstr:strTown.gstr/6010	要进入%s吗？
+gstr:strTown.gstr/6011	要离开%s吗？

@@ -1,0 +1,16 @@
+jp	sense	zh	status	v_stable_id	evidence
+ネプテューヌ	character	涅普顿	approved	script:GAME.CPK!EVENT/SCRIPT/0117/main.CL3!main.DAT@0x20684#0	user prompt / V standard
+プルルート	character	普露露特	approved	script:GAME.CPK!EVENT/SCRIPT/0117/main.CL3!main.DAT@0x20864#0	user prompt / V standard
+ノワール	character	诺瓦露	approved	script:GAME.CPK!EVENT/SCRIPT/0117/main.CL3!main.DAT@0x20a34#0	user prompt / V standard
+イストワール	character	伊丝特瓦尔	approved	script:GAME.CPK!EVENT/SCRIPT/0117/main.CL3!main.DAT@0x20a94#0	neptunia_glossary.json
+いーすん	character nickname	伊斯	approved	script:GAME.CPK!EVENT/SCRIPT/0117/main.CL3!main.DAT@0x20ac4#0	user prompt / V standard
+ネプギア	character	涅普姬雅	approved	script:GAME.CPK!EVENT/SCRIPT/0117/main.CL3!main.DAT@0x21954#0	user prompt / V standard
+ユニ	character	优妮	v_specific	script:GAME.CPK!EVENT/SCRIPT/0117/main.CL3!main.DAT@0x22074#0	mk2 sibling standard
+ロム	character	萝姆	v_specific	script:GAME.CPK!EVENT/SCRIPT/0117/main.CL3!main.DAT@0x220a4#0	mk2 sibling standard
+ラム	character	拉姆	v_specific	script:GAME.CPK!EVENT/SCRIPT/0117/main.CL3!main.DAT@0x22014#0	mk2 sibling standard
+ブラン	character	布兰	approved	script:GAME.CPK!EVENT/SCRIPT/0202/main.CL3!main.DAT@0x165d0#0	user prompt / V standard
+プラネテューヌ	location	普拉尼图努	approved	script:GAME.CPK!EVENT/SCRIPT/0201/main.CL3!main.DAT@0x16300#0	user prompt / V standard
+ラステイション	location	拉丝忒修	approved	script:GAME.CPK!EVENT/SCRIPT/0202/main.CL3!main.DAT@0x16710#0	user prompt / V standard
+ルウィー	location	路威	approved	script:GAME.CPK!EVENT/SCRIPT/0201/main.CL3!main.DAT@0x162d0#0	user prompt / V standard
+シェア	mechanic	信仰份额	approved	script:GAME.CPK!EVENT/SCRIPT/0201/main.CL3!main.DAT@0x162d0#0	neptunia_glossary.json
+ネプステーション	program	涅普电台	v_specific	script:GAME.CPK!EVENT/SCRIPT/0199/main.CL3!main.DAT@0x46668#0	V script dialogue

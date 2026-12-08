@@ -1,0 +1,25 @@
+jp	sense	zh	status	v_stable_id	evidence
+ネプテューヌ	character	涅普迪努	shared	script:GAME.CPK!EVENT/SCRIPT/4505/main.CL3!main.DAT@0x1929c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000001#0)
+ノワール	character	诺瓦露	shared	script:GAME.CPK!EVENT/SCRIPT/4505/main.CL3!main.DAT@0x193ec#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000003#2)
+ブラン	character	布兰	shared	script:GAME.CPK!EVENT/SCRIPT/4517/main.CL3!main.DAT@0x178a0#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000004#3)
+ベール	character	贝露	shared	script:GAME.CPK!EVENT/SCRIPT/4510/main.CL3!main.DAT@0x2bb2c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000002#1)
+アイエフ	character	艾伊芙	shared	script:GAME.CPK!EVENT/SCRIPT/4517/main.CL3!main.DAT@0x17c10#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000006#5)
+コンパ	character	空帕	shared	script:GAME.CPK!EVENT/SCRIPT/4904/main.CL3!main.DAT@0x6ffd0#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000005#4)
+イストワール	character	伊丝特瓦尔	shared	script:GAME.CPK!EVENT/SCRIPT/4904/main.CL3!main.DAT@0x6f000#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000950#826)
+マジェコンヌ	character	玛洁空奴	shared	script:GAME.CPK!EVENT/SCRIPT/4517/main.CL3!main.DAT@0x19150#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000611#610)
+ブラックハート	transformed persona	黑色之心	shared	script:GAME.CPK!EVENT/SCRIPT/4505/main.CL3!main.DAT@0x1deac#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000053#52)
+ホワイトハート	transformed persona	白色之心	shared	script:GAME.CPK!EVENT/SCRIPT/4517/main.CL3!main.DAT@0x18a10#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000054#53)
+グリーンハート	transformed persona	绿色之心	shared	script:GAME.CPK!EVENT/SCRIPT/4510/main.CL3!main.DAT@0x2ba7c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000052#51)
+ネプギア	character	涅普姬雅	v_specific	script:GAME.CPK!EVENT/SCRIPT/4505/main.CL3!main.DAT@0x1911c#0	V script speaker & dialogue (mk2 sibling standard)
+パープルシスター	transformed persona	紫色妹妹	v_specific	script:GAME.CPK!EVENT/SCRIPT/4505/main.CL3!main.DAT@0x1d9cc#0	V script speaker & dialogue (DB-010/DB-045 standard)
+プルルート	character	普露露特	v_new	script:GAME.CPK!EVENT/SCRIPT/4505/main.CL3!main.DAT@0x1992c#0	V script speaker & dialogue
+アイリスハート	transformed persona	虹膜之心	v_new	script:GAME.CPK!EVENT/SCRIPT/4505/main.CL3!main.DAT@0x1c7fc#0	V script speaker & dialogue (DB-010/DB-026 standard)
+ピーシェ	character	碧榭	v_new	script:GAME.CPK!EVENT/SCRIPT/4904/main.CL3!main.DAT@0x6eeb0#0	V script speaker & dialogue
+イエローハート	transformed persona	黄色之心	v_new	script:GAME.CPK!EVENT/SCRIPT/4904/main.CL3!main.DAT@0x724c0#0	V script speaker & dialogue (DB-007~DB-011/DB-045 standard)
+アブネス	character	阿布涅丝	v_new	script:GAME.CPK!EVENT/SCRIPT/4505/main.CL3!main.DAT@0x18f9c#0	V script speaker & dialogue
+ワレチュー	character	瓦雷鼠	v_new	script:GAME.CPK!EVENT/SCRIPT/4709/main.CL3!main.DAT@0x17e80#0	V script speaker & dialogue (DB-052 standard)
+ピー子	character nickname (Peashy)	小碧	v_new	script:GAME.CPK!EVENT/SCRIPT/4904/main.CL3!main.DAT@0x72150#0	V script dialogue nickname for ピーシェ
+ねぷてぬ	character nickname (Neptune)	涅普迪努	v_new	script:GAME.CPK!EVENT/SCRIPT/4904/main.CL3!main.DAT@0x6f970#0	V script dialogue (Peashy's pronunciation of ネプテューヌ)
+ネプ子	character nickname (Neptune)	涅普子	v_new	script:GAME.CPK!EVENT/SCRIPT/4904/main.CL3!main.DAT@0x70510#0	V script dialogue nickname for ネプテューヌ
+ねぷねぷ	character nickname (Neptune)	涅普涅普	v_new	script:GAME.CPK!EVENT/SCRIPT/4904/main.CL3!main.DAT@0x6ffd0#0	V script dialogue nickname for ネプテューヌ
+カメコ	character	卡梅子	v_new	script:GAME.CPK!EVENT/SCRIPT/8001/main.CL3!main.DAT@0x163e0#0	V script speaker

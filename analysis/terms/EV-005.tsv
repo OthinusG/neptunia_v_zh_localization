@@ -1,0 +1,13 @@
+jp	sense	zh	status	v_stable_id	evidence
+ノワール	character	诺瓦露	shared	script:GAME.CPK!EVENT/SCRIPT/0106/main.CL3!main.DAT@0x18650#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000003#2)
+プルルート	character	普露露特	v_specific	script:GAME.CPK!EVENT/SCRIPT/0106/main.CL3!main.DAT@0x18680#0	V script speaker & dialogue
+ネプテューヌ	character	涅普迪努	shared	script:GAME.CPK!EVENT/SCRIPT/0106/main.CL3!main.DAT@0x18820#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000001#0)
+シェア	mechanic	信仰份额	shared	script:GAME.CPK!EVENT/SCRIPT/0106/main.CL3!main.DAT@0x18820#0	neptunia_glossary.json (base:EBOOT.BIN@0x4daa60)
+プラネテューヌ	location	紫曜之都	shared	script:GAME.CPK!EVENT/SCRIPT/0106/main.CL3!main.DAT@0x18cf0#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000001#1)
+ネプギア	character	涅普姬雅	v_specific	script:GAME.CPK!EVENT/SCRIPT/0106/main.CL3!main.DAT@0x19180#0	V script dialogue (mk2 sibling standard)
+メモリー・コア	setting/object	记忆核心	v_specific	script:GAME.CPK!EVENT/SCRIPT/0106/main.CL3!main.DAT@0x19590#0	V script dialogue
+女神メモリー	item	女神记忆体	v_specific	script:GAME.CPK!EVENT/SCRIPT/0106/main.CL3!main.DAT@0x19590#0	V script dialogue
+ルウィー	location	白露之滨	shared	script:GAME.CPK!EVENT/SCRIPT/0107/main.CL3!main.DAT@0x29d0c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000004#4)
+ブラン	character	布兰	shared	script:GAME.CPK!EVENT/SCRIPT/0107/main.CL3!main.DAT@0x29d6c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000004#3)
+七賢人	organization	七贤人	v_specific	script:GAME.CPK!EVENT/SCRIPT/0107/main.CL3!main.DAT@0x2b62c#0	V script dialogue
+レイ	character	蕾伊	v_specific	script:GAME.CPK!EVENT/SCRIPT/0108/main.CL3!main.DAT@0x170c0#0	V script speaker & dialogue

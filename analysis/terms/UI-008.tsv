@@ -1,0 +1,8 @@
+jp	sense	zh	status	v_stable_id	evidence
+ネプテューヌ	character	涅普迪努	shared	gstr:strSystem.gstr/0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000001#0)
+プラネテューヌ	location	紫曜之都	shared	gstr:strSystem.gstr/22	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000001#1)
+リーンボックス	location	绿荫箱庭	shared	gstr:strSystem.gstr/23	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000002#2)
+ラステイション	location	黑土边域	shared	gstr:strSystem.gstr/24	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000003#3)
+ルウィー	location	白露之滨	shared	gstr:strSystem.gstr/25	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000004#4)
+マジェコンヌ	character	玛洁空奴	shared	gstr:strSystem.gstr/84	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000611#610)
+スライヌ	monster	史莱犬	shared	gstr:strSystem.gstr/85	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000701#700)

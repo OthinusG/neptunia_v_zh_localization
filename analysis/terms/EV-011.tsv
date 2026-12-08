@@ -1,0 +1,18 @@
+jp	sense	zh	status	v_stable_id	evidence
+ネプテューヌ	character	涅普顿	approved	script:GAME.CPK!EVENT/SCRIPT/0217/main.CL3!main.DAT@0x4352c#0	user prompt / V standard
+プルルート	character	普露露特	approved	script:GAME.CPK!EVENT/SCRIPT/0217/main.CL3!main.DAT@0x4338c#0	user prompt / V standard
+ノワール	character	诺瓦露	approved	script:GAME.CPK!EVENT/SCRIPT/0217/main.CL3!main.DAT@0x42cec#0	user prompt / V standard
+ブラックハート	transformed persona	黑色之心	approved	script:GAME.CPK!EVENT/SCRIPT/0219/main.CL3!main.DAT@0x306ac#0	neptunia_glossary.json
+ブラン	character	布兰	approved	script:GAME.CPK!EVENT/SCRIPT/0219/main.CL3!main.DAT@0x30e7c#0	user prompt / V standard
+ホワイトハート	transformed persona	白色之心	approved	script:GAME.CPK!EVENT/SCRIPT/0220/main.CL3!main.DAT@0x75b80#0	neptunia_glossary.json
+イストワール	character	伊丝特瓦尔	approved	script:GAME.CPK!EVENT/SCRIPT/0217/main.CL3!main.DAT@0x42d1c#0	neptunia_glossary.json
+いーすん	character nickname	伊斯	approved	script:GAME.CPK!EVENT/SCRIPT/0217/main.CL3!main.DAT@0x436fc#0	user prompt / V standard
+レイ	character	蕾伊	v_specific	script:GAME.CPK!EVENT/SCRIPT/0218/main.CL3!main.DAT@0x16b00#0	V script speaker
+アノネデス	character	阿诺妮戴斯	approved	script:GAME.CPK!EVENT/SCRIPT/0218/main.CL3!main.DAT@0x16e40#0	EV-037.tsv
+マジェコンヌ	character	玛杰空努	approved	script:GAME.CPK!EVENT/SCRIPT/0218/main.CL3!main.DAT@0x171c0#0	user prompt / V standard
+ワレチュー	character	瓦雷鼠	approved	script:GAME.CPK!EVENT/SCRIPT/0218/main.CL3!main.DAT@0x17910#0	EV-037.tsv
+コピリーちゃん	character nickname	可比莉酱	v_specific	script:GAME.CPK!EVENT/SCRIPT/0218/main.CL3!main.DAT@0x18cb0#0	EV-048.tsv
+七賢人	organization	七贤人	approved	script:GAME.CPK!EVENT/SCRIPT/0222/main.CL3!main.DAT@0x30a6c#0	EV-037.tsv
+プラネテューヌ	location	普拉尼图努	approved	script:GAME.CPK!EVENT/SCRIPT/0217/main.CL3!main.DAT@0x4300c#0	user prompt / V standard
+ラステイション	location	拉丝忒修	approved	script:GAME.CPK!EVENT/SCRIPT/0217/main.CL3!main.DAT@0x42f1c#0	user prompt / V standard
+ルウィー	location	路威	approved	script:GAME.CPK!EVENT/SCRIPT/0218/main.CL3!main.DAT@0x16b00#0	user prompt / V standard

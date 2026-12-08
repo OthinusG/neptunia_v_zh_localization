@@ -1,0 +1,16 @@
+jp	sense	zh	status	v_stable_id	evidence
+ネプテューヌ	character	涅普迪努	shared	script:GAME.CPK!EVENT/SCRIPT/0003/main.CL3!main.DAT@0x77c58#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000001#0)
+ノワール	character	诺瓦露	shared	script:GAME.CPK!EVENT/SCRIPT/0003/main.CL3!main.DAT@0x77898#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000003#2)
+ブラン	character	布兰	shared	script:GAME.CPK!EVENT/SCRIPT/0003/main.CL3!main.DAT@0x77d68#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000004#3)
+ベール	character	贝露	shared	script:GAME.CPK!EVENT/SCRIPT/0003/main.CL3!main.DAT@0x77cd8#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000002#1)
+イストワール	character	伊丝特瓦尔	shared	script:GAME.CPK!EVENT/SCRIPT/0003/main.CL3!main.DAT@0x780a8#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000950#826)
+パープルハート	transformed persona	紫色之心	shared	script:GAME.CPK!EVENT/SCRIPT/0003/main.CL3!main.DAT@0x7a9a8#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000021#20)
+プラネテューヌ	location	紫曜之都	shared	script:GAME.CPK!EVENT/SCRIPT/0003/main.CL3!main.DAT@0x7a9a8#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000001#1)
+ラステイション	location	黑土边域	shared	script:GAME.CPK!EVENT/SCRIPT/0003/main.CL3!main.DAT@0x7aa68#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000003#3)
+リーンボックス	location	绿荫箱庭	shared	script:GAME.CPK!EVENT/SCRIPT/0003/main.CL3!main.DAT@0x7aa68#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000002#2)
+ルウィー	location	白露之滨	shared	script:GAME.CPK!EVENT/SCRIPT/0003/main.CL3!main.DAT@0x7aa68#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000004#4)
+ゲイムギョウ界	setting	游戏业界	shared	script:GAME.CPK!EVENT/SCRIPT/0003/main.CL3!main.DAT@0x7ae18#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_ITEM/00000161#161)
+ネプギア	character	涅普姬雅	v_specific	script:GAME.CPK!EVENT/SCRIPT/0003/main.CL3!main.DAT@0x77dc8#0	V script speaker & dialogue (mk2 sibling standard)
+いーすん	character nickname (Histoire)	伊斯	v_specific	script:GAME.CPK!EVENT/SCRIPT/0003/main.CL3!main.DAT@0x78208#0	V script dialogue nickname for イストワール
+女神候補生	title/role	女神候补生	v_specific	script:GAME.CPK!EVENT/SCRIPT/0003/main.CL3!main.DAT@0x7a9d8#0	V script dialogue (mk2 sibling standard)
+犯罪神	title/entity	犯罪神	v_specific	script:GAME.CPK!EVENT/SCRIPT/0003/main.CL3!main.DAT@0x7ae48#0	V script dialogue (refers to マジェコンヌ in mk2)

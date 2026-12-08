@@ -1,0 +1,10 @@
+jp	sense	zh	status	v_stable_id	evidence
+ネプテューヌ	character	涅普迪努	shared	script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x4c718#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000001#0)
+ノワール	character	诺瓦露	shared	script:GAME.CPK!EVENT/SCRIPT/9013/main.CL3!main.DAT@0x4c588#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000003#2)
+ブラン	character	布兰	shared	script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x4c5d0#1	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000004#3)
+アイエフ	character	艾伊芙	shared	script:GAME.CPK!EVENT/SCRIPT/9019/main.CL3!main.DAT@0x4c518#1	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000006#5)
+プラネテューヌ	location	紫曜之都	shared	script:GAME.CPK!EVENT/SCRIPT/9016/main.CL3!main.DAT@0x4c838#1	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000001#1)
+ルウィー	location	白露之滨	shared	script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x4c86c#1	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000004#4)
+リーンボックス	location	绿荫箱庭	shared	script:GAME.CPK!EVENT/SCRIPT/9015/main.CL3!main.DAT@0x4cac4#1	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000002#2)
+女神化	mechanic	女神化	shared	script:GAME.CPK!EVENT/SCRIPT/9014/main.CL3!main.DAT@0x4cafc#1	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_SKILL/00000041#41)
+ゲイムギョウ界	setting	游戏业界	shared	script:GAME.CPK!EVENT/SCRIPT/9012/main.CL3!main.DAT@0x4cc1c#1	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_ITEM/00000161#161)

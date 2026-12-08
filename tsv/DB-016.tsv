@@ -1,0 +1,69 @@
+stable_id	zh
+gbin:stCharaChallenge.gbin/r0/f2	你要看到什么时候？
+gbin:stCharaChallenge.gbin/r0/f3	"担任领队时在迷宫内
+停止%s"
+gbin:stCharaChallenge.gbin/r1/f2	马拉松选手
+gbin:stCharaChallenge.gbin/r1/f3	"担任领队时在迷宫内
+移动%s"
+gbin:stCharaChallenge.gbin/r2/f2	走光啦
+gbin:stCharaChallenge.gbin/r2/f3	"担任领队时在迷宫内
+跳跃%s"
+gbin:stCharaChallenge.gbin/r3/f2	鹰眼
+gbin:stCharaChallenge.gbin/r3/f3	"担任领队时在迷宫内
+搜索%s"
+gbin:stCharaChallenge.gbin/r4/f2	先发制人
+gbin:stCharaChallenge.gbin/r4/f3	"担任领队时在迷宫内
+成功发动%s先制攻击"
+gbin:stCharaChallenge.gbin/r5/f2	空挥练习
+gbin:stCharaChallenge.gbin/r5/f3	"担任领队时在迷宫内
+先制攻击失败%s"
+gbin:stCharaChallenge.gbin/r6/f2	别发呆啊！
+gbin:stCharaChallenge.gbin/r6/f3	"担任领队时在迷宫内
+被偷袭背后%s"
+gbin:stCharaChallenge.gbin/r7/f2	掉在地上的就是我的
+gbin:stCharaChallenge.gbin/r7/f3	"担任领队时在迷宫内
+拾取道具%s"
+gbin:stCharaChallenge.gbin/r8/f2	我一个人也能行！
+gbin:stCharaChallenge.gbin/r8/f3	独自一人战斗%s
+gbin:stCharaChallenge.gbin/r9/f2	爱出风头
+gbin:stCharaChallenge.gbin/r9/f3	"作为前卫
+参加战斗%s"
+gbin:stCharaChallenge.gbin/r10/f2	害羞鬼
+gbin:stCharaChallenge.gbin/r10/f3	"作为搭档的后卫
+参加战斗%s"
+gbin:stCharaChallenge.gbin/r11/f2	经验值小偷
+gbin:stCharaChallenge.gbin/r11/f3	处于待机状态未参加战斗%s
+gbin:stCharaChallenge.gbin/r12/f2	只要不输就是赢！
+gbin:stCharaChallenge.gbin/r12/f3	从战斗中逃跑%s
+gbin:stCharaChallenge.gbin/r13/f2	穷途末路
+gbin:stCharaChallenge.gbin/r13/f3	从战斗中逃跑失败%s
+gbin:stCharaChallenge.gbin/r14/f2	吃药的时间到了
+gbin:stCharaChallenge.gbin/r14/f3	在战斗中使用道具%s
+gbin:stCharaChallenge.gbin/r15/f2	我的压箱底绝招
+gbin:stCharaChallenge.gbin/r15/f3	在战斗中使用技能%s
+gbin:stCharaChallenge.gbin/r16/f2	交接棒
+gbin:stCharaChallenge.gbin/r16/f3	在战斗中进行换人%s
+gbin:stCharaChallenge.gbin/r17/f2	咚的一声倒下～
+gbin:stCharaChallenge.gbin/r17/f3	在战斗中陷入无法战斗%s
+gbin:stCharaChallenge.gbin/r18/f2	杀戮机器
+gbin:stCharaChallenge.gbin/r18/f3	在战斗中打倒敌人%s
+gbin:stCharaChallenge.gbin/r19/f2	大家的盾牌
+gbin:stCharaChallenge.gbin/r19/f3	"战斗中累计受到HP伤害
+%s"
+gbin:stCharaChallenge.gbin/r20/f2	承蒙照顾了
+gbin:stCharaChallenge.gbin/r20/f3	"战斗中累计恢复HP
+%s"
+gbin:stCharaChallenge.gbin/r21/f2	无论多少次都会站起来
+gbin:stCharaChallenge.gbin/r21/f3	在战斗中从无法战斗状态复活%s
+gbin:stCharaChallenge.gbin/r22/f2	直到你哭出来为止……
+gbin:stCharaChallenge.gbin/r22/f3	在战斗中攻击命中%s
+gbin:stCharaChallenge.gbin/r23/f2	佯、佯攻啦！
+gbin:stCharaChallenge.gbin/r23/f3	在战斗中攻击落空%s
+gbin:stCharaChallenge.gbin/r24/f2	胜利姿势
+gbin:stCharaChallenge.gbin/r24/f3	摆出战斗胜利姿势%s
+gbin:stCharaChallenge.gbin/r25/f2	都要打哈欠了
+gbin:stCharaChallenge.gbin/r25/f3	"无伤获胜%s
+"
+gbin:stCharaChallenge.gbin/r26/f2	顽强到底
+gbin:stCharaChallenge.gbin/r26/f3	"承受大量伤害的同时
+获胜%s"

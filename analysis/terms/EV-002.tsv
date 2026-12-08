@@ -1,0 +1,18 @@
+jp	sense	zh	status	v_stable_id	evidence
+ネプテューヌ	character	涅普迪努	shared	script:GAME.CPK!EVENT/SCRIPT/0003/main.CL3!main.DAT@0x77c58#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000001#0)
+ネプギア	character	涅普姬雅	v_specific	script:GAME.CPK!EVENT/SCRIPT/0003/main.CL3!main.DAT@0x77dc8#0	V script speaker & dialogue (mk2 sibling standard)
+ノワール	character	诺瓦露	shared	script:GAME.CPK!EVENT/SCRIPT/0003/main.CL3!main.DAT@0x77898#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000003#2)
+ブラン	character	布兰	shared	script:GAME.CPK!EVENT/SCRIPT/0003/main.CL3!main.DAT@0x77d68#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000004#3)
+ベール	character	贝露	shared	script:GAME.CPK!EVENT/SCRIPT/0003/main.CL3!main.DAT@0x77cd8#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000002#1)
+ユニ	character	优妮	v_specific	script:GAME.CPK!EVENT/SCRIPT/0008/main.CL3!main.DAT@0x1a62c#0	V script speaker & dialogue (mk2 sibling standard)
+ロム	character	罗姆	v_specific	script:GAME.CPK!EVENT/SCRIPT/0009/main.CL3!main.DAT@0x55510#0	V script speaker & dialogue (mk2 sibling standard)
+ラム	character	拉姆	v_specific	script:GAME.CPK!EVENT/SCRIPT/0009/main.CL3!main.DAT@0x54eb0#0	V script speaker & dialogue (mk2 sibling standard)
+いーすん	character nickname (Histoire)	伊斯	v_specific	script:GAME.CPK!EVENT/SCRIPT/0007/main.CL3!main.DAT@0x162a0#0	V script dialogue nickname for イストワール
+ケイ	character	凯伊	v_specific	script:GAME.CPK!EVENT/SCRIPT/0008/main.CL3!main.DAT@0x1a9ac#0	V script dialogue (Lastation oracle)
+ミナ	character	米娜	v_specific	script:GAME.CPK!EVENT/SCRIPT/0009/main.CL3!main.DAT@0x55c10#0	V script dialogue (Lowee oracle)
+チカ	character	千佳	v_specific	script:GAME.CPK!EVENT/SCRIPT/0010/main.CL3!main.DAT@0x3e130#0	V script dialogue (Leanbox oracle)
+キセイジョウ・レイ	character	奇塞乔·蕾伊	v_specific	script:GAME.CPK!EVENT/SCRIPT/0011/main.CL3!main.DAT@0x168b0#0	V script dialogue & speaker (レイ)
+ラステイション	location	黑土边域	shared	script:GAME.CPK!EVENT/SCRIPT/0008/main.CL3!main.DAT@0x1a91c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000003#3)
+ルウィー	location	白露之滨	shared	script:GAME.CPK!EVENT/SCRIPT/0009/main.CL3!main.DAT@0x55b20#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000004#4)
+リーンボックス	location	绿荫箱庭	shared	script:GAME.CPK!EVENT/SCRIPT/0010/main.CL3!main.DAT@0x3e040#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000002#2)
+女神候補生	title/role	女神候补生	v_specific	script:GAME.CPK!EVENT/SCRIPT/0008/main.CL3!main.DAT@0x1a91c#0	V script dialogue (mk2 sibling standard)

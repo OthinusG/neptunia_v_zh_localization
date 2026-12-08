@@ -1,0 +1,5 @@
+jp	sense	zh	status	v_stable_id	evidence
+女神化	mechanic	女神化	shared	gstr:strBattle.gstr/4005	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_SKILL/00000041#41)
+エグゼドライヴ	mechanic	EXE驱动	shared	gstr:strBattle.gstr/4012	user_instruction / neptunia_v_zh_localization
+クレジット	currency	信用点	v_new	gstr:strBattle.gstr/4017	gstr:strBattle.gstr/4017
+ＳＰスキル	mechanic	SP技能	v_new	gstr:strBattle.gstr/4008	gstr:strBattle.gstr/4008

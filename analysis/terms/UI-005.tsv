@@ -1,0 +1,10 @@
+jp	sense	zh	status	v_stable_id	evidence
+ＳＰスキル	mechanic	SP技能	v_new	gstr:strMenu.gstr/1011	gstr:strMenu.gstr/1011
+エグゼドライヴ	mechanic	EXE驱动	shared	gstr:strMenu.gstr/1012	user_instruction / neptunia_v_zh_localization
+リリィランク	mechanic	百合度	v_new	gstr:strMenu.gstr/1014	gstr:strMenu.gstr/1014
+シェア	mechanic	信仰份额	shared	gstr:strMenu.gstr/1082	neptunia_glossary.json (base:EBOOT.BIN@0x4daa60)
+見聞者	system	见闻者	v_new	gstr:strMenu.gstr/1007	gstr:strMenu.gstr/1007
+ロストプレイス	location	失落之地	v_new	gstr:strMenu.gstr/1022	gstr:strMenu.gstr/1022
+ダンジョン	location	迷宫	v_new	gstr:strMenu.gstr/1024	gstr:strMenu.gstr/1024
+プロセッサ	equipment	处理器	v_new	gstr:strMenu.gstr/1045	gstr:strMenu.gstr/1045
+シンボルアタック	mechanic	遇敌攻击	v_new	gstr:strMenu.gstr/1168	gstr:strMenu.gstr/1168

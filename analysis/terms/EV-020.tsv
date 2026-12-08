@@ -1,0 +1,19 @@
+jp	sense	zh	status	v_stable_id	evidence
+ネプテューヌ	character	涅普迪努	shared	script:GAME.CPK!EVENT/SCRIPT/0413/main.CL3!main.DAT@0x61cd4#0	neptunia_glossary.json
+ノワール	character	诺瓦露	shared	script:GAME.CPK!EVENT/SCRIPT/0413/main.CL3!main.DAT@0x61b54#0	neptunia_glossary.json
+ブラン	character	布兰	shared	script:GAME.CPK!EVENT/SCRIPT/0413/main.CL3!main.DAT@0x61cd4#0	neptunia_glossary.json
+ベール	character	贝露	shared	script:GAME.CPK!EVENT/SCRIPT/0413/main.CL3!main.DAT@0x63594#0	neptunia_glossary.json
+コンパ	character	空帕	shared	script:GAME.CPK!EVENT/SCRIPT/0413/main.CL3!main.DAT@0x67e84#0	neptunia_glossary.json
+アイエフ	character	艾伊芙	shared	script:GAME.CPK!EVENT/SCRIPT/0413/main.CL3!main.DAT@0x67e24#0	neptunia_glossary.json
+イストワール	character	伊丝特瓦尔	shared	script:GAME.CPK!EVENT/SCRIPT/0413/main.CL3!main.DAT@0x61e74#0	neptunia_glossary.json
+マジェコンヌ	character	玛洁空奴	shared	script:GAME.CPK!EVENT/SCRIPT/0414/main.CL3!main.DAT@0x16bd0#0	neptunia_glossary.json
+ホワイトハート	transformed persona	白色之心	shared	script:GAME.CPK!EVENT/SCRIPT/0413/main.CL3!main.DAT@0x65094#0	neptunia_glossary.json
+プラネテューヌ	location	紫曜之都	shared	script:GAME.CPK!EVENT/SCRIPT/0413/main.CL3!main.DAT@0x62854#0	neptunia_glossary.json
+ルウィー	location	白露之滨	shared	script:GAME.CPK!EVENT/SCRIPT/0413/main.CL3!main.DAT@0x62ef4#0	neptunia_glossary.json
+リーンボックス	location	绿荫箱庭	shared	script:GAME.CPK!EVENT/SCRIPT/0413/main.CL3!main.DAT@0x62704#0	neptunia_glossary.json
+ネプギア	character	涅普姬雅	v_specific	script:GAME.CPK!EVENT/SCRIPT/0413/main.CL3!main.DAT@0x619f4#0	V script speaker & dialogue (mk2 sibling standard)
+プルルート	character	普露露特	v_specific	script:GAME.CPK!EVENT/SCRIPT/0413/main.CL3!main.DAT@0x62334#0	V script speaker & dialogue
+ピーシェ	character	碧雪	v_specific	script:GAME.CPK!EVENT/SCRIPT/0413/main.CL3!main.DAT@0x67e54#0	V script speaker & dialogue
+いーすん	character nickname (Histoire)	伊斯	v_specific	script:GAME.CPK!EVENT/SCRIPT/0413/main.CL3!main.DAT@0x62aa4#0	V script dialogue nickname for イストワール
+女神メモリー	key item	女神记忆	v_specific	script:GAME.CPK!EVENT/SCRIPT/0413/main.CL3!main.DAT@0x67044#0	V script dialogue
+マジェコン	character/mecha	玛洁空	v_specific	script:GAME.CPK!EVENT/SCRIPT/0414/main.CL3!main.DAT@0x17c40#0	V script speaker & dialogue

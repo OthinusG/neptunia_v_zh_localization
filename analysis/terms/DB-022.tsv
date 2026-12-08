@@ -1,0 +1,15 @@
+jp	sense	zh	status	v_stable_id	evidence
+ネプテューヌ	character	涅普迪努	shared	gbin:stCharaPlayer.gbin/r1/f4	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000001#0)
+プルルート	character	普露露特	v_new	gbin:stCharaPlayer.gbin/r2/f4	gbin:stCharaPlayer.gbin/r2/f4
+ノワール	character	诺瓦露	shared	gbin:stCharaPlayer.gbin/r3/f4	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000003#2)
+ブラン	character	布兰	shared	gbin:stCharaPlayer.gbin/r4/f4	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000004#3)
+ベール	character	贝露	shared	gbin:stCharaPlayer.gbin/r5/f4	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000002#1)
+ネプギア	character	涅普姬雅	v_new	gbin:stCharaPlayer.gbin/r6/f4	gbin:stCharaPlayer.gbin/r6/f4
+ピーシェ	character	碧榭	v_new	gbin:stCharaPlayer.gbin/r7/f4	gbin:stCharaPlayer.gbin/r7/f4
+ユニ	character	优妮	v_new	gbin:stCharaPlayer.gbin/r8/f4	gbin:stCharaPlayer.gbin/r8/f4
+ロム	character	罗姆	v_new	gbin:stCharaPlayer.gbin/r9/f4	gbin:stCharaPlayer.gbin/r9/f4
+ラム	character	拉姆	v_new	gbin:stCharaPlayer.gbin/r10/f4	gbin:stCharaPlayer.gbin/r10/f4
+プラネテューヌ	location	紫曜之都	shared	gbin:stCharaPlayer.gbin/r1/f340	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000001#1)
+リーンボックス	location	绿荫箱庭	shared	gbin:stCharaPlayer.gbin/r5/f340	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000002#2)
+パープルハート	transformed_persona	紫色之心	shared	gbin:stCharaPlayer.gbin/r1/f340	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000021#20)
+ゲイムギョウ界	setting	游戏业界	shared	gbin:stCharaPlayer.gbin/r6/f340	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_ITEM/00000161#161)

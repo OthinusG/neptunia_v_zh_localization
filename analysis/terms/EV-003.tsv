@@ -1,0 +1,6 @@
+jp	sense	zh	status	v_stable_id	evidence
+ネプテューヌ	character	涅普迪努	shared	script:GAME.CPK!EVENT/SCRIPT/0014/main.CL3!main.DAT@0x1b84c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000001#0)
+コンパ	character	空帕	shared	script:GAME.CPK!EVENT/SCRIPT/0014/main.CL3!main.DAT@0x1a7ec#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000005#4)
+アイエフ	character	艾伊芙	shared	script:GAME.CPK!EVENT/SCRIPT/0014/main.CL3!main.DAT@0x1a7ec#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000006#5)
+プラネテューヌ	location	紫曜之都	shared	script:GAME.CPK!EVENT/SCRIPT/0014/main.CL3!main.DAT@0x1ab3c#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_WORLD_INFO/00000001#0)
+ノワール	character	诺瓦露	shared	script:GAME.CPK!EVENT/SCRIPT/0017/main.CL3!main.DAT@0x850b8#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000003#2)

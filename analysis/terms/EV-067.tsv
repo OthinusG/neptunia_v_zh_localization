@@ -1,0 +1,12 @@
+jp	sense	zh	status	v_stable_id	evidence
+ネプテューヌ	character	涅普迪努	shared	script:GAME.CPK!EVENT/SCRIPT/9020/main.CL3!main.DAT@0x4cd58#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000001#0)
+ノワール	character	诺瓦露	shared	script:GAME.CPK!EVENT/SCRIPT/9022/main.CL3!main.DAT@0x469c0#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000003#2)
+ブラン	character	布兰	shared	script:GAME.CPK!EVENT/SCRIPT/9024/main.CL3!main.DAT@0x5deb0#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000004#3)
+イストワール	character	伊丝特瓦尔	shared	script:GAME.CPK!EVENT/SCRIPT/9020/main.CL3!main.DAT@0x4ced8#1	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000950#826)
+ブラックハート	transformed persona	黑色之心	shared	script:GAME.CPK!EVENT/SCRIPT/9022/main.CL3!main.DAT@0x46a50#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000053#52)
+プラネテューヌ	location	紫曜之都	shared	script:GAME.CPK!EVENT/SCRIPT/9021/main.CL3!main.DAT@0x5e1c0#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000001#1)
+ラステイション	location	黑土边域	shared	script:GAME.CPK!EVENT/SCRIPT/9022/main.CL3!main.DAT@0x46a50#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000003#3)
+ルウィー	location	白露之滨	shared	script:GAME.CPK!EVENT/SCRIPT/9024/main.CL3!main.DAT@0x5df40#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000004#4)
+リーンボックス	location	绿荫箱庭	shared	script:GAME.CPK!EVENT/SCRIPT/9021/main.CL3!main.DAT@0x5e3a0#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000002#2)
+女神化	mechanic	女神化	shared	script:GAME.CPK!EVENT/SCRIPT/9023/main.CL3!main.DAT@0x5e250#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_SKILL/00000041#41)
+スライヌ	monster	史莱犬	shared	script:GAME.CPK!EVENT/SCRIPT/9025/main.CL3!main.DAT@0x46994#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000701#700)

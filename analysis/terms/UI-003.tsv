@@ -1,0 +1,3 @@
+jp	sense	zh	status	v_stable_id	evidence
+ダンジョン	location	迷宫	v_new	gstr:strDungeon.gstr/5000	gstr:strDungeon.gstr/5000
+フラグポイント	mechanic	旗帜点	v_new	gstr:strDungeon.gstr/5008	gstr:strDungeon.gstr/5008

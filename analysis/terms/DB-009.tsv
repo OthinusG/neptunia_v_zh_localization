@@ -1,0 +1,15 @@
+jp	sense	zh	status	v_stable_id	evidence
+プラネテューヌ	nation	紫曜之都	shared	gbin:stAvtMsg.gbin/r229/f3	neptunia_glossary.json
+ルウィー	nation	白露之滨	shared	gbin:stAvtMsg.gbin/r230/f3	neptunia_glossary.json
+イストワール	character	伊丝特瓦尔	shared	gbin:stAvtMsg.gbin/r234/f3	neptunia_glossary.json
+ノワール	character	诺瓦露	shared	gbin:stAvtMsg.gbin/r239/f3	neptunia_glossary.json
+ブラン	character	布兰	shared	gbin:stAvtMsg.gbin/r241/f3	neptunia_glossary.json
+ベール	character	贝露	shared	gbin:stAvtMsg.gbin/r242/f3	neptunia_glossary.json
+ゲイムギョウ界	setting	游戏业界	shared	gbin:stAvtMsg.gbin/r256/f3	neptunia_glossary.json
+プルルート	character	普露露特	v_new	gbin:stAvtMsg.gbin/r228/f3	gbin:stArea.gbin/r1/f19
+エディン	nation	伊甸	v_new	gbin:stAvtMsg.gbin/r235/f3	gbin:stArea.gbin/r5/f18
+イエローハート	transformed_persona	黄色之心	v_new	gbin:stAvtMsg.gbin/r245/f3	gbin:stAvtMsg.gbin/r24/f3
+七賢人	organization	七贤人	v_new	gbin:stAvtMsg.gbin/r253/f3	gbin:stAvtMsg.gbin/r40/f4
+見聞者	mechanic	见闻者	v_new	gbin:stAvtMsg.gbin/r210/f5	gbin:stAvtMsg.gbin/r210/f5
+リリィランク	mechanic	百合度	v_new	gbin:stAvtMsg.gbin/r211/f3	gbin:stAvtMsg.gbin/r211/f3
+デンゲキコ	character	电击子	v_new	gbin:stAvtMsg.gbin/r248/f3	gbin:stAvtMsg.gbin/r248/f3

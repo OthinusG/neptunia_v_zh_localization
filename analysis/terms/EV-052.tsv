@@ -1,0 +1,16 @@
+jp	sense	zh	status	v_stable_id	evidence
+ネプテューヌ	character	涅普迪努	shared	script:GAME.CPK!EVENT/SCRIPT/4115/main.CL3!main.DAT@0x156440#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000001#0)
+ノワール	character	诺瓦露	shared	script:GAME.CPK!EVENT/SCRIPT/4115/main.CL3!main.DAT@0x156410#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000003#2)
+マジェコンヌ	character	玛洁空奴	shared	script:GAME.CPK!EVENT/SCRIPT/4115/main.CL3!main.DAT@0x1566b0#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000611#610)
+ブラックハート	transformed persona	黑色之心	shared	script:GAME.CPK!EVENT/SCRIPT/4115/main.CL3!main.DAT@0x15b910#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000053#52)
+プラネテューヌ	location	紫曜之都	shared	script:GAME.CPK!EVENT/SCRIPT/4115/main.CL3!main.DAT@0x157f40#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000001#1)
+ルウィー	location	白露之滨	shared	script:GAME.CPK!EVENT/SCRIPT/4222/main.CL3!main.DAT@0x190d0#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000004#4)
+ブラン	character	布兰	shared	script:GAME.CPK!EVENT/SCRIPT/4222/main.CL3!main.DAT@0x19400#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000004#3)
+プルルート	character	普露露特	v_new	script:GAME.CPK!EVENT/SCRIPT/4115/main.CL3!main.DAT@0x154b80#0	V script speaker & dialogue
+アイリスハート	transformed persona	虹膜之心	v_new	script:GAME.CPK!EVENT/SCRIPT/4115/main.CL3!main.DAT@0x1581a0#0	V script speaker & dialogue (DB-010/DB-026 standard)
+ワレチュー	character	瓦雷鼠	v_new	script:GAME.CPK!EVENT/SCRIPT/4115/main.CL3!main.DAT@0x154b50#0	V script speaker & dialogue (DB-052 standard)
+マジェコン	character	马杰空	v_new	script:GAME.CPK!EVENT/SCRIPT/4222/main.CL3!main.DAT@0x184a0#0	V script speaker & dialogue (Seven Sages member)
+七賢人	organization	七贤人	v_new	script:GAME.CPK!EVENT/SCRIPT/4222/main.CL3!main.DAT@0x18300#0	V script dialogue (DB-007~DB-015 standard)
+女神メモリー	item/concept	女神记忆	v_new	script:GAME.CPK!EVENT/SCRIPT/4115/main.CL3!main.DAT@0x1585d0#0	V script dialogue
+ねぷちゃん	character nickname (Neptune)	小涅普	v_new	script:GAME.CPK!EVENT/SCRIPT/4115/main.CL3!main.DAT@0x155690#0	V script dialogue nickname for ネプテューヌ
+ぷるるん	character nickname (Pururut)	普露露	v_new	script:GAME.CPK!EVENT/SCRIPT/4115/main.CL3!main.DAT@0x157880#0	V script dialogue nickname for プルルート

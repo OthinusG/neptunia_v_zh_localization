@@ -1,0 +1,23 @@
+jp	sense	zh	status	v_stable_id	evidence
+イストワール	character	伊丝特瓦尔	shared	script:GAME.CPK!EVENT/SCRIPT/1018/main.CL3!main.DAT@0xa7554#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000950#826)
+ネプテューヌ	character	涅普迪努	shared	script:GAME.CPK!EVENT/SCRIPT/1018/main.CL3!main.DAT@0xa5da4#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000001#0)
+ノワール	character	诺瓦露	shared	script:GAME.CPK!EVENT/SCRIPT/1018/main.CL3!main.DAT@0xa6c44#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000003#2)
+ブラン	character	布兰	shared	script:GAME.CPK!EVENT/SCRIPT/1018/main.CL3!main.DAT@0xa6a44#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000004#3)
+ベール	character	贝露	shared	script:GAME.CPK!EVENT/SCRIPT/1018/main.CL3!main.DAT@0xa62f4#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_CHARA/00000002#1)
+ブラックハート	transformed persona	黑色之心	shared	script:GAME.CPK!EVENT/SCRIPT/1021/main.CL3!main.DAT@0x160c0#0	neptunia_glossary.json
+ホワイトハート	transformed persona	白色之心	shared	script:GAME.CPK!EVENT/SCRIPT/1021/main.CL3!main.DAT@0x16060#0	neptunia_glossary.json
+グリーンハート	transformed persona	绿色之心	shared	script:GAME.CPK!EVENT/SCRIPT/1021/main.CL3!main.DAT@0x16090#0	neptunia_glossary.json
+アイエフ	character	艾伊芙	shared	script:GAME.CPK!EVENT/SCRIPT/1018/main.CL3!main.DAT@0xa6324#0	neptunia_glossary.json
+コンパ	character	空帕	shared	script:GAME.CPK!EVENT/SCRIPT/1018/main.CL3!main.DAT@0xa6354#0	neptunia_glossary.json
+プラネテューヌ	location	紫曜之都	shared	script:GAME.CPK!EVENT/SCRIPT/1019/main.CL3!main.DAT@0x185b0#0	neptunia_glossary.json (base:data/text/ja/main.DAT/TEXT_NAME_TOWN/00000001#1)
+シェア	mechanic	信仰份额	shared	script:GAME.CPK!EVENT/SCRIPT/1018/main.CL3!main.DAT@0xa8204#0	neptunia_glossary.json
+プルルート	character	普露露特	v_specific	script:GAME.CPK!EVENT/SCRIPT/1018/main.CL3!main.DAT@0xa5fd4#0	V script speaker & dialogue
+アイリスハート	transformed persona	虹色之心	v_specific	script:GAME.CPK!EVENT/SCRIPT/1020/main.CL3!main.DAT@0x173c0#0	V script speaker (Plutia transformed)
+いーすん	character nickname (Histoire)	伊斯	v_specific	script:GAME.CPK!EVENT/SCRIPT/1018/main.CL3!main.DAT@0xa7524#0	V script dialogue nickname for イストワール
+ネプギア	character	涅普姬雅	v_specific	script:GAME.CPK!EVENT/SCRIPT/1018/main.CL3!main.DAT@0xa5e24#0	V script speaker & dialogue (mk2 sibling standard)
+ピーシェ	character	碧榭	v_specific	script:GAME.CPK!EVENT/SCRIPT/1018/main.CL3!main.DAT@0xa6174#0	V script speaker & dialogue
+ユニ	character	优妮	v_specific	script:GAME.CPK!EVENT/SCRIPT/1019/main.CL3!main.DAT@0x17520#0	V script speaker & dialogue (mk2 sibling standard)
+ラム	character	拉姆	v_specific	script:GAME.CPK!EVENT/SCRIPT/1019/main.CL3!main.DAT@0x17550#0	V script speaker & dialogue (mk2 sibling standard)
+ロム	character	萝姆	v_specific	script:GAME.CPK!EVENT/SCRIPT/1019/main.CL3!main.DAT@0x17640#0	V script speaker & dialogue (mk2 sibling standard)
+レイ	character	蕾伊	v_specific	script:GAME.CPK!EVENT/SCRIPT/1018/main.CL3!main.DAT@0xa6894#0	V script speaker & dialogue
+候補生	title/role	候补生	v_specific	script:GAME.CPK!EVENT/SCRIPT/1019/main.CL3!main.DAT@0x18670#0	V script dialogue (short for 女神候補生)

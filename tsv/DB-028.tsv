@@ -1,0 +1,211 @@
+stable_id	zh
+gbin:stHelp.gbin/r0/f0	－
+gbin:stHelp.gbin/r1/f0	战斗的基本操作
+gbin:stHelp.gbin/r1/f4	"战斗采用回合制，轮到我方回合时即可行动。
+轮到我方回合时，可用左摇杆移动我方角色，
+当攻击范围内存在敌人时，按下○键即可进行攻击。"
+gbin:stHelp.gbin/r1/f6	若已设置技能组合，在按下○键后还可继续发动连击。
+gbin:stHelp.gbin/r1/f8	"各按键的特点为：△键技能侧重连击数，□键技能侧重威力，
+○键技能则更容易削减防御值。"
+gbin:stHelp.gbin/r2/f0	关于SP技能
+gbin:stHelp.gbin/r2/f4	"战斗中按下△键即可打开技能菜单。
+SP技能可通过消耗SP来释放强力技能。"
+gbin:stHelp.gbin/r2/f6	"此外，即使在选择攻击目标时也能用左摇杆自由操作角色，
+因此与目标距离较远时，请操作角色
+靠近敌人。"
+gbin:stHelp.gbin/r3/f0	什么是EX驱动
+gbin:stHelp.gbin/r3/f4	"EX驱动槽的用途，
+除了EX终结技之外，还可用于女神的必杀技『EX驱动』。"
+gbin:stHelp.gbin/r3/f6	"EX驱动与EX终结技不同，
+需要消耗积攒的EX驱动槽来发动。"
+gbin:stHelp.gbin/r3/f8	"当EX驱动槽积攒到一定程度后，
+请在战斗菜单中按□键打开菜单并使用。"
+gbin:stHelp.gbin/r3/f10	"现在刚成为女神不久还不够成熟，尚未习得EX驱动，
+但相信在不久的将来，获得更强力量时一定能够习得EX驱动。"
+gbin:stHelp.gbin/r4/f0	什么是EX终结技
+gbin:stHelp.gbin/r4/f4	"觉醒为女神后，获得了新的力量，
+可以使用『EX驱动槽』与『EX终结技』了。"
+gbin:stHelp.gbin/r4/f6	"根据EX驱动槽的积攒等级，
+可在连击结束时进一步发动EX终结技作为追击。"
+gbin:stHelp.gbin/r4/f8	"EX终结技设有等级要求。
+当EX驱动槽的积攒等级达到或超过该等级时，
+连击最后便会显示选择EX终结技的指令。"
+gbin:stHelp.gbin/r4/f10	"此外，若在搭档编组中将角色设为后卫，只要百合度等级
+达到一定数值以上，前卫角色就能使用后卫角色持有的援护用EX终结技。
+这称为支援终结技。"
+gbin:stHelp.gbin/r4/f12	"此外，EX驱动槽会在攻击敌人或
+受到敌人攻击时积攒。
+想快速攒满槽时，推荐使用连击数高的猛攻系技能。"
+gbin:stHelp.gbin/r5/f0	什么是破防
+gbin:stHelp.gbin/r5/f4	攻击不仅会对敌人的HP造成伤害，也会对防御值（GP）造成伤害。
+gbin:stHelp.gbin/r5/f6	"对防御值造成伤害并将其削减至0后，敌人就会进入破防状态，
+在此期间敌人受到的伤害将会增加。
+今后若遇到防御力较高的敌人，不妨尝试使用破防。"
+gbin:stHelp.gbin/r6/f0	什么是逃跑
+gbin:stHelp.gbin/r6/f4	"在靠近战斗场地边缘的状态下，选择战斗指令中的「逃跑」
+即可逃离战斗。
+不过在特定战斗中无法逃跑，敬请注意。"
+gbin:stHelp.gbin/r7/f0	什么是女神化
+gbin:stHelp.gbin/r7/f4	"涅普迪努等女神，
+可通过消耗最大SP的20%来变身为女神。"
+gbin:stHelp.gbin/r7/f6	"女神化后会装备处理器单元，在原有属性基础上
+叠加处理器单元的属性，使各项能力大幅提升。"
+gbin:stHelp.gbin/r8/f0	什么是污染
+gbin:stHelp.gbin/r8/f4	部分怪物在战斗中会受到Bug污染而变得凶暴。
+gbin:stHelp.gbin/r8/f6	"被污染的怪物比污染前要强大得多，请务必小心。
+此外，只要场上存在1只被污染的怪物，
+其他怪物的污染率就会上升，敬请注意。"
+gbin:stHelp.gbin/r9/f0	什么是状态异常
+gbin:stHelp.gbin/r9/f4	状态异常共有上述5种。
+gbin:stHelp.gbin/r9/f6	"中毒状态：因中毒而每回合自动减少HP。
+麻痹状态：身体麻痹，该回合会自动结束。"
+gbin:stHelp.gbin/r9/f8	"封技状态：无法使用SP技能的状态。
+病毒状态：女神化时若陷入病毒状态，女神化会被强制解除。
+　　　　　此外，人类状态下陷入此状态时，将无法进行女神化。"
+gbin:stHelp.gbin/r9/f10	"再生状态：最多在8回合内，每回合自动微量恢复HP。
+这些状态异常可通过恢复道具或恢复技能来治愈。"
+gbin:stHelp.gbin/r10/f0	无法使用道具或技能
+gbin:stHelp.gbin/r10/f4	"在Boss战等特殊战斗中，
+无法使用「道具」或「技能」的情况有两种。"
+gbin:stHelp.gbin/r10/f6	"第一种是该场战斗从头到尾都禁止
+使用「道具」或「技能」的情况。"
+gbin:stHelp.gbin/r10/f8	"第二种是存在「干扰荚」等只要在场
+就会封印「技能」或「道具」使用的敌人。"
+gbin:stHelp.gbin/r10/f10	"若是由「干扰荚」等敌人封印的，
+只要击败该敌人即可重新使用「技能」或「道具」。"
+gbin:stHelp.gbin/r11/f0	什么是迷宫
+gbin:stHelp.gbin/r11/f4	"迷宫中有宝箱、存档点和采集点等。
+在迷宫中只能在存档点进行存档，敬请注意。"
+gbin:stHelp.gbin/r11/f6	"靠近如图所示的标记就会触发事件。
+迷宫中的事件有时会触发战斗，敬请注意。"
+gbin:stHelp.gbin/r12/f0	什么是迷宫动作
+gbin:stHelp.gbin/r12/f4	"在迷宫中可以进行象征攻击、跳跃、宝物搜寻等
+迷宫动作。"
+gbin:stHelp.gbin/r12/f6	"按下○键可进行象征攻击。
+用象征攻击击中迷宫内徘徊的怪物，
+即可发动先制攻击。"
+gbin:stHelp.gbin/r12/f8	"按下×键可以进行跳跃，
+能够爬上或跳下台阶等高低差。"
+gbin:stHelp.gbin/r12/f10	"按下□键可进行宝物搜寻，
+能够发现隐藏在迷宫内的道具。"
+gbin:stHelp.gbin/r13/f0	什么是遇敌
+gbin:stHelp.gbin/r13/f4	"对敌人使用象征攻击可以发动先制攻击，
+但如果从背后被敌人接触则会变为偷袭，
+战斗将从敌人的先制攻击开始。"
+gbin:stHelp.gbin/r13/f6	"此外，在象征攻击过程中被怪物接触，
+或挥空时被接触也会变为偷袭，敬请注意。"
+gbin:stHelp.gbin/r14/f0	什么是危险种
+gbin:stHelp.gbin/r14/f4	以下是关于栖息在游戏业界的怪物的注意事项。
+gbin:stHelp.gbin/r14/f6	"游戏业界中存在着「危险种」「上位危险种」「禁止接触种」等
+特殊怪物。"
+gbin:stHelp.gbin/r14/f8	"这些怪物属于非主动攻击型怪物，
+哪些是危险怪物请通过小地图进行确认。"
+gbin:stHelp.gbin/r15/f0	什么是见闻系统
+gbin:stHelp.gbin/r15/f4	"所谓见闻系统，就是派遣见闻者前往各地区的迷宫，
+根据“相信”还是“不相信”他们带回的情报，
+来获得道具或扩展世界的系统。"
+gbin:stHelp.gbin/r15/f6	"见闻系统可在普露露特的房间或女神酒店等据点，
+以及菜单中的「见闻者」里进行操作。"
+gbin:stHelp.gbin/r15/f8	"首先选择要派遣的见闻者，接着选择支付的报酬。
+支付给见闻者的报酬越高，见闻者带回的情报和道具就越好。"
+gbin:stHelp.gbin/r15/f10	"对于见闻者带回的情报，可以选择“相信”或“不相信”。
+选择相信有时会带来好结果，有时也会带来坏结果，
+请慎重选择。"
+gbin:stHelp.gbin/r16/f0	什么是见闻者
+gbin:stHelp.gbin/r16/f4	"见闻者拥有「体力」「判断力」「观察力」「行动力」「运气」
+5项属性，属性越高，带回来的道具和情报
+就越好。"
+gbin:stHelp.gbin/r16/f6	"派遣到迷宫的见闻者如果发现了其他见闻者，
+还能增加同伴数量。"
+gbin:stHelp.gbin/r16/f8	"此外，按□键可设为「自动派遣」。
+在此状态下，见闻者休息结束后只要进入见闻菜单，
+无需重新设置即可自动探索同一迷宫。"
+gbin:stHelp.gbin/r17/f0	什么是百合系统
+gbin:stHelp.gbin/r17/f4	"所谓百合系统，就是将同一栏位内的前卫与后卫组合起来，
+构成搭档的系统。"
+gbin:stHelp.gbin/r17/f6	"前卫与后卫的百合度等级越高，前卫能享受到的后卫支援效果加成
+就越多，搭档技能与阵型技能的威力也会
+随之提升。"
+gbin:stHelp.gbin/r17/f8	"百合度等级表示前卫与后卫角色之间的亲密程度，
+通过一同战斗即可积攒点数并提升等级。"
+gbin:stHelp.gbin/r18/f0	什么是任务
+gbin:stHelp.gbin/r18/f4	"任务可以在城镇的公会中接取。
+满足所接任务的达成条件并回公会报告，即可获得报酬。"
+gbin:stHelp.gbin/r18/f6	以下是任务相关图标的一览。
+gbin:stHelp.gbin/r18/f8	"除此之外，推进剧情所必需的任务
+标题中一定会带有【】。看到的话就接取吧。"
+gbin:stHelp.gbin/r19/f0	什么是任务等级
+gbin:stHelp.gbin/r19/f4	"任务设有任务等级。
+任务等级可通过完成「晋升考试」来提升，
+提升后就能接取新的任务。"
+gbin:stHelp.gbin/r19/f6	"另外，提升任务等级的任务标题都会叫作「晋升考试」。
+虽然个个都是严苛的委托，但请努力通关吧。"
+gbin:stHelp.gbin/r20/f0	什么是道具开发
+gbin:stHelp.gbin/r20/f4	"在道具开发中，可以利用在迷宫采集或从怪物身上获得的素材，
+制作装备品和恢复道具等。"
+gbin:stHelp.gbin/r21/f0	什么是企划书
+gbin:stHelp.gbin/r21/f4	"获得企划书后，
+对应的道具就会被列入可开发道具列表中。
+企划书可在迷宫内或作为任务报酬获得。"
+gbin:stHelp.gbin/r22/f0	什么是光盘
+gbin:stHelp.gbin/r22/f4	"将创意芯片（能力）刻录进空白光盘中，
+即可制作出原创的装备品。"
+gbin:stHelp.gbin/r22/f6	"根据放入空白光盘的创意芯片组合不同，
+还可能获得「神作认证」，从而得到额外的附加能力。"
+gbin:stHelp.gbin/r23/f0	光盘的获取方法
+gbin:stHelp.gbin/r23/f4	"击败禁止接触种可获得大勋章，
+将其交给位于紫曜之都的「神秘男子」，即可兑换为空白光盘。"
+gbin:stHelp.gbin/r23/f6	此外，创意芯片可通过击败上位危险种来获得。
+gbin:stHelp.gbin/r24/f0	什么是据点
+gbin:stHelp.gbin/r24/f4	"所谓据点，是指作为住处的紫曜之都教会或住宿设施（女神酒店）。
+内部设有「电视」「录像」「相册」「音频」等功能。"
+gbin:stHelp.gbin/r24/f6	"在「电视」中可以收看正在人气热播的节目——涅普新闻台。
+在「录像」中可以再次观看过去看过的事件。"
+gbin:stHelp.gbin/r24/f8	"在「相册」中可以浏览看过的事件CG。
+在「音频」中可以收听游戏内的BGM。"
+gbin:stHelp.gbin/r25/f0	什么是角色挑战
+gbin:stHelp.gbin/r25/f4	"为每位角色达成各种条件后，
+即可获得额外的属性加成或语音。
+达成条件时，画面右上角会实时显示提示信息。"
+gbin:stHelp.gbin/r26/f0	什么是斗技场
+gbin:stHelp.gbin/r26/f4	"在斗技场中，可以与迷宫里遇不到的强力怪物
+进行战斗。"
+gbin:stHelp.gbin/r26/f6	"在斗技场进行的战斗即使战败，也不会游戏结束，
+也不会有扣钱之类的惩罚。"
+gbin:stHelp.gbin/r26/f8	而且只要获胜，就能获得稀有道具和巨额报酬。
+gbin:stHelp.gbin/r27/f0	什么是Flag系统
+gbin:stHelp.gbin/r27/f4	迷宫中设有「Flag点」。
+gbin:stHelp.gbin/r27/f6	"通过「立起」或「折断」Flag，
+派遣到该迷宫的见闻者带回来的情报将会发生变化。"
+gbin:stHelp.gbin/r28/f0	什么是服装画布
+gbin:stHelp.gbin/r28/f4	女神处理器单元的核心处理器可以更改设计图案。
+gbin:stHelp.gbin/r28/f6	"更改设计时，需读取“XMB”（跨界导航菜单）中『照片』栏里的
+照片文件，并选择想要使用的范围。　※“XMB”为
+索尼公司及索尼电脑娱乐公司的商标。"
+gbin:stHelp.gbin/r28/f8	"设计模板请从
+官方网站下载后使用。"
+gbin:stHelp.gbin/r29/f0	什么是连击设置
+gbin:stHelp.gbin/r29/f4	"连击技能的设置可在菜单的连击技能页面进行。
+连击技能设有CP（消耗点数），
+可在角色所拥有的CP范围内将其设置到各个槽位中。"
+gbin:stHelp.gbin/r30/f0	什么是连携攻击
+gbin:stHelp.gbin/r30/f4	"所谓连携攻击，是指多名角色协力释放的EX驱动。
+发动连携攻击时，会根据参与人数消耗相应的EX驱动槽。"
+gbin:stHelp.gbin/r30/f6	"此外，连携攻击分为
+「搭档技能」和「阵型技能」两种。"
+gbin:stHelp.gbin/r30/f8	"所谓搭档技能，是指组成搭档的角色之间进行的连携攻击。
+组成搭档的角色双方必须同处于「人类状态」或「女神状态」
+才能使用，敬请注意。"
+gbin:stHelp.gbin/r30/f10	"所谓阵型技能，是指参与战斗的角色之间进行的
+连携攻击。与搭档技能相同，参与连携攻击的所有角色
+都必须处于「人类状态」或「女神状态」才能使用。"
+gbin:stHelp.gbin/r31/f0	城镇中的基本操作
+gbin:stHelp.gbin/r31/f4	这里是由女神紫色之心——也就是涅普迪努所治理的城市，紫曜之都。
+gbin:stHelp.gbin/r31/f6	"城镇中除了商店、据点（教会）等设施外，还有居民们。
+用光标选择设施图标或居民，
+即可进入该设施或查看对话。"
+gbin:stHelp.gbin/r31/f8	"此外，城镇内发生事件时，如图所示，
+设施图标或居民身上会显示事件图标作为标记。"
+gbin:stHelp.gbin/r31/f10	"最后要说明的是，在迷宫内或战斗中按下SELECT键，
+即可调出快速帮助，
+如果有在意或不明白的地方，请随时善加利用。"

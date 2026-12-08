@@ -1,0 +1,352 @@
+stable_id	zh
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x394e8#0	问题#n啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊#n伊伊伊伊伊伊伊伊伊伊伊伊伊伊伊
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x3955c#0	选择A　中奖
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x395b8#0	选择B　没中
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x39614#0	选择C　没中
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x3bf38#0	要购买这次的商品吗？
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x3bf80#1	是
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x3bfd4#1	否
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x46828#0	Neptune Station！
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x46858#0	"大家好。
+Neptune Station这次也准时开始了。"
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x46888#0	"担任主持的是大家熟悉的
+我贝露，以及……"
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x468b8#0	"你、你好！我是涅普姬雅。
+那个，就是……请、请多多关照！"
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x468e8#0	"不用那么紧张也没关系的哦。
+身为姐姐的我，
+会好好帮衬你的。"
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x46918#0	"是、是的。拜托您了……不对，
+所以我姐姐并不是贝露小姐……"
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x46948#0	刚才那句，好好地播出了吧！？
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x46978#0	"涅普姬雅承认我是姐姐的，
+历史性瞬间！
+请大家务必永久保存下来哦！"
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x469a8#0	"哇，骗人的吧？已经播出去了吗！？
+怎么这样—！"
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x469d8#0	"就这样由感情要好的姐妹
+为大家献上的，
+本次的Neptune Station。"
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x46a08#0	"那么事不宜迟，
+我们进入那个环节吧。"
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x46a38#0	"呜呜，完全被贝露小姐的节奏
+给带偏了……"
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x46a68#0	"好啦好啦，快点把环节标题
+念出来吧。"
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x46a98#0	"我、我知道了啦。
+那个，接下来是评测环节！"
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x46ac8#0	"是的。这是让深度游玩玩家
+欲罢不能的环节。
+那么下面公布结果。"
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x46bd4#2	"算、算了……
+反正成绩这么差，干脆差到这个程度，
+反而更有味道不是吗……"
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x470f8#0	"呵呵，涅普姬雅也终于
+冷静下来了呢。"
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x47128#0	"是、是的。真不好意思，
+给您添麻烦了……"
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x47158#0	"不过话说回来，我总觉得正是因为贝露小姐，
+我才变得更手忙脚乱的……"
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x47188#0	"只是，遗憾的是，结束的时间
+已经快到了呢。"
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x471b8#0	"诶？已经过去
+这么久了吗？
+呜呜，本来还想好好主持的……"
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x471e8#0	"好啦好啦，新闻节目的主持人
+也依然是我们两个人，
+到时候再挽回局面就好了。"
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x47218#0	"说、说得也是。
+下次一定要好好胜任主持人的工作！"
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x47248#0	"真是可靠呢。
+那么各位，今天就到这里了。"
+script:GAME.CPK!EVENT/SCRIPT/0599/main.CL3!main.DAT@0x47278#0	"感谢大家的收看……
+啊呜呜，到最后都没能好好说出口……"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x2f93c#0	"那么……
+我想着先开个检讨会，
+所以把大家召集过来了，可是……"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x2faac#0	呜嘿，呜嘿嘿……啊哈哈哈哈……
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x2fb2c#0	"好像有大约一名成员，
+完全没法顾及这边呢啾。"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x2fccc#0	"……老夫要是真被痛扁一顿的话，
+也会变成这副模样吗……"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x3000c#0	"真伤脑筋呢。小Copy严重损毁，
+小玛洁也在故障中。
+小阿布又叫不动……"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x3008c#0	这样下去，根本没法开会嘛。
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x301fc#0	"人妖的作战计划漏洞百出，
+这才是全部的原因啾。"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x302fc#0	"嗯—，被你这么一说也没办法嘛。
+明明是个一石三鸟的绝妙点子……"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x3037c#0	"一边给各国造成巨大打击，
+一边从紫曜之都劫持人质，
+要是再顺利点的话……"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x304ec#0	"别说一石三鸟了，
+简直成了追三兔而一兔不得的
+局面啊。"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x3068c#0	"哪怕只是把绑架这件事
+办成也好啊。
+没想到居然连一个人都没能带回来……"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x3084c#0	啊哈哈哈……嘿、嘿嘿……
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x308cc#0	"要把像天使一样可爱的孩子弄哭，
+人家可做不到啾！"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x30a8c#0	"对、对不起！
+我太笨手笨脚了，那个……"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x30cfc#0	"……我说，蕾伊酱。
+你是不是有什么事瞒着我们呀？"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x30f0c#0	"噫！？您、您说什么呢！？
+瞒着大家什么的，怎么可能，绝对、完全没有！"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x30fbc#0	这举止也太可疑了吧。
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x310bc#0	"是吗啾？
+这家伙平时不就是这副德行吗啾。"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x311ac#0	"对对对对呀！
+我平时就是这这这副德行的！"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x3137c#0	嗯—，真令人在意呀。你果然……
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x3159c#0	哗啦！
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x3174c#0	诶？阿、阿布妮丝小姐！？
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x3184c#0	啾—……吵闹的家伙来了啾。
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x3194c#0	"我都听到了哦……
+你们几个，就是绑架犯吧！？"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x31b6c#0	哎呀讨厌，被发现了吗—
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x31cdc#0	不是那个，这件事其实是有隐情的……
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x31d5c#0	"什么隐情不隐情的少废话！
+被绑架的孩子们在哪里！？
+到底把他们关在哪里了！？"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x31e5c#0	"倒也没有关起来……
+不过这事儿可有点没法回答呢。"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x31edc#0	"你们要是不说的话，
+我就把这件事向世人公开哦！
+到时候七贤人就……"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x3204c#0	"随便你啾。反正我们在世人眼里
+早就已经是邪恶组织了啾。"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x3228c#0	"真到那时候只要操控舆论不就好了嘛。
+虽然嫌麻烦，不太想这么做就是了。"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x3244c#0	唔唔唔……既然这样，就用武力解决！
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x324fc#0	"算了吧算了吧。
+凭你这家伙怎么可能赢过我们。"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x3269c#0	要是跟大婶打的话说不定还势均力敌呢啾。
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x3288c#0	"我、我吗？
+不行的啦，同伴之间怎么能动粗呢……"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x32a0c#0	你们这群家伙，早就不是什么同伴了！
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x32a3c#0	"够了！孩子们，
+我绝对会把他们救出来的！"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x32a6c#0	请、请等一下！阿布妮丝小姐！
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x32a9c#0	干嘛！？还想找什么借口吗！？
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x32acc#0	"也、也不是什么借口……
+因为我一直都把阿布妮丝小姐
+当成同伴啊……"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x32afc#0	"想怎么想随你的便！
+笨蛋—！"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x32c8c#0	阿布妮丝小姐……
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x32dbc#0	"哎呀呀，终于肯出去了吗。
+大声嚷嚷的，吵得老夫耳朵嗡嗡响。"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x32f2c#0	那个，放着不管没关系吗啾？
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x330cc#0	"没关系吧？虽然这么说不太好听，
+但我也不觉得小阿布能做得了什么。"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x3323c#0	伊嘻，呜嘿嘿嘿嘿……
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x333dc#0	"那么，今天就先散会吧。
+至少在小玛洁修好之前，
+就不搞什么特别行动了。"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x3354c#0	好、好的……
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x335cc#0	"嗯。那老夫就去好好照顾
+女儿们了吧。"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x3373c#0	"人家偶尔也想悠闲地度过一天啾。
+人妖打算怎么办啾？"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x3392c#0	我的话，我想想……
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x33aec#0	"诶？怎、怎么了？
+为什么一直盯着我看啊？"
+script:GAME.CPK!EVENT/SCRIPT/0601/main.CL3!main.DAT@0x33c1c#0	"呼呼，没什么。我嘛，
+要不要去私下调查点什么呢……"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1a2d8#0	"咳咳，今天把大家召集过来
+不为别的！"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1a358#0	不为别的~！
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1a4a8#0	嘛，我就算不被叫也会过来的就是了……
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1a5f8#0	"真是的，别突然把人叫过来啊。
+我这边工作可是忙得很呢。"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1a748#0	"……这种话从动不动就跑来玩的人嘴里说出来，
+可是一点说服力都没有呢。"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1a898#0	"那、那个啊。其实前几天，
+那边世界的伊斯小姐联系了我们……"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1ac28#0	"涅普迪努小姐，涅普姬雅小姐。
+你们那边的情况怎么样？"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1ac58#0	"嗯，虽然发生了不少事，但现在算是非常和平吧—。
+七贤人从那以后也老实多了。"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1ac88#0	"照顾孩子也
+不像以前那么费工夫了。"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1ae28#0	"小IF变得超级乖了哦~。
+说什么都会听的~"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1afc8#0	……那真是一起令人讨厌的事件呢。
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1b148#0	"从那以后，只有对普露露特小姐，
+她会改口叫普露露特大人了呢……"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1b178#0	这样啊。看来已经稳定下来很多了呢……
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1b1a8#0	"既然如此，两位。
+为了回到这边世界所需的信仰份额收集，
+差不多该认真起来了吧？"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1b1d8#0	"诶？我、我才没有偷懒哦？
+讨厌啦，伊斯真是的—"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1b208#0	你们那边的状况，不太妙吗？
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1b238#0	"是的。看来市民团体
+把没有女神坐镇的紫曜之都
+当成了第一目标……"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1b268#0	"虽然其他国家的女神们
+一直轮流过来帮忙，
+但局势正在逐渐变得严峻。"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1b298#0	"我才不是为了你们
+才这么做的呢！"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1b2c8#0	"只是紫曜之都沦陷的话
+也会影响到我的国家……仅此而已！"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1b2f8#0	啊，现在是诺瓦露过来帮忙呢。
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1b448#0	"那边世界的诺瓦露酱，
+跟这边简直一模一样呢~"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1b478#0	"这样啊—。有诺瓦露在也很辛苦啊—。
+连人气第一的诺瓦露小姐都这样啊，原来如此。"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1b618#0	……姐姐，你还在记仇吗？
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1b648#0	"……你再摆出那种态度的话，我就把紫曜之都的国民，
+全都变成我的信徒哦？"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1b678#0	"不、不行哦！要是那样做的话，
+她们两位就回不来了！"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1b6a8#0	"事情就是这样，
+所以拜托你们两位了。
+普露露特小姐，也请帮帮她们吧。"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1b848#0	嗯~……
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1bc08#0	……就是发生了这么一件事。
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1bd68#0	哼—。所以呢？
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1bd98#0	"哇，好冷淡的反应。
+真是的，不用我全部说完你们也懂吧？"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1bee8#0	"那个，虽然觉得有点厚脸皮，
+但大家能不能也来帮帮我们呢……"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1c038#0	"……这已经不是厚脸皮的程度了吧。
+竟然让别国的女神来帮忙收集信仰份额。"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1c188#0	"就是说啊。
+话说回来，为什么这个国家明明有三位女神，
+在信仰份额争夺战里却一路垫底啊。"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1c2d8#0	"那、那是因为那个啦。
+那个……照顾孩子太忙了嘛！"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1c428#0	涅普子你只是在跟碧雪玩而已吧。
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1c578#0	"不对哦！
+是小碧在陪涅普迪努玩哦！"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1c6c8#0	"姐姐大人总是只陪着小碧，
+都不怎么陪我玩呢呜—……"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1c818#0	……连小孩子都这么说你了。
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1c968#0	"算了，涅普迪努暂且不论，
+你们两个又在干嘛呀？"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1cab8#0	我、我忙着照顾姐姐……
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1cc08#0	我也忙着照顾小涅普~
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1cda8#0	"诶？等等，你们两个居然异口同声……
+这种联合阵线我可没料到啊？"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1cf48#0	"嗯—，我倒是不介意
+帮你们这个忙啦……"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1cfc8#0	"真的吗！？贝露人真好！
+果然温柔和胸部的大小是成正比的呢。"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1d198#0	你这家伙刚才那句话是什么意思？
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1d348#0	"不过，越是帮忙，
+涅普姬雅回到原本世界的日子
+不就越近了吗？"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1d4f8#0	啊。那是……
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1d5a8#0	"这么一想，实在有点提不起劲呢。
+但话虽如此，要是拒绝的话，
+涅普姬雅又会很困扰……"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1d6f8#0	当然，到时候涅普迪努也会回去吧……
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1d848#0	嗯，嘛。本来就是为了这个才攒信仰份额的……
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1da38#0	这样啊……
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1de18#0	"呐大家~。别这么说嘛，
+帮帮小涅普吧~"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1df68#0	普露露……？
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1e0b8#0	"……不过，你真的没关系吗？
+她们两个离开之后，
+最寂寞的不就是你吗？"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1e208#0	虽然会寂寞~……但她们两个也很困扰嘛~……
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1e308#0	普露露特小姐……
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1e388#0	"而且，寂寞等真的寂寞了再说
+不就好了嘛~。所以，那个~……"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1e4d8#0	"……我明白你想说什么了。
+确实，那样或许才是更积极的
+心态呢。"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1e628#0	"哈啊，都被普露露特说到这份上了
+也没办法了呢。听好了？我可先说清楚……"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1e728#0	"我们不是为了你们，而是为了普露露特
+才帮你们的哦……大概？"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1e7a8#0	"别擅自接别人的台词啊！
+总、总之，就是这么回事。"
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1e8f8#0	大家……谢谢你们！
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1ea48#0	我会努力帮忙的哦~
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1eb48#0	嗯……谢谢！普露露！
+script:GAME.CPK!EVENT/SCRIPT/0602/main.CL3!main.DAT@0x1ed64#1	获得了「DX白银」系列#n
+script:GAME.CPK!EVENT/SCRIPT/0603/main.CL3!main.DAT@0x480b4#0	"那么，女神们正好出门去了。
+接下来该怎么把人引出来呢……哎呀？"
+script:GAME.CPK!EVENT/SCRIPT/0603/main.CL3!main.DAT@0x483d4#0	不要呆在家里！要去外面玩！
+script:GAME.CPK!EVENT/SCRIPT/0603/main.CL3!main.DAT@0x48454#0	"啊—！不行—！
+会被普露露特大人骂的哦！"
+script:GAME.CPK!EVENT/SCRIPT/0603/main.CL3!main.DAT@0x486d4#0	"大事不好啦—！
+小碧跑到外面去啦呜—！"
+script:GAME.CPK!EVENT/SCRIPT/0603/main.CL3!main.DAT@0x48a24#0	"Lucky，省事了。
+那边的小妹妹，能借一步说话吗？"
+script:GAME.CPK!EVENT/SCRIPT/0603/main.CL3!main.DAT@0x48be4#0	"呼诶？哇，是机器人！好帅！
+机器人的大哥哥，好帅！"
+script:GAME.CPK!EVENT/SCRIPT/0603/main.CL3!main.DAT@0x48db4#0	"呼呼呼，谢谢。不过，
+可以的话希望你叫我大姐姐呢。"
+script:GAME.CPK!EVENT/SCRIPT/0603/main.CL3!main.DAT@0x48f74#0	呼诶？是女孩子吗？
+script:GAME.CPK!EVENT/SCRIPT/0603/main.CL3!main.DAT@0x49114#0	"好了，也没那么多时间闲聊了。
+虽然不知道这孩子是不是蕾伊酱负责的……
+"
+script:GAME.CPK!EVENT/SCRIPT/0603/main.CL3!main.DAT@0x491b4#0	"能不能让我稍微窥视一下
+小妹妹的记忆呢……？"
+script:GAME.CPK!EVENT/SCRIPT/0603/main.CL3!main.DAT@0x49354#0	呼诶？
+script:GAME.CPK!EVENT/SCRIPT/0603/main.CL3!main.DAT@0x495d4#0	碧雪小姐！碧雪小姐！
+script:GAME.CPK!EVENT/SCRIPT/0603/main.CL3!main.DAT@0x497b4#0	嗯呜……嗯啊？
+script:GAME.CPK!EVENT/SCRIPT/0603/main.CL3!main.DAT@0x497e4#0	"太好了。马上就找到了……
+真是的，不可以擅自跑到外面去哦？"
+script:GAME.CPK!EVENT/SCRIPT/0603/main.CL3!main.DAT@0x49864#0	呼啊啊……小碧，睡着了？为什么？
+script:GAME.CPK!EVENT/SCRIPT/0603/main.CL3!main.DAT@0x49894#0	"这正是我想问的问题呢。
+好啦，回教会去吧。
+IF小姐和孔帕小姐也很担心呢。"
+script:GAME.CPK!EVENT/SCRIPT/0603/main.CL3!main.DAT@0x498c4#0	嗯呜—……？
+script:GAME.CPK!EVENT/SCRIPT/0603/main.CL3!main.DAT@0x49be4#0	"蕾伊酱那家伙，
+居然隐瞒了这么不得了的事呀……
+得好好拷问她到底有什么打算才行。"
+script:GAME.CPK!EVENT/SCRIPT/0603/main.CL3!main.DAT@0x49c14#0	"剩下的就想办法妥善把那孩子……
+呼呼呼。看来要忙起来了！"
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2bc48#0	肚子饿了！肚子饿了！
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2bc78#0	"刚才不是才吃过点心吗。
+忍着点！"
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2bca8#0	不要！还要吃布丁！
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2bdf8#0	那个是留给涅普涅普她们的份呜—
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2bf98#0	"不行哦？要是回来的时候没有布丁，
+涅普迪努小姐会非常
+闹别扭的哦(・A・*)"
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2c188#0	呜—……
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2c228#0	咕咚。嘶—……
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2c418#0	哈哇？是不是听到什么奇怪的声音了？
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2c448#0	"是吗？
+我什么都没……呼哇啊啊……"
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2c688#0	"嗯唔……伊斯托瓦尔……
+我，好困啊……"
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2c878#0	我也是呜……呼哇啊啊……
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2c9c8#0	"是呢……
+那大家就一起睡个午觉吧。"
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2cb68#0	小碧才不困呢？还要玩！
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2cb98#0	"不可以任性哦……
+小孩子不好好睡午觉的话……"
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2cbc8#0	不要，要玩！还有肚子饿了！
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2ce08#0	呼……呼……
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2d048#0	唔喵……涅普涅普……
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2d2d8#0	呼呼……
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2d4e8#0	呜—。大家都睡着了……
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2d638#0	嗯啊？是谁？不认识的人不可以进来。
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2d7d8#0	"别说得那么生分嘛。
+你看—，我给你买布丁来咯。"
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2d998#0	"哇，是机器人！好帅—！
+而且还给布丁，是个好机器人！"
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2db38#0	"呼，太好了。
+她好好地把我的事忘掉了呢。
+本来还有点担心药效有没有起作用……"
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2db68#0	这样的话这次也能顺利进行了呢。
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2dd28#0	布丁！布丁！
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2de78#0	"好好好。请慢用。
+幸好为了以防万一准备了伴手礼。
+对药物的抗性会变强，记下来……"
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2dfe8#0	"哇！一、二、……有四个呢！
+全都可以吃吗！？"
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2e138#0	"虽然只有三个就是了。
+可以哦，全部慢慢吃吧。"
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2e2a8#0	嗯！
+script:GAME.CPK!EVENT/SCRIPT/0604/main.CL3!main.DAT@0x2e3a8#0	……趁这段时间，我这边就把准备工作做完吧。
