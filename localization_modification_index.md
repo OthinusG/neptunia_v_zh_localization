@@ -155,10 +155,10 @@
 | EV-067 | 26339–26575 | 237 | 0 | `tsv/EV-067.tsv`, `analysis/terms/EV-067.tsv`, verified via `verify_alignment.py` (binary reinsertion & runtime pending) |
 | EV-068 | 26576–26790 | 215 | 0 | `tsv/EV-068.tsv`, `analysis/terms/EV-068.tsv`, verified via `verify_alignment.py` (binary reinsertion & runtime pending) |
 | EV-069 | 26791–26920 | 130 | 0 | `tsv/EV-069.tsv`, `analysis/terms/EV-069.tsv`, verified via `verify_alignment.py` (binary reinsertion & runtime pending) |
-| GD-001 | 26921–27011 | 0 | 0 | Pending inspection (`tmp/GD-001.tsv` staged, `analysis/terms/GD-001.tsv` generated; awaiting binary/EBOOT verification) |
+| GD-001 | 26921–27011 | 91 | 0 | `tsv/GD-001.tsv`, `analysis/terms/GD-001.tsv`, verified via `verify_alignment.py` (promoted from inspect; binary reinsertion & runtime pending) |
 | CH-001 | 27012–27211 | 200 | 0 | `tsv/CH-001.tsv`, `analysis/terms/CH-001.tsv`, verified via `verify_alignment.py` (binary reinsertion & runtime pending) |
 | CH-002 | 27212–27212 | 1 | 0 | `tsv/CH-002.tsv`, `analysis/terms/CH-002.tsv`, verified via `verify_alignment.py` (binary reinsertion & runtime pending) |
 | CH-003 | 27213–27271 | 59 | 0 | `tsv/CH-003.tsv`, `analysis/terms/CH-003.tsv`, verified via `verify_alignment.py` (binary reinsertion & runtime pending) |
-| EB-001 | 27272–27295 | 0 | 0 | Pending inspection (`tmp/EB-001.tsv` staged, `analysis/terms/EB-001.tsv` generated; awaiting binary/EBOOT verification) |
+| EB-001 | 27272–27295 | 24 | 0 | `tsv/EB-001.tsv`, `analysis/terms/EB-001.tsv`, verified via `verify_alignment.py` (promoted from inspect; binary reinsertion & runtime pending) |
 
 For each accepted batch, record stable IDs and reasons for every deliberate retention, plus the batch terminology report and the review or commit reference. Translation count plus accepted retention count must equal the manifest count. Record the build, reinsertion round-trip, and in-game evidence once available.

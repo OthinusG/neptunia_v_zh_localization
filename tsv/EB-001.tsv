@@ -1,0 +1,47 @@
+stable_id	zh
+patch_01.02:EBOOT.BIN@0x80de50	神次元游戏 涅普迪努V
+patch_01.02:EBOOT.BIN@0x816228	神次元游戏 涅普迪努V
+patch_01.02:EBOOT.BIN@0x8f9386	"发生读取错误。
+请结束游戏。"
+patch_01.02:EBOOT.BIN@0x8f9d90	由于不是您的存档数据，无法读取。
+patch_01.02:EBOOT.BIN@0x8f9e1e	#FontType[0]系统数据创建失败。
+patch_01.02:EBOOT.BIN@0x8f9e7f	#FontType[0]删除工具启动失败。
+patch_01.02:EBOOT.BIN@0x8f9eeb	#FontType[0]删除工具启动失败。请结束游戏。
+patch_01.02:EBOOT.BIN@0x8f9f73	#FontType[0]确保可用空间
+patch_01.02:EBOOT.BIN@0x8f9fb4	#FontType[0]结束游戏
+patch_01.02:EBOOT.BIN@0x8f9ff3	#FontType[0]开始游戏
+patch_01.02:EBOOT.BIN@0x8fa039	#FontType[0]开始创建系统数据
+patch_01.02:EBOOT.BIN@0x8fa085	#FontType[0]正在读取系统数据。
+patch_01.02:EBOOT.BIN@0x8fa0e2	#FontType[0]正在创建系统数据。
+patch_01.02:EBOOT.BIN@0x8fa141	"#FontType[0]存档数据已损坏。
+请结束游戏。"
+patch_01.02:EBOOT.BIN@0x8fa1ba	"#FontType[0]发生致命错误。
+请结束游戏。"
+patch_01.02:EBOOT.BIN@0x8fa236	#FontType[0]重试检查
+patch_01.02:EBOOT.BIN@0x8fa3c6	等待处理
+patch_01.02:EBOOT.BIN@0x8fa3f3	返回游戏
+patch_01.02:EBOOT.BIN@0x8fa42c	"#FontType[0]HDD的可用空间不足。
+要继续游戏，还需要%s以上的可用空间。
+请结束游戏，并确保所需的可用空间。
+
+是否启动删除工具来确保可用空间？"
+patch_01.02:EBOOT.BIN@0x8fa570	"#FontType[0]没有系统数据。
+为了保存游戏设置，将创建系统数据。
+创建数据需要HDD上有%dKB以上的可用空间。
+系统数据会自动保存。
+自动保存期间HDD存取指示灯会闪烁，
+在此期间请勿关闭电源。"
+patch_01.02:EBOOT.BIN@0x8fa722	"#FontType[0]系统数据读取失败。
+为了保存游戏设置，将创建系统数据。
+创建数据需要HDD上有%dKB以上的可用空间。
+系统数据会自动保存。
+自动保存期间HDD存取指示灯会闪烁，
+在此期间请勿关闭电源。"
+patch_01.02:EBOOT.BIN@0x8fa8e4	"#FontType[0]由于HDD的可用空间不足，
+无法创建系统数据。
+保存游戏设置需要系统数据。
+创建数据需要HDD上有%dKB以上的可用空间。
+是否启动删除工具来确保可用空间？"
+patch_01.02:EBOOT.BIN@0x8fb82a	已登出。
+patch_01.02:EBOOT.BIN@0x8fb86f	"由于您的“PlayStation Network”账号设置了家长控制，
+无法使用在线服务。"
